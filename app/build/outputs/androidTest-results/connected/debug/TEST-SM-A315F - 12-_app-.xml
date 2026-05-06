@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.example.tunisiaheritagequest.NavigationTest" tests="2" failures="0" errors="0" skipped="0" time="10.354" timestamp="2026-05-06T11:44:17" hostname="localhost">
+  <properties>
+    <property name="device" value="SM-A315F - 12" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="userCanNavigateFromSplashToQuiz" classname="com.example.tunisiaheritagequest.NavigationTest" time="3.513" />
+  <testcase name="userCanSubmitAnswerAndMoveToNextQuestion" classname="com.example.tunisiaheritagequest.NavigationTest" time="2.685" />
+</testsuite>

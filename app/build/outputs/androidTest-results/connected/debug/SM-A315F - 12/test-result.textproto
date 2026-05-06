@@ -1,0 +1,120 @@
+# 2026-05-06T11:44:17.242981800Z:
+test_suite_meta_data {
+  scheduled_test_case_count: 2
+}
+test_status: PASSED
+test_result {
+  test_case {
+    test_class: "NavigationTest"
+    test_package: "com.example.tunisiaheritagequest"
+    test_method: "userCanNavigateFromSplashToQuiz"
+    start_time {
+      seconds: 1778067846
+      nanos: 751000000
+    }
+    end_time {
+      seconds: 1778067850
+      nanos: 256000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\Administrator\\Desktop\\AdamElHajri\\app\\build\\outputs\\androidTest-results\\connected\\debug\\SM-A315F - 12\\logcat-com.example.tunisiaheritagequest.NavigationTest-userCanNavigateFromSplashToQuiz.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\Administrator\\Desktop\\AdamElHajri\\app\\build\\outputs\\androidTest-results\\connected\\debug\\SM-A315F - 12\\device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\Administrator\\Desktop\\AdamElHajri\\app\\build\\outputs\\androidTest-results\\connected\\debug\\SM-A315F - 12\\meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\Administrator\\Desktop\\AdamElHajri\\app\\build\\outputs\\androidTest-results\\connected\\debug\\SM-A315F - 12\\cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "NavigationTest"
+    test_package: "com.example.tunisiaheritagequest"
+    test_method: "userCanSubmitAnswerAndMoveToNextQuestion"
+    start_time {
+      seconds: 1778067850
+      nanos: 320000000
+    }
+    end_time {
+      seconds: 1778067853
+      nanos: 18000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\Administrator\\Desktop\\AdamElHajri\\app\\build\\outputs\\androidTest-results\\connected\\debug\\SM-A315F - 12\\logcat-com.example.tunisiaheritagequest.NavigationTest-userCanSubmitAnswerAndMoveToNextQuestion.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\Administrator\\Desktop\\AdamElHajri\\app\\build\\outputs\\androidTest-results\\connected\\debug\\SM-A315F - 12\\device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\Administrator\\Desktop\\AdamElHajri\\app\\build\\outputs\\androidTest-results\\connected\\debug\\SM-A315F - 12\\meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\Administrator\\Desktop\\AdamElHajri\\app\\build\\outputs\\androidTest-results\\connected\\debug\\SM-A315F - 12\\cpuinfo"
+    }
+  }
+}
+output_artifact {
+  label {
+    label: "test-results.log"
+    namespace: "com.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriver"
+  }
+  source_path {
+    path: "C:\\Users\\Administrator\\Desktop\\AdamElHajri\\app\\build\\outputs\\androidTest-results\\connected\\debug\\SM-A315F - 12\\testlog\\test-results.log"
+  }
+  type: TEST_DATA
+  mime_type: "text/plain"
+}

@@ -1,0 +1,44 @@
+INFO: Constructing runner from config.
+INFO: Configuring Android Instrumentation driver: android_instrumentation_runtime {
+  instrumentation_info {
+    app_package: "com.example.tunisiaheritagequest"
+    test_package: "com.example.tunisiaheritagequest.test"
+    test_runner_class: "androidx.test.runner.AndroidJUnitRunner"
+  }
+  instrumentation_args {
+    args_map {
+      key: "additionalTestOutputDir"
+      value: "/sdcard/Android/media/com.example.tunisiaheritagequest/additional_test_output"
+    }
+    args_map {
+      key: "class"
+      value: "com.example.tunisiaheritagequest.NavigationTest"
+    }
+  }
+}
+am_instrument_timeout: 31536000
+
+INFO: Configuring AndroidTestApkInstallerPlugin: apks_to_install {
+  apk_paths: "C:\\Users\\Administrator\\Desktop\\AdamElHajri\\app\\build\\intermediates\\apk\\debug\\app-debug.apk"
+  install_options {
+  }
+  uninstall_after_test: true
+}
+apks_to_install {
+  apk_paths: "C:\\Users\\Administrator\\Desktop\\AdamElHajri\\app\\build\\intermediates\\apk\\androidTest\\debug\\app-debug-androidTest.apk"
+  install_options {
+  }
+  uninstall_after_test: true
+}
+
+INFO: No installables found in test fixture. Nothing to install.
+INFO: Installing [C:\Users\Administrator\Desktop\AdamElHajri\app\build\intermediates\apk\debug\app-debug.apk] on device RF8N8292Z0W.
+INFO: Installing [C:\Users\Administrator\Desktop\AdamElHajri\app\build\intermediates\apk\androidTest\debug\app-debug-androidTest.apk] on device RF8N8292Z0W.
+INFO: Start logcat streaming.
+INFO: Running Android Instrumentation driver.
+INFO: Copying files from device to host: /sdcard/Android/media/com.example.tunisiaheritagequest/additional_test_output to C:\Users\Administrator\Desktop\AdamElHajri\app\build\outputs\connected_android_test_additional_output\debugAndroidTest\connected\SM-A315F - 12
+INFO: Stop logcat streaming.
+INFO: Uninstalling com.example.tunisiaheritagequest for device RF8N8292Z0W.
+INFO: Uninstalling com.example.tunisiaheritagequest.test for device RF8N8292Z0W.
+INFO: Execute com.example.tunisiaheritagequest.NavigationTest.userCanNavigateFromSplashToQuiz: PASSED
+INFO: Execute com.example.tunisiaheritagequest.NavigationTest.userCanSubmitAnswerAndMoveToNextQuestion: PASSED

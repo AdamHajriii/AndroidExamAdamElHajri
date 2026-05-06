@@ -1,0 +1,1610 @@
+05-06 12:43:39.418 12118 12194 I TestRunner: started: userCanSubmitAnswerAndMoveToNextQuestion(com.example.tunisiaheritagequest.NavigationTest)
+05-06 12:43:39.420  1068  6105 D C2SoftVpxEnc: bytes generated 266
+05-06 12:43:39.421   810   810 I Layer   : id=961 Destroyed Screenshot Parent
+05-06 12:43:39.425 12118 12194 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@9d6a34]
+05-06 12:43:39.429  2245  2245 I RecentsView: onTaskRemoved() taskId : 199
+05-06 12:43:39.429  2245  2245 I RecentsView: onTaskRemoved() taskId : 199
+05-06 12:43:39.431 12118 12194 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+05-06 12:43:39.437  1418  3691 V WindowManager: Relayout Window{97431f6 u0 com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity}: viewVisibility=0 req=1080x2400 d0
+05-06 12:43:39.438   810   933 E BufferQueueDebug: [com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity$_12314#0](this:0xb400007437c8b948,id:-1,api:0,p:-1,c:-1) id info cannot be read from 'com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity$_12314#0'
+05-06 12:43:39.438   810   933 I BufferQueueDebug: [com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity$_12314#0](this:0xb400007437c8b948,id:-1,api:0,p:-1,c:-1) BufferQueue core=(810:/system/bin/surfaceflinger)
+05-06 12:43:39.439   810   933 I SurfaceFlinger: id=962 createSurf (1080x2400),-3 flag=40004, com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity$_12314#0
+05-06 12:43:39.439   810   810 I Layer   : id=937 removedFromDrawingState ActivityRecord{f54a66d u0 com.example.tunisiaheritagequest/.MainActivity t199}#0 (112)
+05-06 12:43:39.439   810   810 I Layer   : id=960 removedFromDrawingState Task=199#1 (112)
+05-06 12:43:39.440   810   810 I Layer   : id=936 removedFromDrawingState Task=199#0 (112)
+05-06 12:43:39.440   810   810 I SurfaceFlinger: id=937 Removed ActivityRecord{f54a66d u0 com.example.tunisiaheritagequest/.MainActivity t199}#0 (112)
+05-06 12:43:39.440   810   810 I SurfaceFlinger: id=960 Removed Task=199#1 (112)
+05-06 12:43:39.440   810   810 I Layer   : id=937 Destroyed ActivityRecord{f54a66d u0 com.example.tunisiaheritagequest/.MainActivity t199}#0
+05-06 12:43:39.440   810   810 I Layer   : id=960 Destroyed Task=199#1
+05-06 12:43:39.442  1418  3691 V WindowManager: Relayout hash=97431f6, pid=12314: mAttrs={(0,0)(fillxfill) sim={adjust=pan forwardNavigation} ty=BASE_APPLICATION
+05-06 12:43:39.442  1418  3691 V WindowManager:   fl=81810100
+05-06 12:43:39.442  1418  3691 V WindowManager:   pfl=12020040
+05-06 12:43:39.442  1418  3691 V WindowManager:   apr=LIGHT_NAVIGATION_BARS
+05-06 12:43:39.442  1418  3691 V WindowManager:   bhv=DEFAULT
+05-06 12:43:39.442  1418  3691 V WindowManager:   fitSides= naviIconColor=0
+05-06 12:43:39.442  1418  3691 V WindowManager:   sfl=100000}
+05-06 12:43:39.444 12314 12314 I BufferQueueConsumer: [](id:301a00000000,api:0,p:-1,c:12314) connect: controlledByApp=false
+05-06 12:43:39.444   810   933 W ServiceManager: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10336 pid=12314
+05-06 12:43:39.445   810   933 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10336 => denied (351 us)
+05-06 12:43:39.445   810   933 W ServiceManager: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10336 pid=12314
+05-06 12:43:39.445   810   933 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10336 => denied (254 us)
+05-06 12:43:39.446  1418  2868 D PkgPredictorService-IpmAdcpController: create a new DexPreloadTask pkg:com.example.tunisiaheritagequest  path:/data/app/~~92n5DcDULMzm0hau1s-jag==/com.example.tunisiaheritagequest-rb2kPNg80Ke1Yg6GNbH_aA==
+05-06 12:43:39.446 12314 12314 I BLASTBufferQueue: [ViewRootImpl@b82e095[InstrumentationActivityInvoker$EmptyActivity]#0] constructor()
+05-06 12:43:39.446  1418  2240 I SemDvfsHyPerManager: acquire hyper - AMS_APP_SWITCH/1418@28, type = -999
+05-06 12:43:39.447   785   853 I HYPER-HAL: [RequestManager.cpp]acquire(): Acquired ID : 1046209  [1418 / 28]    HINT : AMS_ACT_SWITCH    list :
+05-06 12:43:39.448  1418  2240 W libprocessgroup: Failed to find DoSomethingOlaftask profile: Success
+05-06 12:43:39.448   810   933 I SurfaceFlinger: id=963 createSurf (0x0),-1 flag=24004, Task=201#0
+05-06 12:43:39.449 12314 12314 I ViewRootImpl@b82e095[InstrumentationActivityInvoker$EmptyActivity]: Relayout returned: old=(0,0,1080,2400) new=(0,0,1080,2400) req=(1080,2400)0 dur=6 res=0x7 s={true -5476376637440868352} ch=true fn=-1
+05-06 12:43:39.450  3541  3541 I SemDvfsHyPerManager: acquire hyper - APP_START_SHORT/3541@15, type = -999
+05-06 12:43:39.450   785   853 I HYPER-HAL: [RequestManager.cpp]acquire(): Acquired ID : 6324361  [3541 / 15]    HINT : APP_START    list : [TIMEOUT / 1500]
+05-06 12:43:39.451   810   933 E HWComposer: getSupportedContentTypes: getSupportedContentTypes failed for display 0: Unsupported (8)
+05-06 12:43:39.452   810  1601 I SurfaceFlinger: id=964 createSurf (0x0),-1 flag=80004, ActivityRecord{b4987fc u0 com.example.tunisiaheritagequest/.MainActivity t201}#0
+05-06 12:43:39.452 12314 12337 I BufferQueueProducer: [ViewRootImpl@b82e095[InstrumentationActivityInvoker$EmptyActivity]#0(BLAST Consumer)0](id:301a00000000,api:1,p:12314,c:12314) connect: api=1 producerControlledByApp=true
+05-06 12:43:39.452 12314 12337 D OpenGLRenderer: eglCreateWindowSurface
+05-06 12:43:39.455   793   844 I mtkpower@impl: [setMode] type:5, enabled:1
+05-06 12:43:39.459  1068  6105 D C2SoftVpxEnc: bytes generated 265
+05-06 12:43:39.459  1418  3682 I SemDvfsHyPerManager: acquire hyper - AMS_APP_LAUNCH/1418@13, type = -999
+05-06 12:43:39.460   785   853 I HYPER-HAL: [RequestManager.cpp]acquire(): Acquired ID : 1024609  [1418 / 13]    HINT : AMS_APP_LAUNCH    list :
+05-06 12:43:39.461   810  1601 I SurfaceFlinger: [SF client] NEW(0xb400007464a20e80) for (1841:com.android.systemui)
+05-06 12:43:39.464  3541  3541 I SemDvfsHyPerManager: acquire hyper - APP_START/3541@16, type = -999
+05-06 12:43:39.465 12314 12314 I ViewRootImpl@b82e095[InstrumentationActivityInvoker$EmptyActivity]: [DP] dp(1) 1 android.view.ViewRootImpl.reportNextDraw:11420 android.view.ViewRootImpl.performTraversals:4193 android.view.ViewRootImpl.doTraversal:2919
+05-06 12:43:39.465   785   853 I HYPER-HAL: [RequestManager.cpp]acquire(): Acquired ID : 6327919  [3541 / 16]    HINT : APP_START    list :
+05-06 12:43:39.465 12314 12314 D ViewRootImpl@b82e095[InstrumentationActivityInvoker$EmptyActivity]: Creating frameDrawingCallback nextDrawUseBlastSync=false reportNextDraw=true hasBlurUpdates=false
+05-06 12:43:39.465 12314 12354 E ion     : ioctl c0044901 failed with code -1: Invalid argument
+05-06 12:43:39.465 12314 12314 D ViewRootImpl@b82e095[InstrumentationActivityInvoker$EmptyActivity]: Creating frameCompleteCallback
+05-06 12:43:39.471 12314 12337 D hw-ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+05-06 12:43:39.471 12314 12357 D ViewRootImpl@b82e095[InstrumentationActivityInvoker$EmptyActivity]: Received frameDrawingCallback frameNum=1. Creating transactionCompleteCallback=false
+05-06 12:43:39.472  1418  3682 D InputTransport: Input channel constructed: '8a527e8', fd=921
+05-06 12:43:39.472  1418  3682 D InputTransport: Input channel constructed: '8a527e8', fd=922
+05-06 12:43:39.472  1418  3682 D InputTransport: Input channel constructed: '8a527e8', fd=931
+05-06 12:43:39.474   810  1601 I SurfaceFlinger: id=965 createSurf (0x0),-1 flag=80004, 8a527e8 Splash Screen com.example.tunisiaheritagequest#0
+05-06 12:43:39.476  1068  6105 D C2SoftVpxEnc: bytes generated 264
+05-06 12:43:39.476  1418  3682 D InputTransport: Input channel destroyed: '8a527e8', fd=931
+05-06 12:43:39.477  1841  1902 I ViewRootImpl@3160c6a[tunisiaheritagequest]: setView = android.widget.FrameLayout@67ac6d1 TM=true
+05-06 12:43:39.478  1841  1952 D OpenGLRenderer: setSurface called with nullptr
+05-06 12:43:39.478  1841  1952 D OpenGLRenderer: setSurface() destroyed EGLSurface
+05-06 12:43:39.478  1841  1952 D OpenGLRenderer: destroyEglSurface
+05-06 12:43:39.480  1841  1952 I BufferQueueProducer: [ViewRootImpl@8b326e0[test]#61(BLAST Consumer)61](id:7310000003d,api:1,p:1841,c:1841) disconnect: api 1
+05-06 12:43:39.482  1418  3682 V WindowManager: Relayout Window{8a527e8 u0 Splash Screen com.example.tunisiaheritagequest}: viewVisibility=0 req=1080x2400 d0
+05-06 12:43:39.483   810  1601 E BufferQueueDebug: [Splash Screen com.example.tunisiaheritagequest$_1841#0](this:0xb400007437c00948,id:-1,api:0,p:-1,c:-1) id info cannot be read from 'Splash Screen com.example.tunisiaheritagequest$_1841#0'
+05-06 12:43:39.483   810  1601 I BufferQueueDebug: [Splash Screen com.example.tunisiaheritagequest$_1841#0](this:0xb400007437c00948,id:-1,api:0,p:-1,c:-1) BufferQueue core=(810:/system/bin/surfaceflinger)
+05-06 12:43:39.483  7349  7349 I Utils   : isCurrentUser current = 0, ownerId = 0
+05-06 12:43:39.484  7349  7349 I TrayVisibilityController: getComputedTrayVisible : keyguardState = 1
+05-06 12:43:39.484  7349  7349 I TrayVisibilityController: updateTrayVisible: State=1 visible=1 mCurrentVisible=1 specificMode=0
+05-06 12:43:39.485  7349  7349 I TrayStateController: onNotifyUpdateTray: state=0
+05-06 12:43:39.485   810  1601 I SurfaceFlinger: id=966 createSurf (1x1),-3 flag=40004, Splash Screen com.example.tunisiaheritagequest$_1841#0
+05-06 12:43:39.487  1068  6105 D C2SoftVpxEnc: bytes generated 264
+05-06 12:43:39.491  1418  3682 V WindowManager: Relayout hash=8a527e8, pid=1841: mAttrs={(0,0)(fillxfill) sim={adjust=pan} ty=APPLICATION_STARTING fmt=TRANSLUCENT wanim=0x1030303
+05-06 12:43:39.491  1418  3682 V WindowManager:   fl=81030118
+05-06 12:43:39.491  1418  3682 V WindowManager:   pfl=36000010
+05-06 12:43:39.491  1418  3682 V WindowManager:   apr=LIGHT_STATUS_BARS LIGHT_NAVIGATION_BARS
+05-06 12:43:39.491  1418  3682 V WindowManager:   bhv=DEFAULT
+05-06 12:43:39.491  1418  3682 V WindowManager:   fitSides= naviIconColor=0}
+05-06 12:43:39.492  1841  1902 I BufferQueueConsumer: [](id:7310000003e,api:0,p:-1,c:1841) connect: controlledByApp=false
+05-06 12:43:39.493  1841  1902 I BLASTBufferQueue: [ViewRootImpl@3160c6a[tunisiaheritagequest]#62] constructor()
+05-06 12:43:39.494  1841  1902 I ViewRootImpl@3160c6a[tunisiaheritagequest]: Relayout returned: old=(0,0,1080,2400) new=(0,0,1080,2400) req=(1080,2400)0 dur=10 res=0x7 s={true -5476376640134000640} ch=true fn=-1
+05-06 12:43:39.494  1841  1952 I BufferQueueProducer: [ViewRootImpl@3160c6a[tunisiaheritagequest]#62(BLAST Consumer)62](id:7310000003e,api:1,p:1841,c:1841) connect: api=1 producerControlledByApp=true
+05-06 12:43:39.494  1841  1952 D OpenGLRenderer: eglCreateWindowSurface
+05-06 12:43:39.496  1841  1902 I ViewRootImpl@3160c6a[tunisiaheritagequest]: [DP] dp(1) 0 android.view.ViewRootImpl.reportNextDraw:11420 android.view.ViewRootImpl.performTraversals:4193 android.view.ViewRootImpl.doTraversal:2919
+05-06 12:43:39.496  1841  1902 D ViewRootImpl@3160c6a[tunisiaheritagequest]: Creating frameDrawingCallback nextDrawUseBlastSync=false reportNextDraw=true hasBlurUpdates=false
+05-06 12:43:39.496  1841  1902 D ViewRootImpl@3160c6a[tunisiaheritagequest]: Creating frameCompleteCallback
+05-06 12:43:39.497  1841  2553 D ViewRootImpl@3160c6a[tunisiaheritagequest]: Received frameDrawingCallback frameNum=1. Creating transactionCompleteCallback=false
+05-06 12:43:39.506  1068  6105 D C2SoftVpxEnc: bytes generated 264
+05-06 12:43:39.507  1841  1952 D ViewRootImpl@3160c6a[tunisiaheritagequest]: Received frameCompleteCallback  lastAcquiredFrameNum=1 lastAttemptedDrawFrameNum=1
+05-06 12:43:39.509  1418  3682 V WindowManager: Relayout Window{e8d1417 u0 Splash Screen com.example.tunisiaheritagequest.test}: viewVisibility=8 req=1080x2400 d0
+05-06 12:43:39.512 12314 12337 D ViewRootImpl@b82e095[InstrumentationActivityInvoker$EmptyActivity]: Received frameCompleteCallback  lastAcquiredFrameNum=1 lastAttemptedDrawFrameNum=1
+05-06 12:43:39.513  1418  3682 V WindowManager: Relayout hash=e8d1417, pid=1841: mAttrs={(0,0)(fillxfill) sim={adjust=pan} ty=APPLICATION_STARTING fmt=TRANSLUCENT
+05-06 12:43:39.513  1418  3682 V WindowManager:   fl=81030118
+05-06 12:43:39.513  1418  3682 V WindowManager:   pfl=36000010
+05-06 12:43:39.513  1418  3682 V WindowManager:   apr=LIGHT_STATUS_BARS LIGHT_NAVIGATION_BARS
+05-06 12:43:39.513  1418  3682 V WindowManager:   bhv=DEFAULT
+05-06 12:43:39.513  1418  3682 V WindowManager:   fitSides= naviIconColor=0}
+05-06 12:43:39.514  1841  1902 I BLASTBufferQueue: [ViewRootImpl@8b326e0[test]#61] destructor()
+05-06 12:43:39.514  1841  1902 I BufferQueueConsumer: [ViewRootImpl@8b326e0[test]#61(BLAST Consumer)61](id:7310000003d,api:0,p:-1,c:1841) disconnect
+05-06 12:43:39.515  1841  1902 I ViewRootImpl@8b326e0[test]: Relayout returned: old=(0,0,1080,2400) new=(0,0,1080,2400) req=(1080,2400)8 dur=6 res=0x5 s={false 0} ch=true fn=2
+05-06 12:43:39.515  1841  1902 I ViewRootImpl@3160c6a[tunisiaheritagequest]: [DP] pdf(0) 0 android.view.ViewRootImpl.lambda$addFrameCompleteCallbackIfNeeded$3$ViewRootImpl:4995 android.view.ViewRootImpl$$ExternalSyntheticLambda16.run:6 android.os.Handler.handleCallback:938
+05-06 12:43:39.515  1841  1902 I ViewRootImpl@3160c6a[tunisiaheritagequest]: [DP] rdf()
+05-06 12:43:39.515  1841  1902 D ViewRootImpl@3160c6a[tunisiaheritagequest]: reportDrawFinished (fn: -1)
+05-06 12:43:39.516  1841  1902 I ViewRootImpl@8b326e0[test]: dispatchDetachedFromWindow
+05-06 12:43:39.516  1418  3695 D InputTransport: Input channel destroyed: 'e8d1417', fd=907
+05-06 12:43:39.516  1418  3695 W InputManager-JNI: Input channel object 'e8d1417 Splash Screen com.example.tunisiaheritagequest.test (client)' was disposed without first being removed with the input manager!
+05-06 12:43:39.516  1418  3695 D InputTransport: Input channel destroyed: 'e8d1417', fd=924
+05-06 12:43:39.517 12314 12314 I ViewRootImpl@b82e095[InstrumentationActivityInvoker$EmptyActivity]: [DP] pdf(0) 1 android.view.ViewRootImpl.lambda$addFrameCompleteCallbackIfNeeded$3$ViewRootImpl:4995 android.view.ViewRootImpl$$ExternalSyntheticLambda16.run:6 android.os.Handler.handleCallback:938
+05-06 12:43:39.517 12314 12314 I ViewRootImpl@b82e095[InstrumentationActivityInvoker$EmptyActivity]: [DP] rdf()
+05-06 12:43:39.517 12314 12314 D ViewRootImpl@b82e095[InstrumentationActivityInvoker$EmptyActivity]: reportDrawFinished (fn: -1)
+05-06 12:43:39.519  1841  1902 D InputTransport: Input channel destroyed: 'e8d1417', fd=300
+05-06 12:43:39.520  1068  6105 D C2SoftVpxEnc: bytes generated 267
+05-06 12:43:39.524  1841  1841 D FullscreenTaskListener: Fullscreen Task Appeared: #201, caller=com.android.wm.shell.ShellTaskOrganizer.onTaskAppeared:387 com.android.wm.shell.ShellTaskOrganizer.onTaskAppeared:376 android.window.TaskOrganizer$1.lambda$onTaskAppeared$4$TaskOrganizer$1:297
+05-06 12:43:39.528  1418  3696 D InputDispatcher: Focused application set to (0): b4987fc
+05-06 12:43:39.535   810  2846 I SurfaceFlinger: id=967 createSurf (0x0),-1 flag=24000, Surface(name=Task=200)/@0xdf6283 - animation-leash of app_transition#0
+05-06 12:43:39.536  1068  6105 D C2SoftVpxEnc: bytes generated 267
+05-06 12:43:39.537   810  2846 I SurfaceFlinger: id=968 createSurf (0x0),-1 flag=20004, Dim Layer for - Task=200 - animating-dim#0
+05-06 12:43:39.538   810  2846 I SurfaceFlinger: id=969 createSurf (0x0),-1 flag=24000, Surface(name=Dim Layer for - Task=200 - animating-dim)/@0xda44c39 - animation-leash of dimmer#0
+05-06 12:43:39.540   810  2846 I SurfaceFlinger: id=970 createSurf (0x0),-1 flag=24004, Surface(name=Task=201)/@0x7d3e356 - animation-leash of app_transition#0
+05-06 12:43:39.543   810  2846 I SurfaceFlinger: id=971 createSurf (0x0),-1 flag=24000, Surface(name=b853e97 StatusBar)/@0x1603b54 - animation-leash of insets_animation#1
+05-06 12:43:39.545   810  2846 I SurfaceFlinger: id=972 createSurf (0x0),-1 flag=24000, Surface(name=e47567e NavigationBar0)/@0x3a3ca43 - animation-leash of insets_animation#1
+05-06 12:43:39.548  1841  1902 D InsetsSourceConsumer: ensureControlAlpha: for ITYPE_NAVIGATION_BAR on Splash Screen com.example.tunisiaheritagequest
+05-06 12:43:39.549  1841  1902 D InsetsSourceConsumer: ensureControlAlpha: for ITYPE_STATUS_BAR on Splash Screen com.example.tunisiaheritagequest
+05-06 12:43:39.551  1068  6105 D C2SoftVpxEnc: bytes generated 263
+05-06 12:43:39.554  1418  1721 W SemWifiTransportLayerUtils: getApplicationCategory - IOException com.example.tunisiaheritagequest
+05-06 12:43:39.554  1418  1721 W System.err: java.net.UnknownHostException: Unable to resolve host "play.google.com": No address associated with hostname
+05-06 12:43:39.554  1418  1721 W System.err: 	at java.net.Inet6AddressImpl.lookupHostByName(Inet6AddressImpl.java:124)
+05-06 12:43:39.554  1418  1721 W System.err: 	at java.net.Inet6AddressImpl.lookupAllHostAddr(Inet6AddressImpl.java:103)
+05-06 12:43:39.554  1418  1721 W System.err: 	at java.net.InetAddress.getAllByName(InetAddress.java:1152)
+05-06 12:43:39.554  1418  1721 W System.err: 	at com.android.okhttp.Dns$1.lookup(Dns.java:41)
+05-06 12:43:39.554  1418  1721 W System.err: 	at com.android.okhttp.internal.http.RouteSelector.resetNextInetSocketAddress(RouteSelector.java:178)
+05-06 12:43:39.554  1418  1721 W System.err: 	at com.android.okhttp.internal.http.RouteSelector.nextProxy(RouteSelector.java:144)
+05-06 12:43:39.554  1418  1721 W System.err: 	at com.android.okhttp.internal.http.RouteSelector.next(RouteSelector.java:86)
+05-06 12:43:39.554  1418  1721 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:176)
+05-06 12:43:39.554  1418  1721 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+05-06 12:43:39.554  1418  1721 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+05-06 12:43:39.554  1418  1721 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+05-06 12:43:39.554  1418  1721 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+05-06 12:43:39.554  1418  1721 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+05-06 12:43:39.554  1418  1721 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+05-06 12:43:39.554  1418  1721 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+05-06 12:43:39.554  1418  1721 W System.err: 	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+05-06 12:43:39.554  1418  1721 W System.err: 	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+05-06 12:43:39.554  1418  1721 W System.err: 	at com.samsung.android.server.wifi.tcp.SemWifiTransportLayerUtils.getApplicationCategory(SemWifiTransportLayerUtils.java:104)
+05-06 12:43:39.554  1418  1721 W System.err: 	at com.samsung.android.server.wifi.tcp.SemWifiTransportLayerMonitor$TcpMonitorHandler.handleMessage(SemWifiTransportLayerMonitor.java:244)
+05-06 12:43:39.554  1418  1721 W System.err: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+05-06 12:43:39.554  1418  1721 W System.err: 	at android.os.Looper.loopOnce(Looper.java:226)
+05-06 12:43:39.554  1418  1721 W System.err: 	at android.os.Looper.loop(Looper.java:313)
+05-06 12:43:39.554  1418  1721 W System.err: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+05-06 12:43:39.555  1418  1721 D SemWifiTransportLayerMonitor.TcpMonitorHandler: MSG_SAVE_PACKAGE_INFO
+05-06 12:43:39.555  1418  1721 D SemWifiTransportLayerFileManager: saveWifiPackageInfoToFile
+05-06 12:43:39.555  1418  1721 D SemWifiTransportLayerFileManager: writeWifiPackageInfoList
+05-06 12:43:39.557   810   810 I Layer   : id=956 removedFromDrawingState Surface(name=b853e97 StatusBar)/@0x1603b54 - animation-leash of insets_animation#0 (120)
+05-06 12:43:39.557   810   810 I Layer   : id=75 removedFromDrawingState b853e97 StatusBar#0 (120)
+05-06 12:43:39.557   810   810 I Layer   : id=84 removedFromDrawingState StatusBar$_1841#0 (120)
+05-06 12:43:39.557  1418  2948 D MotionRecognitionService: values = 100.0
+05-06 12:43:39.557  1418  2948 D MotionRecognitionService: onReceive lux: 100.0  action:
+05-06 12:43:39.557   810   810 I Layer   : id=75 addToCurrentState b853e97 StatusBar#0 (120)
+05-06 12:43:39.557  1418  2948 D MotionRecognitionService: Inject brightness form Cam 100.0
+05-06 12:43:39.557   810   810 I Layer   : id=84 addToCurrentState StatusBar$_1841#0 (120)
+05-06 12:43:39.557  1418  2948 D MotionRecognitionService: Inject calibrated lux
+05-06 12:43:39.557   810   810 I Layer   : id=957 removedFromDrawingState Surface(name=e47567e NavigationBar0)/@0x3a3ca43 - animation-leash of insets_animation#0 (120)
+05-06 12:43:39.557   810   810 I SurfaceFlinger: id=956 Removed Surface(name=b853e97 StatusBar)/@0x1603b54 - animation-leash of insets_animation#0 (120)
+05-06 12:43:39.558   810   810 I SurfaceFlinger: id=957 Removed Surface(name=e47567e NavigationBar0)/@0x3a3ca43 - animation-leash of insets_animation#0 (120)
+05-06 12:43:39.558   810   810 I Layer   : id=956 Destroyed Surface(name=b853e97 StatusBar)/@0x1603b54 - animation-leash of insets_animation#0
+05-06 12:43:39.558   810   810 I Layer   : id=957 Destroyed Surface(name=e47567e NavigationBar0)/@0x3a3ca43 - animation-leash of insets_animation#0
+05-06 12:43:39.558   783   783 I SensorsHub: AutoBrightnessSensor::injectSensorData: camLux 100
+05-06 12:43:39.567 12118 12118 D LifecycleMonitor: Lifecycle status change: com.example.tunisiaheritagequest.MainActivity@d350f1b in: PRE_ON_CREATE
+05-06 12:43:39.568 12118 12118 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+05-06 12:43:39.568 12118 12118 D ActivityLifecycle: onCreate
+05-06 12:43:39.574 12118 12118 I DecorView: [INFO] isPopOver=false, config=true
+05-06 12:43:39.575 12118 12118 I DecorView: updateCaptionType >> DecorView@4cea9f6[], isFloating=false, isApplication=true, hasWindowControllerCallback=true, hasWindowDecorCaption=false
+05-06 12:43:39.575 12118 12118 D DecorView: setCaptionType = 0, this = DecorView@4cea9f6[]
+05-06 12:43:39.576   810   810 D SurfaceFlinger: Display 0 HWC layers:
+05-06 12:43:39.576   810   810 D SurfaceFlinger:      DEVICE | 0xb4000074372e8900 | 0102 | RGBA_8888    |    0.0    0.0 1080.0 2400.0 |    0    0 1080 2400 | com.example.tunisiaheritagequest.tes[...]tivityInvoker$EmptyActivity$_12314#0
+05-06 12:43:39.576   810   810 D SurfaceFlinger:      DEVICE | 0xb400007437c57a00 | 0100 | RGBA_8888    |    0.0    0.0 1080.0 2400.0 |    0    0 1080 2400 | Splash Screen com.example.tunisiaheritagequest.test$_1841#0
+05-06 12:43:39.576   810   810 D SurfaceFlinger:      DEVICE | 0xb400007464a23a00 | 0100 | RGBA_8888    |    0.0    0.0 1080.0   79.0 |    0    0 1080   79 | StatusBar$_1841#0
+05-06 12:43:39.576   810   810 D SurfaceFlinger:      DEVICE | 0xb40000743a0ff300 | 0100 | RGBA_8888    |    0.0    0.0   67.0  342.0 | 1013  512 1080  854 | com.samsung.android.app.cocktailbars[...]arservice.CocktailBarService$_7349#0
+05-06 12:43:39.576   810   810 D SurfaceFlinger:      DEVICE | 0xb400007464a23880 | 0100 | RGBA_8888    |    0.0    0.0 1080.0  126.0 |    0 2274 1080 2400 | NavigationBar0$_1841#0
+05-06 12:43:39.576   810   810 D SurfaceFlinger:      DEVICE | 0xb400007464a22680 | 0140 | RGBA_8888    |    0.0    0.0 1080.0  181.0 |    0    0 1080  181 | ScreenDecorOverlay$_1841#0
+05-06 12:43:39.576   810   810 D SurfaceFlinger:      DEVICE | 0xb400007464a22800 | 0140 | RGBA_8888    |    0.0
+05-06 12:43:39.576   810   810 D SurfaceFlinger:     0.0 1080.0  181.0 |    0 2219 1080 2400 | ScreenDecorOverlayBottom$_1841#0
+05-06 12:43:39.576   810   810 D SurfaceFlinger:
+05-06 12:43:39.576   810   810 D SurfaceFlinger: Display 9223372040904038156 HWC layers:
+05-06 12:43:39.576   810   810 D SurfaceFlinger:      CLIENT | 0xb4000074372e8900 | 0102 | RGBA_8888    |    0.0    0.0 1080.0 2400.0 |    0    0  336  747 | com.example.tunisiaheritagequest.tes[...]tivityInvoker$EmptyActivity$_12314#0
+05-06 12:43:39.576   810   810 D SurfaceFlinger:      CLIENT | 0xb400007437c57a00 | 0100 | RGBA_8888    |    0.0    0.0 1080.0 2400.0 |    0    0  336  747 | Splash Screen com.example.tunisiaheritagequest.test$_1841#0
+05-06 12:43:39.576   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a23a00 | 0100 | RGBA_8888    |    0.0    0.0 1080.0   79.0 |    0    0  336   25 | StatusBar$_1841#0
+05-06 12:43:39.576   810   810 D SurfaceFlinger:      CLIENT | 0xb40000743a0ff300 | 0100 | RGBA_8888    |    0.0    0.0   67.0  342.0 |  315  159  336  266 | com.samsung.android.app.cocktailbars[...]arservice.CocktailBarService$_7349#0
+05-06 12:43:39.576   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a23880 | 0100 | RGBA_8888    |    0.0    0.0 1080.0  126.0 |    0  708  336  747 | NavigationBar0$_1841#0
+05-06 12:43:39.576   810   810 D SurfaceFlinger:
+05-06 12:43:39.577 12118 12118 I DecorView: getCurrentDensityDpi: from real metrics. densityDpi=420 msg=resources_loaded
+05-06 12:43:39.579  7349  7349 I Utils   : HomePackage : com.sec.android.app.launcher, resumePackageName : com.example.tunisiaheritagequest
+05-06 12:43:39.581  1068  6105 D C2SoftVpxEnc: bytes generated 263
+05-06 12:43:39.581  1418  2912 I MediaSessionMonitor: Media session stopped : controllerList empty
+05-06 12:43:39.582 12118 12118 D LifecycleMonitor: Lifecycle status change: com.example.tunisiaheritagequest.MainActivity@d350f1b in: CREATED
+05-06 12:43:39.582 12118 12118 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.example.tunisiaheritagequest.MainActivity@d350f1b
+05-06 12:43:39.583   779  6108 D MDP     : DpAsyncBlit: in: job (29881 108) (336, 748, 1344, 0, C2s, P0), sec0, flush 1 Buffer 14331: plane=1 bufVA={0xa5,0x0,0x0} bufMVA={0x0,0x0,0x0} bufSize={0xf5700,0x0,0x0} proxy={0xb4000072a7c15040,0x0,0x0}fence=-1
+05-06 12:43:39.583   779  6108 D MDP     : DpAsyncBlit: out0: (336, 748, 336, 176, C8s, P0), misc: (X:0, Y:0, R:0, F:0, S:0, A:0, D:0), sec0, flush 0 Buffer 14331: plane=3 bufVA={0x6f,0x6f,0x6f} bufMVA={0x0,0x0,0x0} bufSize={0x3d5c0,0x10120,0x10120} proxy={0xb4000072a7c152c0,0x0,0x0}fence=-1
+05-06 12:43:39.583   779  6108 D MDP     : DpAsyncBlit: crop0: (0, 0, 336, 748, 0, 0, 0, 0)
+05-06 12:43:39.584 12118 12118 D ActivityLifecycle: onStart
+05-06 12:43:39.584 12118 12118 D LifecycleMonitor: Lifecycle status change: com.example.tunisiaheritagequest.MainActivity@d350f1b in: STARTED
+05-06 12:43:39.584 12118 12118 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.example.tunisiaheritagequest.MainActivity@d350f1b
+05-06 12:43:39.585 12118 12118 D ActivityLifecycle: onResume
+05-06 12:43:39.585 12118 12118 D LifecycleMonitor: Lifecycle status change: com.example.tunisiaheritagequest.MainActivity@d350f1b in: RESUMED
+05-06 12:43:39.586 12118 12118 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.example.tunisiaheritagequest.MainActivity@d350f1b
+05-06 12:43:39.586  1811  1811 D HidDeviceService: handleMessage(): msg.what=8
+05-06 12:43:39.590   810  2846 I SurfaceFlinger: [SF client] NEW(0xb40000743bc23100) for (12118:com.example.tunisiaheritagequest)
+05-06 12:43:39.593  1068  6105 D C2SoftVpxEnc: bytes generated 263
+05-06 12:43:39.596  1418  3691 D InputTransport: Input channel constructed: '849ce06', fd=907
+05-06 12:43:39.596  1418  3691 D InputTransport: Input channel constructed: '849ce06', fd=924
+05-06 12:43:39.596  1418  3691 D InputTransport: Input channel constructed: '849ce06', fd=931
+05-06 12:43:39.597   810  2846 I SurfaceFlinger: id=973 createSurf (0x0),-1 flag=80004, 849ce06 com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity#0
+05-06 12:43:39.598  1418  3691 D InputTransport: Input channel destroyed: '849ce06', fd=931
+05-06 12:43:39.600 12118 12118 I ViewRootImpl@9bf76c9[MainActivity]: setView = com.android.internal.policy.DecorView@4cea9f6 TM=true
+05-06 12:43:39.607   779  6108 D MDP     : DpAsyncBlit: in: job (29883 113) (336, 748, 1344, 0, C2s, P0), sec0, flush 0 Buffer 14332: plane=1 bufVA={0xbe,0x0,0x0} bufMVA={0x0,0x0,0x0} bufSize={0xf5700,0x0,0x0} proxy={0xb4000072a7c151c0,0x0,0x0}fence=-1
+05-06 12:43:39.607   779  6108 D MDP     : DpAsyncBlit: out0: (336, 748, 336, 176, C8s, P0), misc: (X:0, Y:0, R:0, F:0, S:0, A:0, D:0), sec0, flush 0 Buffer 14332: plane=3 bufVA={0x72,0x72,0x72} bufMVA={0x0,0x0,0x0} bufSize={0x3d5c0,0x10120,0x10120} proxy={0xb4000072a7c15140,0x0,0x0}fence=-1
+05-06 12:43:39.607   779  6108 D MDP     : DpAsyncBlit: crop0: (0, 0, 336, 748, 0, 0, 0, 0)
+05-06 12:43:39.614  1068  6105 D C2SoftVpxEnc: bytes generated 1118
+05-06 12:43:39.617   810   810 I BufferQueueProducer: [FramebufferSurface](this:0xb400007464a796e0,id:-1,api:1,p:810,c:810) queueBuffer: fps=3.57 dur=3362.83 max=3057.64 min=24.12
+05-06 12:43:39.619   810   810 D SurfaceFlinger: Display 0 HWC layers:
+05-06 12:43:39.619   810   810 D SurfaceFlinger:      DEVICE | 0xb4000074372e8900 | 0102 | RGBA_8888    |    0.0    8.0 1080.0 2400.0 |    0    0 1080 2392 | com.example.tunisiaheritagequest.tes[...]tivityInvoker$EmptyActivity$_12314#0
+05-06 12:43:39.619   810   810 D SurfaceFlinger:      DEVICE | 0xb400007437c57a00 | 0100 | RGBA_8888    |    0.0    8.0 1080.0 2400.0 |    0    0 1080 2392 | Splash Screen com.example.tunisiaheritagequest.test$_1841#0
+05-06 12:43:39.619   810   810 D SurfaceFlinger:  SOLID_COLOR |              | 0000 |  Unknown  |    0.0    0.0    0.0    0.0 |    0    0 1080 2392 | Dim Layer for - Task=200 - animating-dim#0
+05-06 12:43:39.619   810   810 D SurfaceFlinger:      CLIENT | 0xb4000074372e8780 | 0100 | RGBA_8888    |    0.0    0.0 1080.0 2001.0 |    0  399 1080 2400 | Splash Screen com.example.tunisiaheritagequest$_1841#0
+05-06 12:43:39.619   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a23a00 | 0100 | RGBA_8888    |    0.0    0.0 1080.0   79.0 |    0    0 1080   79 | StatusBar$_1841#0
+05-06 12:43:39.619   810   810 D SurfaceFlinger:      CLIENT | 0xb40000743a0ff300 | 0100 | RGBA_8888    |    0.0    0.0   67.0  342.0 | 1013  512 1080  854 | com.samsung.android.app.cocktailbars[...]arservice.CocktailBarService$_7349#0
+05-06 12:43:39.619   810   810 D SurfaceFlinger:      CLIENT | 0xb400007
+05-06 12:43:39.620   810   810 D SurfaceFlinger: 464a23880 | 0100 | RGBA_8888    |    0.0    0.0 1080.0  126.0 |    0 2274 1080 2400 | NavigationBar0$_1841#0
+05-06 12:43:39.620   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a22680 | 0140 | RGBA_8888    |    0.0    0.0 1080.0  181.0 |    0    0 1080  181 | ScreenDecorOverlay$_1841#0
+05-06 12:43:39.620   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a22800 | 0140 | RGBA_8888    |    0.0    0.0 1080.0  181.0 |    0 2219 1080 2400 | ScreenDecorOverlayBottom$_1841#0
+05-06 12:43:39.620   810   810 D SurfaceFlinger:
+05-06 12:43:39.620   810   810 D SurfaceFlinger: Display 9223372040904038156 HWC layers:
+05-06 12:43:39.620   810   810 D SurfaceFlinger:      CLIENT | 0xb4000074372e8900 | 0102 | RGBA_8888    |    0.0    8.0 1080.0 2400.0 |    0    0  336  745 | com.example.tunisiaheritagequest.tes[...]tivityInvoker$EmptyActivity$_12314#0
+05-06 12:43:39.620   810   810 D SurfaceFlinger:      CLIENT | 0xb400007437c57a00 | 0100 | RGBA_8888    |    0.0    8.0 1080.0 2400.0 |    0    0  336  745 | Splash Screen com.example.tunisiaheritagequest.test$_1841#0
+05-06 12:43:39.620   810   810 D SurfaceFlinger:      CLIENT |              | 0000 |  Unknown  |    0.0    0.0    0.0    0.0 |    0    0  336  745 | Dim Layer for - Task=200 - animating-dim#0
+05-06 12:43:39.620   810   810 D SurfaceFlinger:      CLIENT | 0xb4000074372e8780 | 0100 | RGBA_8888    |    0.0    0.0 1080.0 2001.0 |    0  124  336  747 | Splash Screen com.example.tunisiaheritagequest$_1841#0
+05-06 12:43:39.620   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a23a00 | 0100 | RGBA_8888    |    0.0    0.0 1080.0   79.0 |    0    0  336   25 | StatusBar$_1841#0
+05-06 12:43:39.620   810   810 D SurfaceFlinger:      CLIENT | 0xb40000743a0ff300 | 0100 | RGBA_8888    |    0.0    0.0   67.0  342.0 |  315  159  336  266 | com.samsung.android.app.cocktailbars[...]arservice.CocktailBarService$_7349#0
+05-06 12:43:39.620   810   810 D SurfaceFlinger:      C
+05-06 12:43:39.620   810   810 D SurfaceFlinger: LIENT | 0xb400007464a23880 | 0100 | RGBA_8888    |    0.0    0.0 1080.0  126.0 |    0  708  336  747 | NavigationBar0$_1841#0
+05-06 12:43:39.620   810   810 D SurfaceFlinger:
+05-06 12:43:39.631  2245  2269 I RecentModel: onTaskStackChangedBackground
+05-06 12:43:39.644  1068  6105 D C2SoftVpxEnc: bytes generated 991
+05-06 12:43:39.662   779  6108 D MDP     : DpAsyncBlit: in: job (29887 113) (336, 748, 1344, 0, C2s, P0), sec0, flush 1 Buffer 14334: plane=1 bufVA={0xb9,0x0,0x0} bufMVA={0x0,0x0,0x0} bufSize={0xf5700,0x0,0x0} proxy={0xb4000072a7c15200,0x0,0x0}fence=-1
+05-06 12:43:39.662   779  6108 D MDP     : DpAsyncBlit: out0: (336, 748, 336, 176, C8s, P0), misc: (X:0, Y:0, R:0, F:0, S:0, A:0, D:0), sec0, flush 0 Buffer 14334: plane=3 bufVA={0x72,0x72,0x72} bufMVA={0x0,0x0,0x0} bufSize={0x3d5c0,0x10120,0x10120} proxy={0xb4000072a7c15180,0x0,0x0}fence=-1
+05-06 12:43:39.662   779  6108 D MDP     : DpAsyncBlit: crop0: (0, 0, 336, 748, 0, 0, 0, 0)
+05-06 12:43:39.672  1068  6105 D C2SoftVpxEnc: bytes generated 1023
+05-06 12:43:39.674  1418  3691 V WindowManager: Relayout Window{849ce06 u0 com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity}: viewVisibility=0 req=1080x2400 d0
+05-06 12:43:39.676   810  2846 E BufferQueueDebug: [com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity$_12118#0](this:0xb4000074376ec948,id:-1,api:0,p:-1,c:-1) id info cannot be read from 'com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity$_12118#0'
+05-06 12:43:39.676   810  2846 I BufferQueueDebug: [com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity$_12118#0](this:0xb4000074376ec948,id:-1,api:0,p:-1,c:-1) BufferQueue core=(810:/system/bin/surfaceflinger)
+05-06 12:43:39.676  1082  1178 D connsyslogger: idx=0 Bootup Log: 4 log files! filecount=5
+05-06 12:43:39.676  1082  1178 D connsyslogger: idx=1 Bootup Log: 4 log files! filecount=5
+05-06 12:43:39.676  1082  1178 D connsyslogger: idx=2 Bootup Log: 4 log files! filecount=5
+05-06 12:43:39.676  1082  1178 D connsyslogger: idx=3 Bootup Log: 0 log files! filecount=5
+05-06 12:43:39.676   810  2846 I SurfaceFlinger: id=974 createSurf (1x1),-3 flag=40004, com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity$_12118#0
+05-06 12:43:39.677  1082  1215 I connsyslogger: thrLogWriter: LogBuf=225.500000KB,idx=1
+05-06 12:43:39.678  2245  2260 I id.app.launche: NativeAlloc concurrent copying GC freed 110906(5258KB) AllocSpace objects, 16(1432KB) LOS objects, 50% free, 6023KB/11MB, paused 154us,68us total 244.584ms
+05-06 12:43:39.680   810  2846 I SurfaceFlinger: id=975 createSurf (0x0),-1 flag=24000, Surface(name=b853e97 StatusBar)/@0x1603b54 - animation-leash of insets_animation#0
+05-06 12:43:39.682   810  2846 I SurfaceFlinger: id=976 createSurf (0x0),-1 flag=24000, Surface(name=e47567e NavigationBar0)/@0x3a3ca43 - animation-leash of insets_animation#0
+05-06 12:43:39.684  1418  3691 V WindowManager: Relayout hash=849ce06, pid=12118: mAttrs={(0,0)(fillxfill) sim={adjust=pan forwardNavigation} ty=BASE_APPLICATION wanim=0x1030303
+05-06 12:43:39.684  1418  3691 V WindowManager:   fl=81810100
+05-06 12:43:39.684  1418  3691 V WindowManager:   pfl=12020040
+05-06 12:43:39.684  1418  3691 V WindowManager:   apr=LIGHT_NAVIGATION_BARS
+05-06 12:43:39.684  1418  3691 V WindowManager:   bhv=DEFAULT
+05-06 12:43:39.684  1418  3691 V WindowManager:   fitSides= naviIconColor=0
+05-06 12:43:39.684  1418  3691 V WindowManager:   sfl=100000}
+05-06 12:43:39.685  1841  1841 D NavigationBar: onSystemBarAttributesChanged() -  displayId:0, appearance:16 (APPEARANCE_LIGHT_NAVIGATION_BARS ), navbarColorManagedByIme:false
+05-06 12:43:39.686 12118 12118 I BufferQueueConsumer: [](id:2f5600000001,api:0,p:-1,c:12118) connect: controlledByApp=false
+05-06 12:43:39.687 12118 12118 I BLASTBufferQueue: [ViewRootImpl@9bf76c9[MainActivity]#1] constructor()
+05-06 12:43:39.689 12118 12118 I ViewRootImpl@9bf76c9[MainActivity]: Relayout returned: old=(0,0,1080,2400) new=(0,0,1080,2400) req=(1080,2400)0 dur=13 res=0x7 s={true -5476376639661084672} ch=true fn=-1
+05-06 12:43:39.690 12118 12202 I BufferQueueProducer: [ViewRootImpl@9bf76c9[MainActivity]#1(BLAST Consumer)1](id:2f5600000001,api:1,p:12118,c:12118) connect: api=1 producerControlledByApp=true
+05-06 12:43:39.691 12118 12202 D OpenGLRenderer: eglCreateWindowSurface
+05-06 12:43:39.692   779  6108 D MDP     : DpAsyncBlit: in: job (29889 112) (336, 748, 1344, 0, C2s, P0), sec0, flush 0 Buffer 14335: plane=1 bufVA={0xba,0x0,0x0} bufMVA={0x0,0x0,0x0} bufSize={0xf5700,0x0,0x0} proxy={0xb4000072a7c15080,0x0,0x0}fence=-1
+05-06 12:43:39.692   779  6108 D MDP     : DpAsyncBlit: out0: (336, 748, 336, 176, C8s, P0), misc: (X:0, Y:0, R:0, F:0, S:0, A:0, D:0), sec0, flush 0 Buffer 14335: plane=3 bufVA={0x72,0x72,0x72} bufMVA={0x0,0x0,0x0} bufSize={0x3d5c0,0x10120,0x10120} proxy={0xb4000072a7c152c0,0x0,0x0}fence=-1
+05-06 12:43:39.692   779  6108 D MDP     : DpAsyncBlit: crop0: (0, 0, 336, 748, 0, 0, 0, 0)
+05-06 12:43:39.703 12118 12118 I ViewRootImpl@9bf76c9[MainActivity]: [DP] dp(1) 1 android.view.ViewRootImpl.reportNextDraw:11420 android.view.ViewRootImpl.performTraversals:4193 android.view.ViewRootImpl.doTraversal:2919
+05-06 12:43:39.703 12118 12118 D ViewRootImpl@9bf76c9[MainActivity]: Creating frameDrawingCallback nextDrawUseBlastSync=false reportNextDraw=true hasBlurUpdates=false
+05-06 12:43:39.703 12118 12118 D ViewRootImpl@9bf76c9[MainActivity]: Creating frameCompleteCallback
+05-06 12:43:39.708   810   810 I Layer   : id=971 removedFromDrawingState Surface(name=b853e97 StatusBar)/@0x1603b54 - animation-leash of insets_animation#1 (122)
+05-06 12:43:39.708   810   810 I Layer   : id=972 removedFromDrawingState Surface(name=e47567e NavigationBar0)/@0x3a3ca43 - animation-leash of insets_animation#1 (122)
+05-06 12:43:39.708   810   810 I SurfaceFlinger: id=971 Removed Surface(name=b853e97 StatusBar)/@0x1603b54 - animation-leash of insets_animation#1 (122)
+05-06 12:43:39.708   810   810 I SurfaceFlinger: id=972 Removed Surface(name=e47567e NavigationBar0)/@0x3a3ca43 - animation-leash of insets_animation#1 (122)
+05-06 12:43:39.709   810   810 I Layer   : id=971 Destroyed Surface(name=b853e97 StatusBar)/@0x1603b54 - animation-leash of insets_animation#1
+05-06 12:43:39.709   810   810 I Layer   : id=972 Destroyed Surface(name=e47567e NavigationBar0)/@0x3a3ca43 - animation-leash of insets_animation#1
+05-06 12:43:39.711  1418  3691 D InputDispatcher: Focus request (0): 849ce06 com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity but waiting because NOT_VISIBLE
+05-06 12:43:39.712  1068  6105 D C2SoftVpxEnc: bytes generated 1017
+05-06 12:43:39.717 12118 12226 D ViewRootImpl@9bf76c9[MainActivity]: Received frameDrawingCallback frameNum=1. Creating transactionCompleteCallback=false
+05-06 12:43:39.725 12118 12202 D ViewRootImpl@9bf76c9[MainActivity]: Received frameCompleteCallback  lastAcquiredFrameNum=1 lastAttemptedDrawFrameNum=1
+05-06 12:43:39.728 12118 12118 I ViewRootImpl@9bf76c9[MainActivity]: [DP] pdf(0) 1 android.view.ViewRootImpl.lambda$addFrameCompleteCallbackIfNeeded$3$ViewRootImpl:4995 android.view.ViewRootImpl$$ExternalSyntheticLambda16.run:6 android.os.Handler.handleCallback:938
+05-06 12:43:39.728 12118 12118 I ViewRootImpl@9bf76c9[MainActivity]: [DP] rdf()
+05-06 12:43:39.728 12118 12118 D ViewRootImpl@9bf76c9[MainActivity]: reportDrawFinished (fn: -1)
+05-06 12:43:39.731 12118 12118 D InsetsSourceConsumer: ensureControlAlpha: for ITYPE_NAVIGATION_BAR on com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity
+05-06 12:43:39.733  1418  1459 W ziparchive: Unable to open '/data/app/~~92n5DcDULMzm0hau1s-jag==/com.example.tunisiaheritagequest-rb2kPNg80Ke1Yg6GNbH_aA==/base.dm': No such file or directory
+05-06 12:43:39.734   810  2846 I SurfaceFlinger: id=977 createSurf (0x0),-1 flag=24000, Surface(name=849ce06 com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity)/@0xf285b19 - animation-leash of starting_reveal#0
+05-06 12:43:39.735  1418  1459 I PkgPredictorService-SecIpmManagerServiceImpl: reportToNAP uid:10335 com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity thisTime:291
+05-06 12:43:39.736 12118 12118 D InsetsSourceConsumer: ensureControlAlpha: for ITYPE_STATUS_BAR on com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity
+05-06 12:43:39.736  1068  6105 D C2SoftVpxEnc: bytes generated 721
+05-06 12:43:39.740  1418  3691 I SemDvfsHyPerManager: acquire hyper - AMS_RESUME_TAIL/1418@14, type = -999
+05-06 12:43:39.740   793   844 I mtkpower@impl: [setMode] type:5, enabled:0
+05-06 12:43:39.740  1418  3691 I SemDvfsHyPerManager: acquire hyper - AMS_ACT_LAZY/1418@15, type = -999
+05-06 12:43:39.740   785   853 I HYPER-HAL: [RequestManager.cpp]acquire(): Acquired ID : 1026042  [1418 / 14]    HINT : AMS_RESUME_TAIL    list :
+05-06 12:43:39.740  1418  2240 W libprocessgroup: Failed to find DoNothingOlaftask profile: Success
+05-06 12:43:39.741   785   853 I mtkpower_client: perf_lock_rel, hdl:1934, tid:853
+05-06 12:43:39.741   785   853 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:853
+05-06 12:43:39.742   793   889 I libPowerHal: [perfLockRel] hdl:1934, idx:0
+05-06 12:43:39.742   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1c3c000, param:1
+05-06 12:43:39.742   793   889 I libPowerHal: [PD] (less) /proc/mcdi/state set +prefix:enable 1;
+05-06 12:43:39.743  1418  3691 D InputDispatcher: Focus entered window (0): 849ce06 com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity
+05-06 12:43:39.744  1418  1459 I ActivityTaskManager: Displayed com.example.tunisiaheritagequest/.MainActivity: +291ms
+05-06 12:43:39.744   785   853 I mtkpower_client: ret_hdl:1937
+05-06 12:43:39.744   793   889 I libPowerHal: [perfLockAcq] idx:0 hdl:1937 hint:-1 pid:785 duration:0 lock_user:vendor.samsung. => ret_hdl:1937
+05-06 12:43:39.744   793   889 I libPowerHal: [PE] (less) /proc/mcdi/state set +prefix:enable 0;
+05-06 12:43:39.744  2896  2896 E pageboostd: Received HALT command code 2
+05-06 12:43:39.745 12118 12118 I ViewRootImpl@9bf76c9[MainActivity]: MSG_WINDOW_FOCUS_CHANGED 1 1
+05-06 12:43:39.745  1841  2554 I ViewRootImpl@3160c6a[tunisiaheritagequest]: mWNT: t = android.view.SurfaceControl$Transaction@a135c37 fN = 2 android.view.SyncRtSurfaceTransactionApplier.applyTransaction:94 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0$SyncRtSurfaceTransactionApplier:71 android.view.SyncRtSurfaceTransactionApplier$$ExternalSyntheticLambda0.onFrameDraw:4
+05-06 12:43:39.745  1841  2554 I ViewRootImpl@3160c6a[tunisiaheritagequest]: mWNT: merge t to BBQ
+05-06 12:43:39.745  1841  2554 I ViewRootImpl@3160c6a[tunisiaheritagequest]: mWNT: t = android.view.SurfaceControl$Transaction@9e135a4 fN = 2 android.view.SyncRtSurfaceTransactionApplier.applyTransaction:94 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0$SyncRtSurfaceTransactionApplier:71 android.view.SyncRtSurfaceTransactionApplier$$ExternalSyntheticLambda0.onFrameDraw:4
+05-06 12:43:39.745  1841  2554 I ViewRootImpl@3160c6a[tunisiaheritagequest]: mWNT: merge t to BBQ
+05-06 12:43:39.747   785   853 I mtkpower_client: perf_lock_rel, hdl:1936, tid:853
+05-06 12:43:39.748   785   853 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:853
+05-06 12:43:39.748   785   853 I mtkpower_client: ret_hdl:1938
+05-06 12:43:39.749 12118 12118 D InputMethodManager: startInputInner - Id : 0
+05-06 12:43:39.749   793   889 I libPowerHal: [perfLockRel] hdl:1936, idx:2
+05-06 12:43:39.749   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1000000, param:-1
+05-06 12:43:39.749 12118 12118 I InputMethodManager: startInputInner - mService.startInputOrWindowGainedFocus
+05-06 12:43:39.749   785   853 I mtkpower_client: perf_lock_rel, hdl:1937, tid:853
+05-06 12:43:39.749   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1000000 param:-1
+05-06 12:43:39.750  1418  3691 D InputMethodManagerService: mDesktopModeManager null!
+05-06 12:43:39.750   793   889 I libPowerHal: [perfLockAcq] idx:3 hdl:1938 hint:-1 pid:785 duration:0 lock_user:vendor.samsung. => ret_hdl:1938
+05-06 12:43:39.750  1418  3691 V InputMethodManagerService: getDisplayIdOfInputMethodWindowToBeAdded : 0
+05-06 12:43:39.750  1418  3691 D InputMethodManagerService: checkDisplayOfStartInputAndUpdateKeyboard display Id 0last 0
+05-06 12:43:39.750  1418  3691 D InputTransport: Input channel constructed: 'ClientS', fd=931
+05-06 12:43:39.750  1418  3691 D InputTransport: Input channel destroyed: 'ClientS', fd=931
+05-06 12:43:39.750   793   889 I libPowerHal: [PE] vendor.samsung. update cmd:1000000, param:0
+05-06 12:43:39.750   793   889 I libPowerHal: [PE] vendor.samsung. update cmd:1000000 param:0
+05-06 12:43:39.751 21920 21920 I HBD     : HoneyBoardService onFinishInput
+05-06 12:43:39.751   785   853 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:853
+05-06 12:43:39.751   793   889 I libPowerHal: [perfLockRel] hdl:1937, idx:0
+05-06 12:43:39.751   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1c3c000, param:1
+05-06 12:43:39.751   793   889 I libPowerHal: [PD] (less) /proc/mcdi/state set +prefix:enable 1;
+05-06 12:43:39.752 21920 21920 I HBD     : a IC have been unbinding,  InputConnectionWrapper{idHash=#5ef2e22 mMissingMethods=}
+05-06 12:43:39.752 21920 21920 I HBD     : HoneyBoardService [PF_CL][onFinishInput]  618154 ns
+05-06 12:43:39.752   785   853 I mtkpower_client: ret_hdl:1939
+05-06 12:43:39.752 21920 21920 I HBD     : HoneyBoardService [IMI] onStartInput - caller pid : 12118 , caller uid : 10335
+05-06 12:43:39.752 21920 21920 I HBD     : j updateConfigs
+05-06 12:43:39.752   785   853 I mtkpower_client: perf_lock_rel, hdl:1935, tid:853
+05-06 12:43:39.752 21920 21920 I HBD     : j isEnabledNightMode : false
+05-06 12:43:39.752   793   889 I libPowerHal: [perfLockAcq] idx:0 hdl:1939 hint:-1 pid:785 duration:0 lock_user:vendor.samsung. => ret_hdl:1939
+05-06 12:43:39.752 21920 21920 I HBD     : a IC have been binding, InputConnectionWrapper{idHash=#5ef2e22 mMissingMethods=}
+05-06 12:43:39.752   793   889 I libPowerHal: [PE] (less) /proc/mcdi/state set +prefix:enable 0;
+05-06 12:43:39.752 21920 21920 I HBD     : h [EditorInputType]setPrivateImeOptionsToTable privateImeOptions ( null )
+05-06 12:43:39.752   810  1601 I SurfaceFlinger: id=978 createSurf (0x0),-1 flag=24004, Surface(name=c5b91ac InputMethod)/@0x1e44e0a - animation-leash of insets_animation#0
+05-06 12:43:39.752 21920 21920 I HBD     : b incognitoMode : false
+05-06 12:43:39.752   785   853 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:853
+05-06 12:43:39.752 21920 21920 I HBD     : a needOff = true , isForceOff = false, isNullInputClass : true
+05-06 12:43:39.752   793   889 I libPowerHal: [perfLockRel] hdl:1935, idx:1
+05-06 12:43:39.752 21920 21920 I HBD     : h getDefaultInputRange : UNKNOWN
+05-06 12:43:39.753   793   889 I libPowerHal: vendor.samsung.: cpu_ctrl set cpu freq: -1 -1 -1 -1
+05-06 12:43:39.753 21920 21920 I HBD     : h getDefaultInputRange : UNKNOWN
+05-06 12:43:39.753 21920 21920 I HBD     : h getDefaultInputRange : UNKNOWN
+05-06 12:43:39.753   785   853 I mtkpower_client: ret_hdl:1940
+05-06 12:43:39.753   785   853 I mtkpower_client: perf_lock_rel, hdl:1938, tid:853
+05-06 12:43:39.753  1418  3682 D DARUtil : Device owner status not updated yet...
+05-06 12:43:39.753  1418  3682 D DARUtil : Not an enterprise user : 0
+05-06 12:43:39.753   793   889 I libPowerHal: [perfLockAcq] idx:1 hdl:1940 hint:-1 pid:785 duration:0 lock_user:vendor.samsung. => ret_hdl:1940
+05-06 12:43:39.753   793   889 I libPowerHal: vendor.samsung.: cpu_ctrl set cpu freq: 1700000 -1 -1 -1
+05-06 12:43:39.754   785   853 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:853
+05-06 12:43:39.754   793   889 I libPowerHal: [perfLockRel] hdl:1938, idx:3
+05-06 12:43:39.754   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1000000, param:-1
+05-06 12:43:39.754 21920 21920 I HBD     : a needOff = true , isForceOff = false, isNullInputClass : true
+05-06 12:43:39.754 21920 21920 I HBD     : a update cached prediction status : false
+05-06 12:43:39.754   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1000000 param:-1
+05-06 12:43:39.754 21920 21920 I HBD     : h getDefaultInputRange : UNKNOWN
+05-06 12:43:39.754 21920 21920 I HBD     : a currentState : 0
+05-06 12:43:39.755   785   853 I mtkpower_client: ret_hdl:1941
+05-06 12:43:39.755   793   889 I libPowerHal: [perfLockAcq] idx:2 hdl:1941 hint:-1 pid:785 duration:0 lock_user:vendor.samsung. => ret_hdl:1941
+05-06 12:43:39.755   793   889 I libPowerHal: [PE] vendor.samsung. update cmd:1000000, param:0
+05-06 12:43:39.755   793   889 I libPowerHal: [PE] vendor.samsung. update cmd:1000000 param:0
+05-06 12:43:39.755   785   853 I HYPER-HAL: [RequestManager.cpp]releaseLocked(): Released ID : 1046209
+05-06 12:43:39.757  1418  2948 D MotionRecognitionService: values = 100.0
+05-06 12:43:39.757  1418  2948 D MotionRecognitionService: onReceive lux: 100.0  action:
+05-06 12:43:39.757  1418  2948 D MotionRecognitionService: Inject brightness form Cam 100.0
+05-06 12:43:39.757  1418  2948 D MotionRecognitionService: Inject calibrated lux
+05-06 12:43:39.758  1418  3682 D InputMethodManagerServicePhysicalKey: isConnectedDexOnPC false
+05-06 12:43:39.759  1418  3682 D InputMethodManagerService: isImeSwitcherDisabledPackage : false
+05-06 12:43:39.760   783   783 I SensorsHub: AutoBrightnessSensor::injectSensorData: camLux 100
+05-06 12:43:39.760 21920 21920 I HBD     : h load selected json path : /data/user/0/com.samsung.android.honeyboard/files/selected.json
+05-06 12:43:39.761  1841  2553 I ViewRootImpl@3160c6a[tunisiaheritagequest]: mWNT: t = android.view.SurfaceControl$Transaction@413ff0d fN = 3 android.view.SyncRtSurfaceTransactionApplier.applyTransaction:94 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0$SyncRtSurfaceTransactionApplier:71 android.view.SyncRtSurfaceTransactionApplier$$ExternalSyntheticLambda0.onFrameDraw:4
+05-06 12:43:39.761  1841  2553 I ViewRootImpl@3160c6a[tunisiaheritagequest]: mWNT: merge t to BBQ
+05-06 12:43:39.762 21920 21920 I HBD     : h load selected json info : {"version":"4.1","currentLanguageOrder":0,"selected":[{"activeOptionList":["auto_replace","auto_spacing"],"engName":"French","id":1441799,"inputType":"azerty","isUsed":true}]}
+05-06 12:43:39.762 21920 21920 I HBD     : a [UpdatePolicy] [post] a: 0 cl: 1441799 kit: [0/2] vt: 0 ir: 1
+05-06 12:43:39.765 21920 21920 I HBD     : HoneyBoardService [PF_OP][onStartInput]  12648616 ns
+05-06 12:43:39.768  1068  6105 D C2SoftVpxEnc: bytes generated 870
+05-06 12:43:39.774   810   810 D SurfaceFlinger: Display 0 HWC layers:
+05-06 12:43:39.774   810   810 D SurfaceFlinger:      DEVICE | 0xb4000074372e8900 | 0102 | RGBA_8888    |    0.0   62.0 1080.0 2400.0 |    0    0 1080 2338 | com.example.tunisiaheritagequest.tes[...]tivityInvoker$EmptyActivity$_12314#0
+05-06 12:43:39.774   810   810 D SurfaceFlinger:      DEVICE | 0xb400007437c57a00 | 0100 | RGBA_8888    |    0.0   62.0 1080.0 2400.0 |    0    0 1080 2338 | Splash Screen com.example.tunisiaheritagequest.test$_1841#0
+05-06 12:43:39.774   810   810 D SurfaceFlinger:  SOLID_COLOR |              | 0000 |  Unknown  |    0.0    0.0    0.0    0.0 |    0    0 1080 2338 | Dim Layer for - Task=200 - animating-dim#0
+05-06 12:43:39.774   810   810 D SurfaceFlinger:      CLIENT | 0xb400007462e2ea80 | 0102 | RGBA_8888    |    0.0    0.0 1080.0 2354.0 |    0   46 1080 2400 | com.example.tunisiaheritagequest/com[...]aheritagequest.MainActivity$_12118#0
+05-06 12:43:39.774   810   810 D SurfaceFlinger:      CLIENT | 0xb4000074372e8780 | 0100 | RGBA_8888    |    0.0    0.0 1080.0 2354.0 |    0   46 1080 2400 | Splash Screen com.example.tunisiaheritagequest$_1841#0
+05-06 12:43:39.774   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a23a00 | 0100 | RGBA_8888    |    0.0    0.0 1080.0   79.0 |    0    0 1080   79 | StatusBar$_1841#0
+05-06 12:43:39.774   810   810 D SurfaceFlinger:      CLIENT | 0xb400007
+05-06 12:43:39.774   810   810 D SurfaceFlinger: 43a0ff300 | 0100 | RGBA_8888    |    0.0    0.0   67.0  342.0 | 1013  512 1080  854 | com.samsung.android.app.cocktailbars[...]arservice.CocktailBarService$_7349#0
+05-06 12:43:39.774   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a23880 | 0100 | RGBA_8888    |    0.0    0.0 1080.0  126.0 |    0 2274 1080 2400 | NavigationBar0$_1841#0
+05-06 12:43:39.774   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a22680 | 0140 | RGBA_8888    |    0.0    0.0 1080.0  181.0 |    0    0 1080  181 | ScreenDecorOverlay$_1841#0
+05-06 12:43:39.774   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a22800 | 0140 | RGBA_8888    |    0.0    0.0 1080.0  181.0 |    0 2219 1080 2400 | ScreenDecorOverlayBottom$_1841#0
+05-06 12:43:39.774   810   810 D SurfaceFlinger:
+05-06 12:43:39.774   810   810 D SurfaceFlinger: Display 9223372040904038156 HWC layers:
+05-06 12:43:39.774   810   810 D SurfaceFlinger:      CLIENT | 0xb4000074372e8900 | 0102 | RGBA_8888    |    0.0   62.0 1080.0 2400.0 |    0    0  336  728 | com.example.tunisiaheritagequest.tes[...]tivityInvoker$EmptyActivity$_12314#0
+05-06 12:43:39.774   810   810 D SurfaceFlinger:      CLIENT | 0xb400007437c57a00 | 0100 | RGBA_8888    |    0.0   62.0 1080.0 2400.0 |    0    0  336  728 | Splash Screen com.example.tunisiaheritagequest.test$_1841#0
+05-06 12:43:39.774   810   810 D SurfaceFlinger:      CLIENT |              | 0000 |  Unknown  |    0.0    0.0    0.0    0.0 |    0    0  336  728 | Dim Layer for - Task=200 - animating-dim#0
+05-06 12:43:39.774   810   810 D SurfaceFlinger:      CLIENT | 0xb400007462e2ea80 | 0102 | RGBA_8888    |    0.0    0.0 1080.0 2354.0 |    0   14  336  747 | com.example.tunisiaheritagequest/com[...]aheritagequest.MainActivity$_12118#0
+05-06 12:43:39.774   810   810 D SurfaceFlinger:      CLIENT | 0xb4000074372e8780 | 0100 | RGBA_8888    |    0.0    0.0 1080.0 2354.0 |    0   14  336  747 | Splash Screen com.example.tunisiaheritagequest$_1841#0
+05-06 12:43:39.774   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a23a00 | 0100 | RGBA_8888    |    0.0    0.0 1080.0   79.0 |    0    0  336   25 | StatusBar$_1841#0
+05-06 12:43:39.774   810   810 D SurfaceFlinger:      C
+05-06 12:43:39.774   810   810 D SurfaceFlinger: LIENT | 0xb40000743a0ff300 | 0100 | RGBA_8888    |    0.0    0.0   67.0  342.0 |  315  159  336  266 | com.samsung.android.app.cocktailbars[...]arservice.CocktailBarService$_7349#0
+05-06 12:43:39.774   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a23880 | 0100 | RGBA_8888    |    0.0    0.0 1080.0  126.0 |    0  708  336  747 | NavigationBar0$_1841#0
+05-06 12:43:39.774   810   810 D SurfaceFlinger:
+05-06 12:43:39.776  1841  2554 I ViewRootImpl@3160c6a[tunisiaheritagequest]: mWNT: t = android.view.SurfaceControl$Transaction@547bec2 fN = 4 android.view.SyncRtSurfaceTransactionApplier.applyTransaction:94 android.view.SyncRtSurfaceTransactionApplier.lambda$scheduleApply$0$SyncRtSurfaceTransactionApplier:71 android.view.SyncRtSurfaceTransactionApplier$$ExternalSyntheticLambda0.onFrameDraw:4
+05-06 12:43:39.776  1841  2554 I ViewRootImpl@3160c6a[tunisiaheritagequest]: mWNT: merge t to BBQ
+05-06 12:43:39.776   810   810 I Layer   : id=959 removedFromDrawingState Surface(name=c5b91ac InputMethod)/@0x1e44e0a - animation-leash of insets_animation#1 (122)
+05-06 12:43:39.799  1068  6105 D C2SoftVpxEnc: bytes generated 802
+05-06 12:43:39.810  1841  1952 D OpenGLRenderer: setSurface called with nullptr
+05-06 12:43:39.810  1841  1952 D OpenGLRenderer: setSurface() destroyed EGLSurface
+05-06 12:43:39.810  1841  1952 D OpenGLRenderer: destroyEglSurface
+05-06 12:43:39.812  1841  1952 I BufferQueueProducer: [ViewRootImpl@3160c6a[tunisiaheritagequest]#62(BLAST Consumer)62](id:7310000003e,api:1,p:1841,c:1841) disconnect: api 1
+05-06 12:43:39.813  1418  3691 V WindowManager: Relayout Window{8a527e8 u0 Splash Screen com.example.tunisiaheritagequest}: viewVisibility=8 req=1080x2400 d0
+05-06 12:43:39.815   810  2846 I SurfaceFlinger: id=979 createSurf (0x0),-1 flag=24000, Surface(name=8a527e8 Splash Screen com.example.tunisiaheritagequest)/@0xf75e48d - animation-leash of window_animation#0
+05-06 12:43:39.818  1418  3691 V WindowManager: Relayout hash=8a527e8, pid=1841: mAttrs={(0,0)(fillxfill) sim={adjust=pan} ty=APPLICATION_STARTING fmt=TRANSLUCENT wanim=0x1030303
+05-06 12:43:39.818  1418  3691 V WindowManager:   fl=81030118
+05-06 12:43:39.818  1418  3691 V WindowManager:   pfl=36000010
+05-06 12:43:39.818  1418  3691 V WindowManager:   apr=LIGHT_STATUS_BARS LIGHT_NAVIGATION_BARS
+05-06 12:43:39.818  1418  3691 V WindowManager:   bhv=DEFAULT
+05-06 12:43:39.818  1418  3691 V WindowManager:   fitSides= naviIconColor=0}
+05-06 12:43:39.819  1841  1902 I ViewRootImpl@3160c6a[tunisiaheritagequest]: Relayout returned: old=(0,0,1080,2400) new=(0,0,1080,2400) req=(1080,2400)8 dur=6 res=0x5 s={false 0} ch=true fn=5
+05-06 12:43:39.819  1841  1902 I ViewRootImpl@3160c6a[tunisiaheritagequest]: dispatchDetachedFromWindow
+05-06 12:43:39.820  1418  3691 D InputTransport: Input channel destroyed: '8a527e8', fd=921
+05-06 12:43:39.820  1418  3691 W InputManager-JNI: Input channel object '8a527e8 Splash Screen com.example.tunisiaheritagequest (client)' was disposed without first being removed with the input manager!
+05-06 12:43:39.820  1418  3691 D InputTransport: Input channel destroyed: '8a527e8', fd=922
+05-06 12:43:39.823  1841  1902 D InputTransport: Input channel destroyed: '8a527e8', fd=178
+05-06 12:43:39.836  1068  6105 D C2SoftVpxEnc: bytes generated 12193
+05-06 12:43:39.836   810   810 I Layer   : id=977 removedFromDrawingState Surface(name=849ce06 com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity)/@0xf285b19 - animation-leash of starting_reveal#0 (123)
+05-06 12:43:39.863  1841  2679 I BLASTBufferQueue: [ViewRootImpl@3160c6a[tunisiaheritagequest]#62] destructor()
+05-06 12:43:39.863  1841  2679 I BufferQueueConsumer: [ViewRootImpl@3160c6a[tunisiaheritagequest]#62(BLAST Consumer)62](id:7310000003e,api:0,p:-1,c:1841) disconnect
+05-06 12:43:39.874  1068  6105 D C2SoftVpxEnc: bytes generated 15655
+05-06 12:43:39.880  7349  7349 I Utils   : isCurrentUser current = 0, ownerId = 0
+05-06 12:43:39.881  7349  7349 I TrayVisibilityController: getComputedTrayVisible : keyguardState = 1
+05-06 12:43:39.881  7349  7349 I TrayVisibilityController: updateTrayVisible: State=1 visible=1 mCurrentVisible=1 specificMode=0
+05-06 12:43:39.881  7349  7349 I TrayStateController: onNotifyUpdateTray: state=0
+05-06 12:43:39.882  1841  1841 D SecLightBarControlHelper: updateStatus(WHITE icon) NumLightStacks:0, NumStacks:1, IndexLightStack:-1, StatusBarMode:0, StatusBarState:SHD, NeedDarkFontFromWallpaper:false, isWhiteKeyguardStatusBarBySettings:false
+05-06 12:43:39.891   810   810 I Layer   : id=969 removedFromDrawingState Surface(name=Dim Layer for - Task=200 - animating-dim)/@0xda44c39 - animation-leash of dimmer#0 (123)
+05-06 12:43:39.891   810   810 I SurfaceFlinger: id=969 Removed Surface(name=Dim Layer for - Task=200 - animating-dim)/@0xda44c39 - animation-leash of dimmer#0 (123)
+05-06 12:43:39.891   810   810 I Layer   : id=969 Destroyed Surface(name=Dim Layer for - Task=200 - animating-dim)/@0xda44c39 - animation-leash of dimmer#0
+05-06 12:43:39.898  1418  3682 V WindowManager: Relayout Window{13877ec u0 NotificationShade}: viewVisibility=4 req=1080x2400 d0
+05-06 12:43:39.898   779  6108 D MDP     : DpAsyncBlit: in: job (29903 96) (336, 748, 1344, 0, C2s, P0), sec0, flush 1 Buffer 14342: plane=1 bufVA={0xba,0x0,0x0} bufMVA={0x0,0x0,0x0} bufSize={0xf5700,0x0,0x0} proxy={0xb4000072a7c15240,0x0,0x0}fence=-1
+05-06 12:43:39.898   779  6108 D MDP     : DpAsyncBlit: out0: (336, 748, 336, 176, C8s, P0), misc: (X:0, Y:0, R:0, F:0, S:0, A:0, D:0), sec0, flush 0 Buffer 14342: plane=3 bufVA={0xad,0xad,0xad} bufMVA={0x0,0x0,0x0} bufSize={0x3d5c0,0x10120,0x10120} proxy={0xb4000072a7c15180,0x0,0x0}fence=-1
+05-06 12:43:39.898   779  6108 D MDP     : DpAsyncBlit: crop0: (0, 0, 336, 748, 0, 0, 0, 0)
+05-06 12:43:39.900  1418  3682 V WindowManager: Relayout hash=13877ec, pid=1841: mAttrs={(0,0)(fillxfill) gr=TOP CENTER_VERTICAL sim={adjust=resize} layoutInDisplayCutoutMode=always ty=2040 fmt=TRANSLUCENT
+05-06 12:43:39.900  1418  3682 V WindowManager:   fl=81840048
+05-06 12:43:39.900  1418  3682 V WindowManager:   pfl=1b000000
+05-06 12:43:39.900  1418  3682 V WindowManager:   bhv=SHOW_TRANSIENT_BARS_BY_SWIPE naviIconColor=0
+05-06 12:43:39.900  1418  3682 V WindowManager:   sfl=62000}
+05-06 12:43:39.901  1841  1841 I ViewRootImpl@c256049[NotificationShade]: Relayout returned: old=(0,0,1080,2400) new=(0,0,1080,2400) req=(1080,2400)4 dur=3 res=0x1 s={false 0} ch=false fn=-1
+05-06 12:43:39.901  1068  6105 D C2SoftVpxEnc: bytes generated 12300
+05-06 12:43:39.903  1082  1177 D connsyslogger: SD_LOG_ROOT is /data/debuglogger/connsyslog/fw.
+05-06 12:43:39.903  1082  1177 D connsyslogger: systemReady:1
+05-06 12:43:39.904  1841  1841 D KeyguardBottomAreaShortcutView: updateCameraVisibility isCameraDisabled:false visible:true
+05-06 12:43:39.904  1841  1841 D KeyguardBottomAreaShortcutView: mIndicationArea margin start : 163, end : 163, bottom : 150
+05-06 12:43:39.905  1082  1082 D connsyslogger: Open FIFO for close
+05-06 12:43:39.905  1841  1841 D QS      : setQSExpansion 0.0 -116.725006
+05-06 12:43:39.905  1841  1841 D QS      : setQSExpansion 0.0 -116.725006
+05-06 12:43:39.906  1841  1841 D IndicatorGardenInputProperty: updateRotation() prv:-1 >> new:0
+05-06 12:43:39.906  1841  1841 D DeviceState: getDeviceResolutionPixelSize - currentDensity = 420 deviceDensity = 420 initialDisplaySizeFactor = 1080 currentDisplaySizeFactor = 1080 initialDisplayDensity = 420 proportionalDensity = 420 proportionalPixel = 84
+05-06 12:43:39.906  1841  1841 D DeviceState: getDeviceResolutionPixelSize - currentDensity = 420 deviceDensity = 420 initialDisplaySizeFactor = 1080 currentDisplaySizeFactor = 1080 initialDisplayDensity = 420 proportionalDensity = 420 proportionalPixel = 0
+05-06 12:43:39.906  1841  1841 D DeviceState: getDeviceResolutionPixelSize - currentDensity = 420 deviceDensity = 420 initialDisplaySizeFactor = 1080 currentDisplaySizeFactor = 1080 initialDisplayDensity = 420 proportionalDensity = 420 proportionalPixel = 0
+05-06 12:43:39.907  1068  6105 D C2SoftVpxEnc: bytes generated 2289
+05-06 12:43:39.913   810   810 I Layer   : id=966 removedFromDrawingState Splash Screen com.example.tunisiaheritagequest$_1841#0 (122)
+05-06 12:43:39.913   810   810 I Layer   : id=965 removedFromDrawingState 8a527e8 Splash Screen com.example.tunisiaheritagequest#0 (122)
+05-06 12:43:39.913   810   810 I Layer   : id=979 removedFromDrawingState Surface(name=8a527e8 Splash Screen com.example.tunisiaheritagequest)/@0xf75e48d - animation-leash of window_animation#0 (122)
+05-06 12:43:39.914   810   810 D SurfaceFlinger: App entry ending
+05-06 12:43:39.914   810   810 I SurfaceFlinger: id=965 Removed 8a527e8 Splash Screen com.example.tunisiaheritagequest#0 (122)
+05-06 12:43:39.914   810   810 D SurfaceFlinger: App entry ending
+05-06 12:43:39.915   810   810 I SurfaceFlinger: id=966 Removed Splash Screen com.example.tunisiaheritagequest$_1841#0 (122)
+05-06 12:43:39.915   810   810 D SurfaceFlinger: App entry ending
+05-06 12:43:39.915   810   810 I SurfaceFlinger: id=979 Removed Surface(name=8a527e8 Splash Screen com.example.tunisiaheritagequest)/@0xf75e48d - animation-leash of window_animation#0 (122)
+05-06 12:43:39.916   810   810 I Layer   : id=979 Destroyed Surface(name=8a527e8 Splash Screen com.example.tunisiaheritagequest)/@0xf75e48d - animation-leash of window_animation#0
+05-06 12:43:39.916   810   810 I Layer   : id=965 Destroyed 8a527e8 Splash Screen com.example.tunisiaheritagequest#0
+05-06 12:43:39.920   810   810 I BufferQueueDebug: [Splash Screen com.example.tunisiaheritagequest$_1841#0](this:0xb400007437c00948,id:-1,api:0,p:-1,c:810) onDestructor()
+05-06 12:43:39.920   810   810 I Layer   : id=966 Destroyed Splash Screen com.example.tunisiaheritagequest$_1841#0
+05-06 12:43:39.945   810   810 D SurfaceFlinger: Display 0 HWC layers:
+05-06 12:43:39.945   810   810 D SurfaceFlinger:      DEVICE | 0xb4000074372e8900 | 0102 | RGBA_8888    |    0.0   68.0 1080.0 2400.0 |    0    0 1080 2332 | com.example.tunisiaheritagequest.tes[...]tivityInvoker$EmptyActivity$_12314#0
+05-06 12:43:39.945   810   810 D SurfaceFlinger:      DEVICE | 0xb400007437c57a00 | 0100 | RGBA_8888    |    0.0   68.0 1080.0 2400.0 |    0    0 1080 2332 | Splash Screen com.example.tunisiaheritagequest.test$_1841#0
+05-06 12:43:39.945   810   810 D SurfaceFlinger:  SOLID_COLOR |              | 0000 |  Unknown  |    0.0    0.0    0.0    0.0 |    0    0 1080 2332 | Dim Layer for - Task=200 - animating-dim#0
+05-06 12:43:39.945   810   810 D SurfaceFlinger:      CLIENT | 0xb400007462e2ea80 | 0102 | RGBA_8888    |    0.0    0.0 1080.0 2396.0 |    0    4 1080 2400 | com.example.tunisiaheritagequest/com[...]aheritagequest.MainActivity$_12118#0
+05-06 12:43:39.945   810   810 D SurfaceFlinger:      CLIENT | 0xb400007462e2fc80 | 0100 | RGBA_8888    |    0.0    0.0 1080.0   79.0 |    0    0 1080   79 | StatusBar$_1841#0
+05-06 12:43:39.945   810   810 D SurfaceFlinger:      CLIENT | 0xb40000743a0ff300 | 0100 | RGBA_8888    |    0.0    0.0   67.0  342.0 | 1013  512 1080  854 | com.samsung.android.app.cocktailbars[...]arservice.CocktailBarService$_7349#0
+05-06 12:43:39.945   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a23880 | 0100 | RGBA_8888    |    0.0    0.0 1080.0  126.0 |    0 2274 1080 2400 | NavigationBar0$_1841#0
+05-06 12:43:39.945   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a22680 | 0140 | RGBA_8888    |    0.0    0.0 1080.0  181.0 |    0    0 1080  181 | ScreenDecorOverlay$_1841#0
+05-06 12:43:39.945   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a22800 | 0140 | RGBA_8888    |    0.0    0.0 1080.0  181.0 |    0 2219 1080 2400 | ScreenDecorOverlayBottom$_1841#0
+05-06 12:43:39.945   810   810 D SurfaceFlinger:
+05-06 12:43:39.945   810   810 D SurfaceFlinger: Display 9223372040904038156 HWC layers:
+05-06 12:43:39.945   810   810 D SurfaceFlinger:      CLIENT | 0xb4000074372e8900 | 0102 | RGBA_8888    |    0.0   68.0 1080.0 2400.0 |    0    0  336  726 | com.example.tunisiaheritagequest.tes[...]tivityInvoker$EmptyActivity$_12314#0
+05-06 12:43:39.945   810   810 D SurfaceFlinger:      CLIENT | 0xb400007437c57a00 | 0100 | RGBA_8888    |    0.0   68.0 1080.0 2400.0 |    0    0  336  726 | Splash Screen com.example.tunisiaheritagequest.test$_1841#0
+05-06 12:43:39.945   810   810 D SurfaceFlinger:      CLIENT |              | 0000 |  Unknown  |    0.0    0.0    0.0    0.0 |    0    0  336  726 | Dim Layer for - Task=200 - animating-dim#0
+05-06 12:43:39.945   810   810 D SurfaceFlinger:      CLIENT | 0xb400007462e2ea80 | 0102 | RGBA_8888    |    0.0    0.0 1080.0 2396.0 |    0    1  336  747 | com.example.tunisiaheritagequest/com[...]aheritagequest.MainActivity$_12118#0
+05-06 12:43:39.945   810   810 D SurfaceFlinger:      CLIENT | 0xb400007462e2fc80 | 0100 | RGBA_8888    |    0.0    0.0 1080.0   79.0 |    0    0  336   25 | StatusBar$_1841#0
+05-06 12:43:39.945   810   810 D SurfaceFlinger:      CLIENT | 0xb40000743a0ff300 | 0100 | RGBA_8888    |    0.0    0.0   67.0  342.0 |  315  159  336  266 | com.samsung.android.app.cocktailbars[...]arservice.CocktailBa
+05-06 12:43:39.945   810   810 D SurfaceFlinger: rService$_7349#0
+05-06 12:43:39.945   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a23880 | 0100 | RGBA_8888    |    0.0    0.0 1080.0  126.0 |    0  708  336  747 | NavigationBar0$_1841#0
+05-06 12:43:39.945   810   810 D SurfaceFlinger:
+05-06 12:43:39.957  1418  2948 D MotionRecognitionService: values = 100.0
+05-06 12:43:39.957  1418  2948 D MotionRecognitionService: onReceive lux: 100.0  action:
+05-06 12:43:39.957  1418  2948 D MotionRecognitionService: Inject brightness form Cam 100.0
+05-06 12:43:39.957  1418  2948 D MotionRecognitionService: Inject calibrated lux
+05-06 12:43:39.958   783   783 I SensorsHub: AutoBrightnessSensor::injectSensorData: camLux 100
+05-06 12:43:39.960   779  6108 D MDP     : DpAsyncBlit: in: job (29907 112) (336, 748, 1344, 0, C2s, P0), sec0, flush 0 Buffer 14344: plane=1 bufVA={0x77,0x0,0x0} bufMVA={0x0,0x0,0x0} bufSize={0xf5700,0x0,0x0} proxy={0xb4000072a7c151c0,0x0,0x0}fence=-1
+05-06 12:43:39.960  1068  6105 D C2SoftVpxEnc: bytes generated 15080
+05-06 12:43:39.960   779  6108 D MDP     : DpAsyncBlit: out0: (336, 748, 336, 176, C8s, P0), misc: (X:0, Y:0, R:0, F:0, S:0, A:0, D:0), sec0, flush 0 Buffer 14344: plane=3 bufVA={0x72,0x72,0x72} bufMVA={0x0,0x0,0x0} bufSize={0x3d5c0,0x10120,0x10120} proxy={0xb4000072a7c15140,0x0,0x0}fence=-1
+05-06 12:43:39.960   779  6108 D MDP     : DpAsyncBlit: crop0: (0, 0, 336, 748, 0, 0, 0, 0)
+05-06 12:43:39.963 12314 12314 I ViewRootImpl@b82e095[InstrumentationActivityInvoker$EmptyActivity]: handleAppVisibility mAppVisible=true visible=false
+05-06 12:43:39.965   810   810 D SurfaceFlinger: Display 0 HWC layers:
+05-06 12:43:39.965   810   810 D SurfaceFlinger:      DEVICE | 0xb400007462e2ea80 | 0102 | RGBA_8888    |    0.0    0.0 1080.0 2400.0 |    0    0 1080 2400 | com.example.tunisiaheritagequest/com[...]aheritagequest.MainActivity$_12118#0
+05-06 12:43:39.965   810   810 D SurfaceFlinger:      DEVICE | 0xb400007462e30b80 | 0100 | RGBA_8888    |    0.0    0.0 1080.0   79.0 |    0    0 1080   79 | StatusBar$_1841#0
+05-06 12:43:39.965   810   810 D SurfaceFlinger:      DEVICE | 0xb40000743a0ff300 | 0100 | RGBA_8888    |    0.0    0.0   67.0  342.0 | 1013  512 1080  854 | com.samsung.android.app.cocktailbars[...]arservice.CocktailBarService$_7349#0
+05-06 12:43:39.965   810   810 D SurfaceFlinger:      DEVICE | 0xb400007464a23880 | 0100 | RGBA_8888    |    0.0    0.0 1080.0  126.0 |    0 2274 1080 2400 | NavigationBar0$_1841#0
+05-06 12:43:39.965   810   810 D SurfaceFlinger:      DEVICE | 0xb400007464a22680 | 0140 | RGBA_8888    |    0.0    0.0 1080.0  181.0 |    0    0 1080  181 | ScreenDecorOverlay$_1841#0
+05-06 12:43:39.965   810   810 D SurfaceFlinger:      DEVICE | 0xb400007464a22800 | 0140 | RGBA_8888    |    0.0    0.0 1080.0  181.0 |    0 2219 1080 2400 | ScreenDecorOverlayBottom$_1841#0
+05-06 12:43:39.965   810   810 D SurfaceFlinger:
+05-06 12:43:39.966   810   810 D SurfaceFlinger: Display 9223372040904038156 HWC layers:
+05-06 12:43:39.966   810   810 D SurfaceFlinger:      CLIENT | 0xb400007462e2ea80 | 0102 | RGBA_8888    |    0.0    0.0 1080.0 2400.0 |    0    0  336  747 | com.example.tunisiaheritagequest/com[...]aheritagequest.MainActivity$_12118#0
+05-06 12:43:39.966   810   810 D SurfaceFlinger:      CLIENT | 0xb400007462e30b80 | 0100 | RGBA_8888    |    0.0    0.0 1080.0   79.0 |    0    0  336   25 | StatusBar$_1841#0
+05-06 12:43:39.966   810   810 D SurfaceFlinger:      CLIENT | 0xb40000743a0ff300 | 0100 | RGBA_8888    |    0.0    0.0   67.0  342.0 |  315  159  336  266 | com.samsung.android.app.cocktailbars[...]arservice.CocktailBarService$_7349#0
+05-06 12:43:39.966   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a23880 | 0100 | RGBA_8888    |    0.0    0.0 1080.0  126.0 |    0  708  336  747 | NavigationBar0$_1841#0
+05-06 12:43:39.966   810   810 D SurfaceFlinger:
+05-06 12:43:39.973  1068  6105 D C2SoftVpxEnc: bytes generated 11852
+05-06 12:43:39.977 12314 12337 D OpenGLRenderer: setSurface called with nullptr
+05-06 12:43:39.977 12314 12337 D OpenGLRenderer: setSurface() destroyed EGLSurface
+05-06 12:43:39.977 12314 12337 D OpenGLRenderer: destroyEglSurface
+05-06 12:43:39.978 12314 12337 I BufferQueueProducer: [ViewRootImpl@b82e095[InstrumentationActivityInvoker$EmptyActivity]#0(BLAST Consumer)0](id:301a00000000,api:1,p:12314,c:12314) disconnect: api 1
+05-06 12:43:39.984  1418  3691 V WindowManager: Relayout Window{97431f6 u0 com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity}: viewVisibility=8 req=1080x2400 d0
+05-06 12:43:39.985   810   810 I Layer   : id=954 removedFromDrawingState Splash Screen com.example.tunisiaheritagequest.test$_1841#0 (119)
+05-06 12:43:39.985   810   810 I Layer   : id=967 removedFromDrawingState Surface(name=Task=200)/@0xdf6283 - animation-leash of app_transition#0 (119)
+05-06 12:43:39.985   810   810 I Layer   : id=968 removedFromDrawingState Dim Layer for - Task=200 - animating-dim#0 (119)
+05-06 12:43:39.985   810   810 I Layer   : id=953 removedFromDrawingState e8d1417 Splash Screen com.example.tunisiaheritagequest.test#0 (119)
+05-06 12:43:39.986   810   810 I Layer   : id=970 removedFromDrawingState Surface(name=Task=201)/@0x7d3e356 - animation-leash of app_transition#0 (119)
+05-06 12:43:39.986   810   810 I SurfaceFlinger: id=968 Removed Dim Layer for - Task=200 - animating-dim#0 (119)
+05-06 12:43:39.987   810   810 D SurfaceFlinger: App entry ending
+05-06 12:43:39.987   810   810 I SurfaceFlinger: id=953 Removed e8d1417 Splash Screen com.example.tunisiaheritagequest.test#0 (119)
+05-06 12:43:39.987   810   810 D SurfaceFlinger: App entry ending
+05-06 12:43:39.988   810   810 I SurfaceFlinger: id=954 Removed Splash Screen com.example.tunisiaheritagequest.test$_1841#0 (119)
+05-06 12:43:39.988   810   810 I SurfaceFlinger: id=970 Removed Surface(name=Task=201)/@0x7d3e356 - animation-leash of app_transition#0 (119)
+05-06 12:43:39.988   810   810 I SurfaceFlinger: id=967 Removed Surface(name=Task=200)/@0xdf6283 - animation-leash of app_transition#0 (119)
+05-06 12:43:39.989   810   810 I Layer   : id=953 Destroyed e8d1417 Splash Screen com.example.tunisiaheritagequest.test#0
+05-06 12:43:39.989   810   810 I BufferQueueDebug: [Splash Screen com.example.tunisiaheritagequest.test$_1841#0](this:0xb400007437298948,id:-1,api:0,p:-1,c:810) onDestructor()
+05-06 12:43:39.989   810   810 I Layer   : id=954 Destroyed Splash Screen com.example.tunisiaheritagequest.test$_1841#0
+05-06 12:43:39.989   810   810 I Layer   : id=968 Destroyed Dim Layer for - Task=200 - animating-dim#0
+05-06 12:43:39.989   810   810 I Layer   : id=967 Destroyed Surface(name=Task=200)/@0xdf6283 - animation-leash of app_transition#0
+05-06 12:43:39.990   810   810 I Layer   : id=970 Destroyed Surface(name=Task=201)/@0x7d3e356 - animation-leash of app_transition#0
+05-06 12:43:39.990  1418  3691 V WindowManager: Relayout hash=97431f6, pid=12314: mAttrs={(0,0)(fillxfill) sim={adjust=pan forwardNavigation} ty=BASE_APPLICATION
+05-06 12:43:39.990  1418  3691 V WindowManager:   fl=81810100
+05-06 12:43:39.990  1418  3691 V WindowManager:   pfl=12020040
+05-06 12:43:39.990  1418  3691 V WindowManager:   apr=LIGHT_NAVIGATION_BARS
+05-06 12:43:39.990  1418  3691 V WindowManager:   bhv=DEFAULT
+05-06 12:43:39.990  1418  3691 V WindowManager:   fitSides= naviIconColor=0
+05-06 12:43:39.990  1418  3691 V WindowManager:   sfl=100000}
+05-06 12:43:39.993  1068  6105 D C2SoftVpxEnc: bytes generated 2981
+05-06 12:43:39.997 12314 12314 I BLASTBufferQueue: [ViewRootImpl@b82e095[InstrumentationActivityInvoker$EmptyActivity]#0] destructor()
+05-06 12:43:39.997 12314 12314 I BufferQueueConsumer: [ViewRootImpl@b82e095[InstrumentationActivityInvoker$EmptyActivity]#0(BLAST Consumer)0](id:301a00000000,api:0,p:-1,c:12314) disconnect
+05-06 12:43:40.000 12314 12314 I ViewRootImpl@b82e095[InstrumentationActivityInvoker$EmptyActivity]: Relayout returned: old=(0,0,1080,2400) new=(0,0,1080,2400) req=(1080,2400)8 dur=17 res=0x5 s={false 0} ch=true fn=2
+05-06 12:43:40.002 12314 12314 I ViewRootImpl@b82e095[InstrumentationActivityInvoker$EmptyActivity]: stopped(true) old=false
+05-06 12:43:40.013 12314 12337 D OpenGLRenderer: setSurface called with nullptr
+05-06 12:43:40.013 12314 12314 I ViewRootImpl@b82e095[InstrumentationActivityInvoker$EmptyActivity]: dispatchDetachedFromWindow
+05-06 12:43:40.014  1418  3691 D InputTransport: Input channel destroyed: '97431f6', fd=932
+05-06 12:43:40.014  1418  3691 W InputManager-JNI: Input channel object '97431f6 com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+05-06 12:43:40.015  1418  3691 D InputTransport: Input channel destroyed: '97431f6', fd=933
+05-06 12:43:40.021 12314 12314 D InputTransport: Input channel destroyed: '97431f6', fd=90
+05-06 12:43:40.022  1068  6105 D C2SoftVpxEnc: bytes generated 6044
+05-06 12:43:40.024   810   932 I SurfaceFlinger: id=980 createSurf (0x0),-1 flag=24004, Task=200#1
+05-06 12:43:40.027   810   810 I Layer   : id=962 removedFromDrawingState com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity$_12314#0 (115)
+05-06 12:43:40.028   810   810 I Layer   : id=958 removedFromDrawingState 97431f6 com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity#0 (115)
+05-06 12:43:40.028   810   810 I SurfaceFlinger: id=958 Removed 97431f6 com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity#0 (115)
+05-06 12:43:40.028   810   810 I SurfaceFlinger: id=962 Removed com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity$_12314#0 (115)
+05-06 12:43:40.028   810   810 I Layer   : id=958 Destroyed 97431f6 com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity#0
+05-06 12:43:40.028   810   810 I BufferQueueDebug: [com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity$_12314#0](this:0xb400007437c8b948,id:-1,api:0,p:-1,c:810) onDestructor()
+05-06 12:43:40.029   810   810 I Layer   : id=962 Destroyed com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity$_12314#0
+05-06 12:43:40.033  1068  6105 D C2SoftVpxEnc: bytes generated 2228
+05-06 12:43:40.038  2245  2245 I RecentsView: onTaskRemoved() taskId : 200
+05-06 12:43:40.038  2245  2245 I RecentsView: onTaskRemoved() taskId : 200
+05-06 12:43:40.047   810   810 I Layer   : id=952 removedFromDrawingState ActivityRecord{3941328 u0 com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity t200}#0 (113)
+05-06 12:43:40.047   810   810 I Layer   : id=951 removedFromDrawingState Task=200#0 (113)
+05-06 12:43:40.047   810   810 I Layer   : id=980 removedFromDrawingState Task=200#1 (113)
+05-06 12:43:40.048   810   810 I SurfaceFlinger: id=952 Removed ActivityRecord{3941328 u0 com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity t200}#0 (113)
+05-06 12:43:40.048   810   810 I SurfaceFlinger: id=980 Removed Task=200#1 (113)
+05-06 12:43:40.048   810   810 I Layer   : id=952 Destroyed ActivityRecord{3941328 u0 com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity t200}#0
+05-06 12:43:40.048   810   810 I Layer   : id=980 Destroyed Task=200#1
+05-06 12:43:40.054  1068  6105 D C2SoftVpxEnc: bytes generated 1556
+05-06 12:43:40.073  1068  6105 D C2SoftVpxEnc: bytes generated 1239
+05-06 12:43:40.080   779  6108 D MDP     : DpAsyncBlit: in: job (29919 111) (336, 748, 1344, 0, C2s, P0), sec0, flush 1 Buffer 14350: plane=1 bufVA={0x76,0x0,0x0} bufMVA={0x0,0x0,0x0} bufSize={0xf5700,0x0,0x0} proxy={0xb4000072a7c151c0,0x0,0x0}fence=-1
+05-06 12:43:40.080   779  6108 D MDP     : DpAsyncBlit: out0: (336, 748, 336, 176, C8s, P0), misc: (X:0, Y:0, R:0, F:0, S:0, A:0, D:0), sec0, flush 0 Buffer 14350: plane=3 bufVA={0x70,0x70,0x70} bufMVA={0x0,0x0,0x0} bufSize={0x3d5c0,0x10120,0x10120} proxy={0xb4000072a7c15180,0x0,0x0}fence=-1
+05-06 12:43:40.080   779  6108 D MDP     : DpAsyncBlit: crop0: (0, 0, 336, 748, 0, 0, 0, 0)
+05-06 12:43:40.092  1068  6105 D C2SoftVpxEnc: bytes generated 1177
+05-06 12:43:40.107  1068  6105 D C2SoftVpxEnc: bytes generated 1124
+05-06 12:43:40.112   779  6108 D MDP     : DpAsyncBlit: in: job (29923 112) (336, 748, 1344, 0, C2s, P0), sec0, flush 0 Buffer 14352: plane=1 bufVA={0xa0,0x0,0x0} bufMVA={0x0,0x0,0x0} bufSize={0xf5700,0x0,0x0} proxy={0xb4000072a7c15200,0x0,0x0}fence=-1
+05-06 12:43:40.112   779  6108 D MDP     : DpAsyncBlit: out0: (336, 748, 336, 176, C8s, P0), misc: (X:0, Y:0, R:0, F:0, S:0, A:0, D:0), sec0, flush 0 Buffer 14352: plane=3 bufVA={0x71,0x71,0x71} bufMVA={0x0,0x0,0x0} bufSize={0x3d5c0,0x10120,0x10120} proxy={0xb4000072a7c15140,0x0,0x0}fence=-1
+05-06 12:43:40.112   779  6108 D MDP     : DpAsyncBlit: crop0: (0, 0, 336, 748, 0, 0, 0, 0)
+05-06 12:43:40.122  1068  6105 D C2SoftVpxEnc: bytes generated 1488
+05-06 12:43:40.144  1068  6105 D C2SoftVpxEnc: bytes generated 1636
+05-06 12:43:40.158  1418  2948 D MotionRecognitionService: values = 100.0
+05-06 12:43:40.158  1418  2948 D MotionRecognitionService: onReceive lux: 100.0  action:
+05-06 12:43:40.158  1418  2948 D MotionRecognitionService: Inject brightness form Cam 100.0
+05-06 12:43:40.158  1418  2948 D MotionRecognitionService: Inject calibrated lux
+05-06 12:43:40.158   783   783 I SensorsHub: AutoBrightnessSensor::injectSensorData: camLux 100
+05-06 12:43:40.163  1068  6105 D C2SoftVpxEnc: bytes generated 1549
+05-06 12:43:40.178  1068  6105 D C2SoftVpxEnc: bytes generated 1277
+05-06 12:43:40.184   810   810 I BufferQueueProducer: [VDS-studio.screen.sharing:0 SCRATCH](this:0xb40000743a10de40,id:-1,api:1,p:810,c:810) queueBuffer: fps=43.85 dur=1003.39 max=79.76 min=12.19
+05-06 12:43:40.185   779   916 I hwcomposer: [HWCDisplay] [Display_2 (type:2)] fps:43.861839,dur:1003.15,max:79.46,min:11.78
+05-06 12:43:40.187   810   810 I BufferQueueProducer: [VDS-studio.screen.sharing:0 SINK](this:0xb40000743a10ddb0,id:-1,api:1,p:810,c:810) queueBuffer: fps=43.88 dur=1002.71 max=79.42 min=11.13
+05-06 12:43:40.188   779   916 I hwcomposer: [HWCDisplay] [Display_0 (type:1)] fps:43.893982,dur:1002.42,max:79.15,min:11.12
+05-06 12:43:40.195  1068  6105 D BufferPoolAccessor2.0: bufferpool2 0xb400007951a3ec28 : 66(212622 size) total buffers - 1(1134 size) used buffers - 401/914 (recycle/alloc) - 528/913 (fetch/transfer)
+05-06 12:43:40.195  1068  6105 D C2SoftVpxEnc: bytes generated 1134
+05-06 12:43:40.211  1068  6105 D C2SoftVpxEnc: bytes generated 1119
+05-06 12:43:40.228  1068  6105 D C2SoftVpxEnc: bytes generated 1112
+05-06 12:43:40.245  1068  6105 D C2SoftVpxEnc: bytes generated 1112
+05-06 12:43:40.266  1068  6105 D C2SoftVpxEnc: bytes generated 1112
+05-06 12:43:40.278  1068  6105 D C2SoftVpxEnc: bytes generated 1112
+05-06 12:43:40.294  1068  6105 D C2SoftVpxEnc: bytes generated 1112
+05-06 12:43:40.310  1068  6105 D C2SoftVpxEnc: bytes generated 1224
+05-06 12:43:40.339  1068  6105 D C2SoftVpxEnc: bytes generated 13840
+05-06 12:43:40.350   785 12363 I mtkpower_client: perf_lock_rel, hdl:1939, tid:12363
+05-06 12:43:40.350   785 12363 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:12363
+05-06 12:43:40.351   793   889 I libPowerHal: [perfLockRel] hdl:1939, idx:0
+05-06 12:43:40.351   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1c3c000, param:1
+05-06 12:43:40.351   793   889 I libPowerHal: [PD] (less) /proc/mcdi/state set +prefix:enable 1;
+05-06 12:43:40.352   785 12363 I mtkpower_client: ret_hdl:1942
+05-06 12:43:40.353   785 12363 I mtkpower_client: perf_lock_rel, hdl:1941, tid:12363
+05-06 12:43:40.353   793   889 I libPowerHal: [perfLockAcq] idx:3 hdl:1942 hint:-1 pid:785 duration:0 lock_user:vendor.samsung. => ret_hdl:1942
+05-06 12:43:40.353   793   889 I libPowerHal: [PE] (less) /proc/mcdi/state set +prefix:enable 0;
+05-06 12:43:40.354   785 12363 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:12363
+05-06 12:43:40.354   793   889 I libPowerHal: [perfLockRel] hdl:1941, idx:2
+05-06 12:43:40.354   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1000000, param:-1
+05-06 12:43:40.355   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1000000 param:-1
+05-06 12:43:40.356   785 12363 I mtkpower_client: ret_hdl:1943
+05-06 12:43:40.356   785 12363 I HYPER-HAL: [RequestManager.cpp]releaseLocked(): Released ID : 1026042
+05-06 12:43:40.359  1418  2948 D MotionRecognitionService: values = 100.0
+05-06 12:43:40.359  1418  2948 D MotionRecognitionService: onReceive lux: 100.0  action:
+05-06 12:43:40.359  1418  2948 D MotionRecognitionService: Inject brightness form Cam 100.0
+05-06 12:43:40.359  1418  2948 D MotionRecognitionService: Inject calibrated lux
+05-06 12:43:40.360   793   889 I libPowerHal: [perfLockAcq] idx:0 hdl:1943 hint:-1 pid:785 duration:0 lock_user:vendor.samsung. => ret_hdl:1943
+05-06 12:43:40.360   783   783 I SensorsHub: AutoBrightnessSensor::injectSensorData: camLux 100
+05-06 12:43:40.360   793   889 I libPowerHal: [PE] vendor.samsung. update cmd:1000000, param:0
+05-06 12:43:40.360   793   889 I libPowerHal: [PE] vendor.samsung. update cmd:1000000 param:0
+05-06 12:43:40.366  1068  6105 D C2SoftVpxEnc: bytes generated 1555
+05-06 12:43:40.378  1068  6105 D C2SoftVpxEnc: bytes generated 659
+05-06 12:43:40.411  1068  6105 D C2SoftVpxEnc: bytes generated 1582
+05-06 12:43:40.411  1811  1927 D BtGatt.GattService: onScanResult to scannerId: 6- eventType=0x1b, addressType=1, address=CC8684_B, primaryPhy=1, secondaryPhy=0, advertisingSid=0xff, txPower=127, rssi=-48, periodicAdvInt=0x0
+05-06 12:43:40.426  1068  6105 D C2SoftVpxEnc: bytes generated 1119
+05-06 12:43:40.442  1068  6105 D C2SoftVpxEnc: bytes generated 1029
+05-06 12:43:40.459  1068  6105 D C2SoftVpxEnc: bytes generated 910
+05-06 12:43:40.463  1418  1736 D NetdEventListenerService: DNS Requested by : 0, 10091, 7
+05-06 12:43:40.477  1068  6105 D C2SoftVpxEnc: bytes generated 845
+05-06 12:43:40.492  1068  6105 D C2SoftVpxEnc: bytes generated 747
+05-06 12:43:40.509  1068  6105 D C2SoftVpxEnc: bytes generated 609
+05-06 12:43:40.526  1068  6105 D C2SoftVpxEnc: bytes generated 531
+05-06 12:43:40.543  1068  6105 D C2SoftVpxEnc: bytes generated 509
+05-06 12:43:40.559  1068  6105 D C2SoftVpxEnc: bytes generated 509
+05-06 12:43:40.560  1418  2948 D MotionRecognitionService: values = 100.0
+05-06 12:43:40.560  1418  2948 D MotionRecognitionService: onReceive lux: 100.0  action:
+05-06 12:43:40.560  1418  2948 D MotionRecognitionService: Inject brightness form Cam 100.0
+05-06 12:43:40.560  1418  2948 D MotionRecognitionService: Inject calibrated lux
+05-06 12:43:40.560   783   783 I SensorsHub: AutoBrightnessSensor::injectSensorData: camLux 100
+05-06 12:43:40.576  1068  6105 D C2SoftVpxEnc: bytes generated 508
+05-06 12:43:40.593  1068  6105 D C2SoftVpxEnc: bytes generated 729
+05-06 12:43:40.615   780   841 D BatteryDump: wait_for_battery_event : occurred : change@/devices/platform/samsung_mobile_device/samsung_mobile_device:battery/power_supply/battery
+05-06 12:43:40.618   780   780 E android.hardware.health@2.1-service-samsung: Could not open /sys/class/power_supply/battery/lrp
+05-06 12:43:40.618  1068  6105 D BufferPoolAccessor2.0: bufferpool2 0xb400007951a3ec28 : 66(193784 size) total buffers - 1(794 size) used buffers - 407/937 (recycle/alloc) - 545/936 (fetch/transfer)
+05-06 12:43:40.619  1068  6105 D C2SoftVpxEnc: bytes generated 794
+05-06 12:43:40.623  1418  1595 D MotionRecognitionService: [SAR]  onReceive : ACTION_BATTERY_CHANGED, Plugged: 2
+05-06 12:43:40.623  1418  1595 I MotionRecognitionService: [TA] In/out: true, curr state: 1
+05-06 12:43:40.623  1418  1418 D PhoneWindowManagerExt: ACTION_BATTERY_CHANGED - Level=22, status=2
+05-06 12:43:40.623  1418  1418 D SemWifiApBroadcastReceiver: Received : android.intent.action.BATTERY_CHANGED
+05-06 12:43:40.625  1775  1775 D SemBigDataInfoController: Intent : android.intent.action.BATTERY_CHANGED
+05-06 12:43:40.625  1775  1775 D SemBigDataInfoController: Intent : android.intent.action.BATTERY_CHANGED
+05-06 12:43:40.626  1841  1841 I PowerUI : mBootCompleted = true |  mFullyConnected = true
+05-06 12:43:40.626  1841  1841 D PowerUI : priorPlugType = 2 mPlugType = 2 priorBatteryStatus = 2 mBatteryStatus = 2
+05-06 12:43:40.626  1841  1841 I PowerUI : oldMisalign : false, curMisalign : false
+05-06 12:43:40.627  1841  1841 D PowerUI.Notification: showChargingNotice oldChargingType : 1 currentChargingType : 1 oldChargingTime : 24196000 mChargingTime : 24196000
+05-06 12:43:40.627  1841  1841 D PowerUI.Notification: There is no change about charging status, so return!
+05-06 12:43:40.627  1841  1841 D PowerUI : Battery swelling mode - priorBatterySwellingMode = 0 mBatterySwellingMode = 0 mBatteryStatus = 2
+05-06 12:43:40.627  1841  1841 I PowerUI : mBatteryMiscEvent = 65536
+05-06 12:43:40.628  1068  6105 D C2SoftVpxEnc: bytes generated 709
+05-06 12:43:40.629  1841  6463 D PowerUI.Notification: 1. restoreScreenTimeOut - saved_value : :
+05-06 12:43:40.629  1841  6463 E PowerUI.Notification: no saved value, so we do nothing !!
+05-06 12:43:40.629  1841  1841 D KeyguardUpdateMonitor: received broadcast android.intent.action.BATTERY_CHANGED
+05-06 12:43:40.629  1841  1841 I AODBatteryManager: updateBatteryData: ACTION_BATTERY_CHANGED
+05-06 12:43:40.630  1841  1841 I AODBatteryManager: saveBatteryData : AOD BatteryData [mBatteryLevel=22, mBatteryStatus=CHARGING, mBatteryPlugType=USB, mBatteryPlugged=true, mRemainingChargeTime=24196000, mBatteryChargingType=1, mBatteryChargerType=NORMAL, mBatteryOnline=USB, mBatterySwellingMode=NONE, mBatteryProtectMode=false]
+05-06 12:43:40.644  1068  6105 D C2SoftVpxEnc: bytes generated 871
+05-06 12:43:40.645  1418  1769 I ChimeraAggressivePolicyHandler: executePolicy() - triggerSource: TRIGGER_SOURCE_LMKD
+05-06 12:43:40.646  1418  1769 I ChimeraAggressivePolicyHandler: available memory: 1441808, free memory target: 819200, quit chimera
+05-06 12:43:40.648  1841  1841 D QS      : setQSExpansion 0.0 -116.725006
+05-06 12:43:40.650  1841  1841 D QS      : setQSExpansion 0.0 -116.725006
+05-06 12:43:40.650  1841  1841 V SecQSFragmentAnimatorBase: setQsExpansionPosition 0.0
+05-06 12:43:40.650  1841  1841 V QsExpandAnimator: setQsExpansionPosition 0.0 0
+05-06 12:43:40.651  1841  1841 D QS      : setQSExpansion 0.0 -116.725006
+05-06 12:43:40.652  1841  1841 D IndicatorGardenInputProperty: updateRotation() prv:-1 >> new:0
+05-06 12:43:40.652  1841  1841 D DeviceState: getDeviceResolutionPixelSize - currentDensity = 420 deviceDensity = 420 initialDisplaySizeFactor = 1080 currentDisplaySizeFactor = 1080 initialDisplayDensity = 420 proportionalDensity = 420 proportionalPixel = 84
+05-06 12:43:40.652  1841  1841 D DeviceState: getDeviceResolutionPixelSize - currentDensity = 420 deviceDensity = 420 initialDisplaySizeFactor = 1080 currentDisplaySizeFactor = 1080 initialDisplayDensity = 420 proportionalDensity = 420 proportionalPixel = 0
+05-06 12:43:40.652  1841  1841 D DeviceState: getDeviceResolutionPixelSize - currentDensity = 420 deviceDensity = 420 initialDisplaySizeFactor = 1080 currentDisplaySizeFactor = 1080 initialDisplayDensity = 420 proportionalDensity = 420 proportionalPixel = 0
+05-06 12:43:40.653  1841  1841 D KeyguardUpdateMonitor: handleBatteryUpdate
+05-06 12:43:40.662   810   810 I BufferQueueProducer: [StatusBar$_1841#0](this:0xb400007437c99948,id:-1,api:0,p:-1,c:810) queueBuffer: fps=11.86 dur=1518.09 max=624.74 min=16.14
+05-06 12:43:40.670  1068  6105 D C2SoftVpxEnc: bytes generated 22657
+05-06 12:43:40.679  1068  6105 D C2SoftVpxEnc: bytes generated 2598
+05-06 12:43:40.709  1068  6105 D C2SoftVpxEnc: bytes generated 951
+05-06 12:43:40.728  1068  6105 D C2SoftVpxEnc: bytes generated 986
+05-06 12:43:40.745   810   810 I BufferQueueProducer: [com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity$_12118#0](this:0xb4000074376ec948,id:-1,api:0,p:-1,c:810) queueBuffer: fps=35.83 dur=1004.67 max=326.30 min=16.67
+05-06 12:43:40.746  1068  6105 D C2SoftVpxEnc: bytes generated 1493
+05-06 12:43:40.760  1418  2948 D MotionRecognitionService: values = 100.0
+05-06 12:43:40.760  1418  2948 D MotionRecognitionService: onReceive lux: 100.0  action:
+05-06 12:43:40.760  1418  2948 D MotionRecognitionService: Inject brightness form Cam 100.0
+05-06 12:43:40.760  1418  2948 D MotionRecognitionService: Inject calibrated lux
+05-06 12:43:40.761   783   783 I SensorsHub: AutoBrightnessSensor::injectSensorData: camLux 100
+05-06 12:43:40.764  1068  6105 D C2SoftVpxEnc: bytes generated 1567
+05-06 12:43:40.780  1068  6105 D C2SoftVpxEnc: bytes generated 1676
+05-06 12:43:40.797  1068  6105 D C2SoftVpxEnc: bytes generated 1113
+05-06 12:43:40.814  1068  6105 D C2SoftVpxEnc: bytes generated 942
+05-06 12:43:40.831  1068  6105 D C2SoftVpxEnc: bytes generated 739
+05-06 12:43:40.848  1068  6105 D C2SoftVpxEnc: bytes generated 542
+05-06 12:43:40.862  1068  6105 D C2SoftVpxEnc: bytes generated 431
+05-06 12:43:40.878  1068  6105 D C2SoftVpxEnc: bytes generated 405
+05-06 12:43:40.895  1068  6105 D C2SoftVpxEnc: bytes generated 399
+05-06 12:43:40.912  1068  6105 D BufferPoolAccessor2.0: bufferpool2 0xb400007951a3ec28 : 66(168042 size) total buffers - 1(400 size) used buffers - 407/954 (recycle/alloc) - 562/953 (fetch/transfer)
+05-06 12:43:40.913  1068  6105 D C2SoftVpxEnc: bytes generated 400
+05-06 12:43:40.930  1068  6105 D C2SoftVpxEnc: bytes generated 399
+05-06 12:43:40.951   785 12312 I HYPER-HAL: [RequestManager.cpp]releaseLocked(): Released ID : 6324361
+05-06 12:43:40.961  1418  2948 D MotionRecognitionService: values = 100.0
+05-06 12:43:40.961  1418  2948 D MotionRecognitionService: onReceive lux: 100.0  action:
+05-06 12:43:40.961  1418  2948 D MotionRecognitionService: Inject brightness form Cam 100.0
+05-06 12:43:40.961  1418  2948 D MotionRecognitionService: Inject calibrated lux
+05-06 12:43:40.961   783   783 I SensorsHub: AutoBrightnessSensor::injectSensorData: camLux 100
+05-06 12:43:40.998  1068  6105 D C2SoftVpxEnc: bytes generated 23966
+05-06 12:43:41.034  1068  6105 D C2SoftVpxEnc: bytes generated 2105
+05-06 12:43:41.050  1068  6105 D C2SoftVpxEnc: bytes generated 1413
+05-06 12:43:41.065  1068  6105 D C2SoftVpxEnc: bytes generated 945
+05-06 12:43:41.080  1068  6105 D C2SoftVpxEnc: bytes generated 765
+05-06 12:43:41.097  1068  6105 D C2SoftVpxEnc: bytes generated 743
+05-06 12:43:41.113  1068  6105 D C2SoftVpxEnc: bytes generated 694
+05-06 12:43:41.129  1068  6105 D C2SoftVpxEnc: bytes generated 367
+05-06 12:43:41.146  1068  6105 D C2SoftVpxEnc: bytes generated 338
+05-06 12:43:41.161  1418  2948 D MotionRecognitionService: values = 100.0
+05-06 12:43:41.161  1418  2948 D MotionRecognitionService: onReceive lux: 100.0  action:
+05-06 12:43:41.161  1418  2948 D MotionRecognitionService: Inject brightness form Cam 100.0
+05-06 12:43:41.161  1418  2948 D MotionRecognitionService: Inject calibrated lux
+05-06 12:43:41.162   783   783 I SensorsHub: AutoBrightnessSensor::injectSensorData: camLux 100
+05-06 12:43:41.163  1068  6105 D C2SoftVpxEnc: bytes generated 333
+05-06 12:43:41.181  1068  6105 D C2SoftVpxEnc: bytes generated 331
+05-06 12:43:41.188   810   810 I BufferQueueProducer: [VDS-studio.screen.sharing:0 SCRATCH](this:0xb40000743a10de40,id:-1,api:1,p:810,c:810) queueBuffer: fps=52.78 dur=1004.25 max=49.76 min=15.14
+05-06 12:43:41.189   779   916 I hwcomposer: [HWCDisplay] [Display_2 (type:2)] fps:52.771118,dur:1004.34,max:49.66,min:15.29
+05-06 12:43:41.191   810   810 I BufferQueueProducer: [VDS-studio.screen.sharing:0 SINK](this:0xb40000743a10ddb0,id:-1,api:1,p:810,c:810) queueBuffer: fps=52.75 dur=1004.76 max=49.65 min=15.29
+05-06 12:43:41.192   779   916 I hwcomposer: [HWCDisplay] [Display_0 (type:1)] fps:52.745811,dur:1004.82,max:49.75,min:15.32
+05-06 12:43:41.200  1068  6105 D C2SoftVpxEnc: bytes generated 331
+05-06 12:43:41.221  1068  6105 D C2SoftVpxEnc: bytes generated 331
+05-06 12:43:41.238  1068  6105 D C2SoftVpxEnc: bytes generated 331
+05-06 12:43:41.248  1068  6105 D C2SoftVpxEnc: bytes generated 331
+05-06 12:43:41.258  2590  2590 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.libs.gmscorelogger.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+05-06 12:43:41.263  1068  6105 D C2SoftVpxEnc: bytes generated 331
+05-06 12:43:41.273   793   879 I libPerfCtl: xgfGetFPS pid:-1 fps:0
+05-06 12:43:41.273   793   879 I libPerfCtl: xgfGetFPS ioctl_ret:-1
+05-06 12:43:41.306  1068  6105 D C2SoftVpxEnc: bytes generated 49007
+05-06 12:43:41.319  1068  6105 D C2SoftVpxEnc: bytes generated 4041
+05-06 12:43:41.332  1068  6105 D C2SoftVpxEnc: bytes generated 4888
+05-06 12:43:41.348  1068  6105 D C2SoftVpxEnc: bytes generated 1632
+05-06 12:43:41.362  1418  2948 D MotionRecognitionService: values = 100.0
+05-06 12:43:41.362  1418  2948 D MotionRecognitionService: onReceive lux: 100.0  action:
+05-06 12:43:41.362  1418  2948 D MotionRecognitionService: Inject brightness form Cam 100.0
+05-06 12:43:41.362  1418  2948 D MotionRecognitionService: Inject calibrated lux
+05-06 12:43:41.363   783   783 I SensorsHub: AutoBrightnessSensor::injectSensorData: camLux 100
+05-06 12:43:41.366  1068  6105 D C2SoftVpxEnc: bytes generated 1361
+05-06 12:43:41.384  1068  6105 D BufferPoolAccessor2.0: bufferpool2 0xb400007951a3ec28 : 66(213846 size) total buffers - 1(1482 size) used buffers - 413/977 (recycle/alloc) - 579/976 (fetch/transfer)
+05-06 12:43:41.384  1068  6105 D C2SoftVpxEnc: bytes generated 1482
+05-06 12:43:41.395  1811  1927 D BtGatt.GattService: onScanResult to scannerId: 6- eventType=0x1b, addressType=1, address=EDCD31_B, primaryPhy=1, secondaryPhy=0, advertisingSid=0xff, txPower=127, rssi=-62, periodicAdvInt=0x0
+05-06 12:43:41.401  1068  6105 D C2SoftVpxEnc: bytes generated 1354
+05-06 12:43:41.420  1068  6105 D C2SoftVpxEnc: bytes generated 1517
+05-06 12:43:41.421 12118 12118 V MediaPlayer-JNI: native_setup
+05-06 12:43:41.421 12118 12118 V MediaPlayerNative: constructor
+05-06 12:43:41.422 12118 12118 V MediaPlayerNative: setListener
+05-06 12:43:41.424 12118 12118 V MediaPlayer-JNI: setParameter: key 1400
+05-06 12:43:41.424 12118 12118 V MediaPlayerNative: MediaPlayer::setParameter(1400)
+05-06 12:43:41.424 12118 12118 V MediaPlayer-JNI: set_session_id(): 897
+05-06 12:43:41.424 12118 12118 V MediaPlayerNative: MediaPlayer::setAudioSessionId(897)
+05-06 12:43:41.434  1068  6105 D C2SoftVpxEnc: bytes generated 1464
+05-06 12:43:41.436 12118 12118 V MediaPlayer-JNI: setDataSourceFD: fd 127
+05-06 12:43:41.436 12118 12118 V MediaPlayerNative: setDataSource(127, 698848, 53402)
+05-06 12:43:41.439  1019 23487 V MediaPlayerService: Create new client(23) from AttributionSourceState{pid: 12118, uid: 10335, packageName: com.example.tunisiaheritagequest, attributionTag: (null), token: {no toString() implemented}, renouncedPermissions: (null), next: []},
+05-06 12:43:41.440  1019 23487 V MediaPlayerService: setDataSource fd=8, offset=698848, length=53402
+05-06 12:43:41.440  1019 23487 V MediaPlayerService: st_dev  = 66324
+05-06 12:43:41.440  1019 23487 V MediaPlayerService: st_mode = 33188
+05-06 12:43:41.440  1019 23487 V MediaPlayerService: st_uid  = 1000
+05-06 12:43:41.440  1019 23487 V MediaPlayerService: st_gid  = 1000
+05-06 12:43:41.440  1019 23487 V MediaPlayerService: st_size = 10497873
+05-06 12:43:41.440  1019 23487 V MediaPlayerService: player type = 4
+05-06 12:43:41.442  1019 23487 D NuPlayerDriver: NuPlayerDriver(0xef203240) created, clientPid(12118)
+05-06 12:43:41.450  1068  6105 D C2SoftVpxEnc: bytes generated 1769
+05-06 12:43:41.454  1019 23487 V AudioSink: AudioOutput(897)
+05-06 12:43:41.454  1019 23487 V NuPlayerDriver: setDataSource(0xef203240) file(8)
+05-06 12:43:41.454  1019 23487 V NuPlayer: setDataSourceAsync fd 8/698848/53402 source: 0xef06e800
+05-06 12:43:41.454  1019 12371 V NuPlayer: kWhatSetAudioSink
+05-06 12:43:41.454  1019 12371 V NuPlayer: kWhatSetDataSource
+05-06 12:43:41.455 12118 12118 V MediaPlayerNative: setVideoSurfaceTexture
+05-06 12:43:41.455  1019 23487 V MediaPlayerService: [23] setVideoSurfaceTexture(0x0)
+05-06 12:43:41.455 12118 12118 V MediaPlayerNative: prepare
+05-06 12:43:41.455  1019 23487 V MediaPlayerService: [23] setParameter(1400)
+05-06 12:43:41.455  1019 23487 V MediaPlayerService: setAudioAttributes_l() usage=0 content=0 flags=0x800 tags=
+05-06 12:43:41.458  1019 23487 E AudioSystem: invalid attributes { Content type: AUDIO_CONTENT_TYPE_UNKNOWN Usage: AUDIO_USAGE_UNKNOWN Source: AUDIO_SOURCE_INVALID Flags: 0x800 Tags:  } when converting to stream
+05-06 12:43:41.458  1019 23487 V MediaPlayerService: [23] prepareAsync
+05-06 12:43:41.458  1019 23487 V NuPlayerDriver: prepareAsync(0xef203240)
+05-06 12:43:41.458  1019 23487 V NuPlayer: prepareAsync
+05-06 12:43:41.458  1019 12371 V NuPlayer: onMessageReceived kWhatPrepare
+05-06 12:43:41.458  1019 12371 I MediaMonitor: MediaMonitor()
+05-06 12:43:41.460   785 12313 I mtkpower_client: perf_lock_rel, hdl:1942, tid:12313
+05-06 12:43:41.460   937  1176 I DrmManagerService(Native): value of perm = 2 return true from DRM FW
+05-06 12:43:41.461   785 12313 I mtkpower_client: perf_lock_rel, hdl:1940, tid:12313
+05-06 12:43:41.461   793   889 I libPowerHal: [perfLockRel] hdl:1942, idx:3
+05-06 12:43:41.461   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1c3c000, param:1
+05-06 12:43:41.462   793   889 I libPowerHal: [PD] (less) /proc/mcdi/state set +prefix:enable 1;
+05-06 12:43:41.462   937  1176 E SEC_DRM_PLUGIN_Omafl: OmaPlugin::onOpenDecryptSession(fd)::Drm2IsDrmFileByExtFd::file is NOT DRM by extension
+05-06 12:43:41.462   785 12313 I mtkpower_client: perf_lock_rel, hdl:1943, tid:12313
+05-06 12:43:41.463   793   889 I libPowerHal: [perfLockRel] hdl:1940, idx:1
+05-06 12:43:41.463   793   889 I libPowerHal: vendor.samsung.: cpu_ctrl set cpu freq: -1 -1 -1 -1
+05-06 12:43:41.464   793   889 I libPowerHal: [perfLockRel] hdl:1943, idx:0
+05-06 12:43:41.464   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1000000, param:-1
+05-06 12:43:41.464   785 12313 I HYPER-HAL: [RequestManager.cpp]releaseLocked(): Released ID : 1024609
+05-06 12:43:41.464  1019 12372 D GenericSource: FileSource remote
+05-06 12:43:41.465   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1000000 param:-1
+05-06 12:43:41.467  1068  6105 D C2SoftVpxEnc: bytes generated 1223
+05-06 12:43:41.476  1017  1017 I MediaExtractorFactory: Created an extractor 'SECWAVExtractor' with confidence 0.31
+05-06 12:43:41.480  1019 12372 I AnotherPacketSource: setFormat() : audio/raw
+05-06 12:43:41.480  1019 12371 V NuPlayer: onSourceNotify() kWhatFlagsChanged  FLAG_CAN_PAUSE: 1  FLAG_CAN_SEEK_BACKWARD: 1
+05-06 12:43:41.480  1019 12371 V NuPlayer: 				 FLAG_CAN_SEEK_FORWARD: 1  FLAG_CAN_SEEK: 1  FLAG_DYNAMIC_DURATION: 0
+05-06 12:43:41.480  1019 12371 V NuPlayer: 				 FLAG_SECURE: 0  FLAG_PROTECTED: 0
+05-06 12:43:41.480  1017  1017 D MediaBufferGroup: creating MemoryDealer
+05-06 12:43:41.481  1019 12372 V NuPlayer: Source::notifyPrepared 0
+05-06 12:43:41.481  1019 12371 V NuPlayer: prepare posted successfully.
+05-06 12:43:41.481  1019 12371 I NuPlayer: ORmode enabled : unsupportedAudio = 0, unsupportedVideo = 0, mHaveAudioTrack = 1, mHaveVideoTrack = 0
+05-06 12:43:41.481  1019 12371 V MediaPlayerService: [23] notify (200, 10973, 0)
+05-06 12:43:41.481  1019 12371 V NuPlayer: NuPlayer::onSourceNotify Source::kWhatPrepared source: 0xef06e800
+05-06 12:43:41.481 12118 12304 V MediaPlayerNative: message received msg=200, ext1=10973, ext2=0
+05-06 12:43:41.482 12118 12304 W MediaPlayerNative: info/warning (10973, 0)
+05-06 12:43:41.483  1019 12371 V NuPlayer: extractMetadata Tracks : 1
+05-06 12:43:41.484  1019 12372 I GenericSource: readBuffer(Audio) mode = 0, EOS
+05-06 12:43:41.485  1019 12371 V NuPlayer: enableInbandTextFromExtr
+05-06 12:43:41.486  1019 12371 V NuPlayerDriver: notifyPrepareCompleted 0
+05-06 12:43:41.486  1019 12371 V MediaPlayerService: [23] notify (1, 0, 0)
+05-06 12:43:41.486 12118 12304 V MediaPlayerNative: message received msg=1, ext1=0, ext2=0
+05-06 12:43:41.486 12118 12304 V MediaPlayerNative: MediaPlayer::notify() prepared
+05-06 12:43:41.486 12118 12304 V MediaPlayerNative: signal application thread
+05-06 12:43:41.487 12118 12118 V MediaPlayerNative: prepare complete - status=0
+05-06 12:43:41.487  1068  6105 D C2SoftVpxEnc: bytes generated 1213
+05-06 12:43:41.490 12118 12118 V MediaPlayerNative: invoke 76
+05-06 12:43:41.490  1019 23487 V NuPlayer: getTrackInfo
+05-06 12:43:41.490  1019 12371 W NuPlayer: no name
+05-06 12:43:41.495  1019 23487 V MediaPlayerService: [23] enableAudioDeviceCallback, 1
+05-06 12:43:41.495  1019 23487 V AudioSink: enableAudioDeviceCallback, 1
+05-06 12:43:41.495 12118 12118 V MediaPlayer-JNI: start
+05-06 12:43:41.495 12118 12118 V MediaPlayerNative: start
+05-06 12:43:41.495  1019 23487 V MediaPlayerService: [23] setLooping(0)
+05-06 12:43:41.495  1019 23487 V MediaPlayerService: [23] setVolume(1.000000, 1.000000)
+05-06 12:43:41.495  1019 23487 V AudioSink: setVolume(1.000000, 1.000000)
+05-06 12:43:41.495  1019 23487 V MediaPlayerService: [23] setAuxEffectSendLevel(0.000000)
+05-06 12:43:41.495  1019 23487 V AudioSink: setAuxEffectSendLevel(0.000000)
+05-06 12:43:41.495  1019 23487 V MediaPlayerService: [23] start
+05-06 12:43:41.495  1418  1418 D AudioPlayerStateMonitor: Found a new active media playback. AudioPlaybackConfiguration piid:407 deviceId:0 type:android.media.MediaPlayer u/pid:10335/12118 state:started attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null sessionId:897
+05-06 12:43:41.495  1019 23487 V NuPlayerDriver: start(0xef203240), state is 4, eos is 0
+05-06 12:43:41.495  1019 12371 V NuPlayer: kWhatStart
+05-06 12:43:41.495  1019 12371 V NuPlayer: onStart: mCrypto: 0x0 (0)
+05-06 12:43:41.495  1019 12371 I GenericSource: start
+05-06 12:43:41.496  1019 12372 I GenericSource: readBuffer(Audio) mode = 0, EOS
+05-06 12:43:41.496  1019 12371 V NuPlayer: checkOffloadExceptions is true, call canOffloadStream
+05-06 12:43:41.498   805  1173 V APM_AudioPolicyManager: getOffloadSupport: SR=44100, CM=0x1, Format=0x1, StreamType=3, BitRate=0, duration=604965 us, has_video=0
+05-06 12:43:41.498   805  1173 V APM_AudioPolicyManager: getOffloadSupport: Offload denied by duration < default min(=40)
+05-06 12:43:41.499  1019 12371 I MediaClock: setPlaybackRate rate : 1.000000
+05-06 12:43:41.499  1019 12374 I NuPlayerRenderer: onConfigPlayback
+05-06 12:43:41.499  1019 12374 I MediaClock: setPlaybackRate rate : 1.000000
+05-06 12:43:41.499  1019 12374 I MediaClock: setSpeedAjust mSASpeed (0), mMinClockModificationTimeUs (80000)
+05-06 12:43:41.500  1019 12371 I NuPlayerRenderer: setDuration (604965)
+05-06 12:43:41.500  1019 12371 V NuPlayer: startPlaybackTimer() time       11530520263071 (onstart)
+05-06 12:43:41.500  1019 12371 V NuPlayer: scanning sources haveAudio=0, haveVideo=0
+05-06 12:43:41.500  1019 12374 I NuPlayerRenderer: kWhatSetRefRate - refRate(1.000000)
+05-06 12:43:41.500  1019 12371 V NuPlayer: checkOffloadExceptions is true, call canOffloadStream
+05-06 12:43:41.500   805  1173 V APM_AudioPolicyManager: getOffloadSupport: SR=44100, CM=0x1, Format=0x1, StreamType=3, BitRate=0, duration=604965 us, has_video=0
+05-06 12:43:41.500   805  1173 V APM_AudioPolicyManager: getOffloadSupport: Offload denied by duration < default min(=40)
+05-06 12:43:41.500  1019 12371 V NuPlayer: make DecoderPassThrough (audio)
+05-06 12:43:41.500  1019 12371 V NuPlayer: instantiateDecoder audio DecoderPassThrough  hasVideo: 0
+05-06 12:43:41.501  1019 12375 I NuPlayerDecoderPassThrough: onConfigure playback for audio raw data
+05-06 12:43:41.501  1019 12375 I NuPlayerDecoderPassThrough: openAudioSink_l
+05-06 12:43:41.501  1019 12374 I NuPlayerRenderer: openAudioSink: open AudioSink in NON-offload mode audioFormat : 1, flags : 0
+05-06 12:43:41.501  1019 12374 V AudioSink: +++ close
+05-06 12:43:41.501  1019 12374 V AudioSink: --- close
+05-06 12:43:41.510  1068  6105 D C2SoftVpxEnc: bytes generated 998
+05-06 12:43:41.515   805  1173 V APM_AudioPolicyManager: selectOutput new bestOutput 13 criteria 0 0 0 0 0 1 0 2
+05-06 12:43:41.515  1418  1680 D AS.SoundAliveHelper: notify dvfs state : 2, screen : true
+05-06 12:43:41.515   805  1173 V APM_AudioPolicyManager: getOutput() stream 3 selected devices {type:0x2,@:}, output 13
+05-06 12:43:41.516   805  1173 V APM_AudioPolicyManager: selectOutput new bestOutput 13 criteria 0 0 0 0 0 1 0 2
+05-06 12:43:41.516   805  1173 V APM_AudioPolicyManager: getOutput() stream 3 selected devices {type:0x2,@:}, output 13
+05-06 12:43:41.517   805  1173 V APM_AudioPolicyManager: selectOutput new bestOutput 13 criteria 0 0 0 0 0 1 0 2
+05-06 12:43:41.517   805  1173 V APM_AudioPolicyManager: getOutput() stream 3 selected devices {type:0x2,@:}, output 13
+05-06 12:43:41.518  1019 12374 I NuPlayerRenderer: checkAudioSinkPcmMsSetting 500
+05-06 12:43:41.518  1019 12374 V AudioSink: open(44100, 1, 0x0, 0x1, 0, 897 0x0)
+05-06 12:43:41.519   805  1173 V APM_AudioPolicyManager: selectOutput new bestOutput 13 criteria 0 0 0 0 0 1 0 2
+05-06 12:43:41.519   805  1173 V APM_AudioPolicyManager: getOutput() stream 3 selected devices {type:0x2,@:}, output 13
+05-06 12:43:41.519   805  1173 V APM_AudioPolicyManager: selectOutput new bestOutput 13 criteria 0 0 0 0 0 1 0 2
+05-06 12:43:41.520   805  1173 V APM_AudioPolicyManager: getOutput() stream 3 selected devices {type:0x2,@:}, output 13
+05-06 12:43:41.520  1019 12374 V AudioSink: no track available to recycle
+05-06 12:43:41.520  1019 12374 V AudioSink: creating new AudioTrack
+05-06 12:43:41.521  1068  6105 D C2SoftVpxEnc: bytes generated 931
+05-06 12:43:41.524  1418 12376 I VibratorController: vibratorSetFrequencyType started
+05-06 12:43:41.524   805  1173 V APM_AudioPolicyManager: getOutputForAttrInt() attributes={ Content type: AUDIO_CONTENT_TYPE_UNKNOWN Usage: AUDIO_USAGE_UNKNOWN Source: AUDIO_SOURCE_INVALID Flags: 0x800 Tags:  } stream=AUDIO_STREAM_MUSIC session 897 selectedDeviceId 0
+05-06 12:43:41.525   805  1173 V APM_AudioPolicyManager: getOutputForAttrInt() device {type:0x2,@:}, sampling rate 44100, format 0x1, channel mask 0x1, flags 0x200008 stream AUDIO_STREAM_MUSIC
+05-06 12:43:41.525   490   573 E servicemanager: Could not find android.hardware.vibrator.IVibrator/default in the VINTF manifest.
+05-06 12:43:41.525   805  1173 V APM_AudioPolicyManager: selectOutput new bestOutput 13 criteria 0 0 0 0 0 1 4 2
+05-06 12:43:41.525   805  1173 V APM_AudioPolicyManager: getOutputForAttrInt returns output 13 selectedDeviceId 3
+05-06 12:43:41.525   805  1173 V APM_AudioPolicyManager: getOutputForAttr() returns output 13 requestedPortId 0 selectedDeviceId 3 for port ID 91
+05-06 12:43:41.525  1418 12376 I VibratorController: sehSetFrequencyType hidl vendor
+05-06 12:43:41.525  1418 12376 D VibratorController: SehFrequencyType command success(4294967295).
+05-06 12:43:41.526   802   802 E SecVibrator-HAL2.2_A: sehSetFrequencyType is abnormal -1
+05-06 12:43:41.526  1418 12376 E VibratorController: sehSetFrequencyType command failed(2).
+05-06 12:43:41.527   805  1173 I AudioFlinger: nonSecFlag 0, secFlag 200000, outputFlags a
+05-06 12:43:41.527   805  1173 D AudioFlinger: Client defaulted notificationFrames to 7520 for frameCount 22560
+05-06 12:43:41.528   802   802 E SecVibrator-HAL2.2_A: >> writeNode node:/timed_output/vibrator/enable val:120
+05-06 12:43:41.530   802   802 E SecVibrator-HAL2.2_A: << writeNode node OK 4
+05-06 12:43:41.531   805  1173 D AF::TrackHandle: OpPlayAudio: track:132 usage:0 not muted
+05-06 12:43:41.533   805  1173 I AF::Track: setMixerOutConfig return default condition, mixer key 2002, thread key 202
+05-06 12:43:41.534  1019 12374 V AudioSink: deleteRecycledTrack_l
+05-06 12:43:41.534  1019 12374 V AudioSink: setVolume
+05-06 12:43:41.534  1019 12374 D AudioTrack: setVolume(1.000000, 1.000000) pid : 12118
+05-06 12:43:41.535  1019 12374 V AudioSink: updateTrack() DONE status 0
+05-06 12:43:41.535  1019 12374 V AudioSink: setPlaybackRate(1.000000 1.000000 2 0)
+05-06 12:43:41.535  1019 12374 V AudioSink: start
+05-06 12:43:41.535  1019 12374 D AudioTrack: setVolume(1.000000, 1.000000) pid : 12118
+05-06 12:43:41.536  1019 12374 I SAG_VOR_a32: VoiceActivityDetectionInit() Version Samsung VAD v3.0 a32 2020.06.22)
+05-06 12:43:41.536 12118 12118 V MediaPlayerNative: invoke 76
+05-06 12:43:41.536   805  1173 I AF::Track: setMixerOutConfig return default condition, mixer key 2002, thread key 202
+05-06 12:43:41.536   805  1173 I AudioPolicyEffectException: MySpaceHandler::checkDetachCondition media 1, ring 0, mp 1
+05-06 12:43:41.536  1019 23487 V NuPlayer: getTrackInfo
+05-06 12:43:41.536  1019 12371 W NuPlayer: no name
+05-06 12:43:41.537   805  1173 W AudioFlinger: The package name(android) provided does not correspond to the uid 1041
+05-06 12:43:41.537   762   762 D Zygote  : Forked child process 12377
+05-06 12:43:41.541  1068  6105 D C2SoftVpxEnc: bytes generated 917
+05-06 12:43:41.549   768   896 I EffectsFactory: EffectCreate() create_effect
+05-06 12:43:41.551   768   896 D MySpaceEffect: MySpace EffectCreate start - session 897
+05-06 12:43:41.551   768   896 D MySpaceEffect: MS EffectCreate - Allocating SessionNo 0 for SessionId 897
+05-06 12:43:41.551   768   896 D MySpaceEffect: MS EffectCreate - This is the first effect in current sessionId 897 sessionNo 0
+05-06 12:43:41.551   768   896 D MySpaceEffect: MySpaceEffect::MySpaceEffect ctor
+05-06 12:43:41.552   768   896 D AudioSAEffectOffload: EffectCreate : effect_type:5
+05-06 12:43:41.552   768   896 D MySpace : MySpace::Init, mSampleRate = 48000
+05-06 12:43:41.552   768   896 I MySpace : SoundAlive_3DPosisiton_Factory Create
+05-06 12:43:41.556   768   896 D MySpace : MySpace Initialize mPreset = 0
+05-06 12:43:41.557   768   896 D MySpace : MySpace::Init, mSampleRate = 48000
+05-06 12:43:41.557   768   896 D MySpace : MySpace Initialize mPreset = 0
+05-06 12:43:41.557  1068  6105 D C2SoftVpxEnc: bytes generated 744
+05-06 12:43:41.557   768   896 I MySpace : MySpace setDevice 2, 0
+05-06 12:43:41.558   805  1173 I AudioPolicyEffectException: MySpace setPreset fadein skip by no cmd
+05-06 12:43:41.559   805  1173 V APM_AudioPolicyManager: startOutput() output 13, stream 3, session 897, portId 91
+05-06 12:43:41.559   805  1173 V APM_AudioPolicyManager: selectOutputForMusicEffects activeOnly 1 output 13 flags 0x0000000a
+05-06 12:43:41.559   805  1173 V APM_AudioPolicyManager: selectOutputForMusicEffects selected output 13
+05-06 12:43:41.559   805  1173 V APM_AudioPolicyManager: getNewOutputDevices selected devices {type:0x2,@:}
+05-06 12:43:41.559   805  1173 V APM_AudioPolicyManager: setOutputDevices device {type:0x2,@:} delayMs 0
+05-06 12:43:41.559   805  1173 V APM_AudioPolicyManager: setOutputDevices() prevDevice {type:0x2,@:}
+05-06 12:43:41.559   805  1173 V APM_AudioPolicyManager: setOutputDevices: suppressing checkDeviceMuteStrategies
+05-06 12:43:41.559   805  1173 V APM_AudioPolicyManager: setOutputDevices changing device to {type:0x2,@:}
+05-06 12:43:41.562  1418  2948 D MotionRecognitionService: values = 100.0
+05-06 12:43:41.562  1418  2948 D MotionRecognitionService: onReceive lux: 100.0  action:
+05-06 12:43:41.562  1418  2948 D MotionRecognitionService: Inject brightness form Cam 100.0
+05-06 12:43:41.562  1418  2948 D MotionRecognitionService: Inject calibrated lux
+05-06 12:43:41.563   783   783 I SensorsHub: AutoBrightnessSensor::injectSensorData: camLux 100
+05-06 12:43:41.580  1068  6105 D C2SoftVpxEnc: bytes generated 10671
+05-06 12:43:41.580 12377 12377 E .app.soundaliv: Not starting debugger since process cannot load the jdwp agent.
+05-06 12:43:41.585 12377 12377 E USNET   : USNET: appName: com.sec.android.app.soundalive
+05-06 12:43:41.586 12377 12377 D ProcessState: Binder ioctl to enable oneway spam detection failed: Invalid argument
+05-06 12:43:41.587 12118 12384 D ProfileInstaller: Installing profile for com.example.tunisiaheritagequest
+05-06 12:43:41.588 12377 12377 D ActivityThread: setConscryptValidator
+05-06 12:43:41.589 12377 12377 D ActivityThread: setConscryptValidator - put
+05-06 12:43:41.589  1068  6105 D C2SoftVpxEnc: bytes generated 1731
+05-06 12:43:41.606  1068  6105 D C2SoftVpxEnc: bytes generated 1510
+05-06 12:43:41.613 12377 12377 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10113; state: DISABLED
+05-06 12:43:41.614  1811  1811 D HidDeviceService: handleMessage(): msg.what=8
+05-06 12:43:41.629  1068  6105 D C2SoftVpxEnc: bytes generated 1423
+05-06 12:43:41.645   805  1398 I MySound : setDevice 2, 2
+05-06 12:43:41.648   768   896 D DlbDlbEffect: handle_EFFECT_CMD_SET_DEVICE(device=0x00000002)
+05-06 12:43:41.648   768   896 D DlbEffectContext: setDevice(00000002)
+05-06 12:43:41.648   768   896 D DlbEndpointParamCache: setDevice(device=0x00000002)
+05-06 12:43:41.650   768   895 I MySound : setDevice 2, 2
+05-06 12:43:41.650   768   896 I MySpace : MySpace setDevice 2, 2
+05-06 12:43:41.652   768   894 D AudioALSAHardware: +createAudioPatch() num_sources [1] , num_sinks [1], handle [0x4f], current mAudioHalPatchVector size 2
+05-06 12:43:41.652   768   894 D AudioALSAStreamManager: +setParameters(), IOport = 13, keyValuePairs = routing=2
+05-06 12:43:41.652   768   894 D AudioALSAStreamManager: setParameters(), Send to mStreamOutVector[0], flag 10
+05-06 12:43:41.653   802   802 E SecVibrator-HAL2.2_A: >> writeNode node:/timed_output/vibrator/enable val:0
+05-06 12:43:41.653  1841  1917 D NetworkController: SignalStrength from intent slotId=0
+05-06 12:43:41.653   802   802 E SecVibrator-HAL2.2_A: << writeNode node OK 2
+05-06 12:43:41.654  1841  1917 D NetworkController.MobileSignalController(0/2147483647): new mSignalStrength=SignalStrength:{mCdma=Invalid,mGsm=Invalid,mWcdma=CellSignalStrengthWcdma: ss=-63 ber=99 rscp=-62 ecno=0 level=4,mTdscdma=Invalid,mLte=Invalid,mNr=Invalid,SignalBarInfo{ wcdmaLevel=4 },rat=3,primary=CellSignalStrengthWcdma}
+05-06 12:43:41.654  1841  1917 D NetworkController.MobileSignalController(0/2147483647): Display signal bar by emergency only[true][true]
+05-06 12:43:41.659   768   894 D AudioALSAStreamOut: updatePolicyDevice(), flag: 0xa, device: 0x2
+05-06 12:43:41.659   768   894 D AudioALSAStreamManager: +routingOutputDevice(), streamOut : set reopen state : false
+05-06 12:43:41.659   768   894 D AudioALSAStreamManager: +routingOutputDevice(), streamOut : set reopen state : false
+05-06 12:43:41.659   768   894 W AudioALSAStreamManager: routingOutputDevice(), flag: 0xa, output_devices == current_output_devices(0x00000002), return
+05-06 12:43:41.659   768   894 D AudioALSAHardware: -createAudioPatch() num_sources [1] , num_sinks [1], handle [0x50]
+05-06 12:43:41.659  1068  6105 D C2SoftVpxEnc: bytes generated 1446
+05-06 12:43:41.660   805  1398 D AudioFlinger: setCurDevice() 0x2
+05-06 12:43:41.661   805  1173 V APM_AudioPolicyManager: setOutputDevices() AF::createAudioPatch returned 0 patchHandle 644 num_sources 1 num_sinks 1
+05-06 12:43:41.663   805  1173 V APM_AudioPolicyManager: computeVolume: stream 10, index 9, volume 0.112202, deviceTypes 0x2
+05-06 12:43:41.663   805  1173 V APM_AudioPolicyManager: computeVolume: stream 4, index 11, volume 0.237137, deviceTypes 0x2
+05-06 12:43:41.663   805  1173 V APM_AudioPolicyManager: checkAndSetVolume cannot set volume group 3 volume when isn ot requested for comm
+05-06 12:43:41.663   805  1173 V APM_AudioPolicyManager: computeVolume: stream 8, index 0, volume 0.000000, deviceTypes 0x2
+05-06 12:43:41.663   805  1173 V APM_AudioPolicyManager: computeVolume: camera shutter sound volume 1.000000
+05-06 12:43:41.663   805  1173 V APM_AudioPolicyManager: computeVolume: stream 3, index 9, volume 0.112202, deviceTypes 0x2
+05-06 12:43:41.663   805  1173 V APM_AudioPolicyManager: computeVolume: stream 3, index 10, volume 0.141254, deviceTypes 0x2
+05-06 12:43:41.663   805  1173 V APM_AudioPolicyManager: computeVolume: stream 5, index 0, volume 0.000000, deviceTypes 0x2
+05-06 12:43:41.664   805  1173 V APM_AudioPolicyManager: computeVolume: stream 2, index 0, volume 0.000000, deviceTypes 0x2
+05-06 12:43:41.664   805  1173 V APM_AudioPolicyManager: computeVolume: stream 1, index 0, volume 0.000000, deviceTypes 0x2
+05-06 12:43:41.664   805  1173 V APM_AudioPolicyManager: computeVolume: stream 9, index 9, volume 0.298538, deviceTypes 0x2
+05-06 12:43:41.664   805  1173 V APM_AudioPolicyManager: computeVolume: stream 0, index 5, volume 0.158489, deviceTypes 0x2
+05-06 12:43:41.664   805  1173 V APM_AudioPolicyManager: computeVolume use music stream 11, stream=AUDIO_STREAM_ASSISTANT
+05-06 12:43:41.664   805  1173 V APM_AudioPolicyManager: computeVolume: stream 3, index 7, volume 0.079433, deviceTypes 0x2
+05-06 12:43:41.664   805  1173 V APM_AudioPolicyManager: computeVolume: stream 3, index 9, volume 0.112202, deviceTypes 0x2
+05-06 12:43:41.664   805  1173 V APM_AudioPolicyManager: computeVolume: stream 3, index 10, volume 0.141254, deviceTypes 0x2
+05-06 12:43:41.665   805  1173 I AudioFlinger: updateStageIndex new -1302
+05-06 12:43:41.665   805 14433 V APM_AudioPolicyManager: listAudioPorts() role 0 type 0 num_ports 0 ports 0xb400007b582fdf20
+05-06 12:43:41.665   805 14433 V APM_AudioPolicyManager: listAudioPorts() got 0 ports needed 9
+05-06 12:43:41.665   805  8442 V APM_AudioPolicyManager: listAudioPorts() role 0 type 0 num_ports 0 ports 0xb400007b582fd0a0
+05-06 12:43:41.665   805  8442 V APM_AudioPolicyManager: listAudioPorts() got 0 ports needed 9
+05-06 12:43:41.665   805  1411 V APM_AudioPolicyManager: listAudioPorts() role 0 type 0 num_ports 0 ports 0xb400007b58209ff0
+05-06 12:43:41.665   805  1411 V APM_AudioPolicyManager: listAudioPorts() got 0 ports needed 9
+05-06 12:43:41.667   805  8442 V APM_AudioPolicyManager: listAudioPorts() role 0 type 0 num_ports 9 ports 0xb400007b45c3cec0
+05-06 12:43:41.667   805  8442 V APM_AudioPolicyManager: listAudioPorts() got 9 ports needed 9
+05-06 12:43:41.667   805  1411 V APM_AudioPolicyManager: listAudioPorts() role 0 type 0 num_ports 9 ports 0xb400007b45cd1b80
+05-06 12:43:41.667   805  1411 V APM_AudioPolicyManager: listAudioPorts() got 9 ports needed 9
+05-06 12:43:41.668   805 14433 V APM_AudioPolicyManager: listAudioPorts() role 0 type 0 num_ports 9 ports 0xb400007b3a20d4c0
+05-06 12:43:41.668   805 14433 V APM_AudioPolicyManager: listAudioPorts() got 9 ports needed 9
+05-06 12:43:41.669  1068  6105 D C2SoftVpxEnc: bytes generated 1370
+05-06 12:43:41.669   805  1398 D DlbDap2Process: setParam(preg = #1[0])
+05-06 12:43:41.669   805  1398 D DlbDap2Process: setSystemGain(vol = 0)
+05-06 12:43:41.669   805  1398 D DlbDap2Process: setParam(svol = #1[-304])
+05-06 12:43:41.669   805  1398 I AudioSAEffectSecPlus: command EFFECT_CMD_SET_VOLUME left = 0.112202, right =0.112202
+05-06 12:43:41.669   805  1398 I SoundBoosterEffectPlus: SB_setVolume(0xb400007b582b1380)
+05-06 12:43:41.669   805  1398 I SoundBoosterEffectPlus: command EFFECT_CMD_SET_VOLUME left = 0.112202, right =0.112202
+05-06 12:43:41.670  1019 23487 V MediaPlayerService: [23] notify (10000, 13, 3)
+05-06 12:43:41.670  1019 12374 I MediaClock: setThreshold mThresholdTimeUsForAnchor(500000), mMinClockModificationTimeUs(80000), mMaxCorrectionTimeUs(30000)
+05-06 12:43:41.670  1019 12374 I NuPlayerRenderer: onAudioSinkChanged() getPosition : 0
+05-06 12:43:41.672  1019 12374 I NuPlayerRenderer: onQueueEOS audio finalResult : -1011
+05-06 12:43:41.672  1019 12374 I MediaClock: setPlaybackRate rate : 0.000000
+05-06 12:43:41.672  1019 12374 I NuPlayerRenderer: onDrainAudioQueue() send kWhatPollingAudioStarted audio_out : 0
+05-06 12:43:41.672  1019 12374 I NuPlayerRenderer: setAudioFirstAnchorTime mAudioFirstAnchorTimeMediaUs : -1, new mediaTimeUs : 0
+05-06 12:43:41.672  1019 12374 I MediaClock: getMediaTime_l - mAnchorTimeRealUs is '-1'
+05-06 12:43:41.672   768   894 D AudioALSAStreamOut: updateSourceMetadataV7()
+05-06 12:43:41.672   768   894 I AudioALSAStreamOut: updateSourceMetadata(), do nothing source_metadata = 0xe94d7ab0
+05-06 12:43:41.672  1019 12374 I MediaClock: getMediaTime_l - mAnchorTimeRealUs is '-1'
+05-06 12:43:41.672  1019 12371 V NuPlayer: media rendering started
+05-06 12:43:41.672  1019 12371 V MediaPlayerService: [23] notify (6, 0, 0)
+05-06 12:43:41.672 12118 12304 V MediaPlayerNative: message received msg=10000, ext1=13, ext2=3
+05-06 12:43:41.673 12118 12304 V MediaPlayerNative: message received msg=6, ext1=0, ext2=0
+05-06 12:43:41.673  1019 23487 V MediaPlayerService: [23] getRoutedDeviceId
+05-06 12:43:41.673  1019 23487 V AudioSink: getRoutedDeviceId
+05-06 12:43:41.674  1019 12372 I GenericSource: readBuffer(Audio) mode = 0, EOS
+05-06 12:43:41.677   805  1398 I SoundAlive_Interface a64: [ 0 ][ 48000 ]FlushBuffers()
+05-06 12:43:41.677   805  1173 V APM_AudioPolicyManager: listAudioPorts() role 0 type 0 num_ports 0 ports 0xb400007b540eb4a0
+05-06 12:43:41.678   805  1173 V APM_AudioPolicyManager: listAudioPorts() got 0 ports needed 9
+05-06 12:43:41.678   805 14433 V APM_AudioPolicyManager: listAudioPorts() role 0 type 0 num_ports 9 ports 0xb400007b45c3c680
+05-06 12:43:41.679   805 14433 V APM_AudioPolicyManager: listAudioPorts() got 9 ports needed 9
+05-06 12:43:41.684   768 28152 D AudioALSAStreamOut: write(), flag 0xa, usePolicyDevice: 1, output_devices: 0x2 -> 0x2(policyDevice)
+05-06 12:43:41.684   768 28152 D AudioALSAStreamManager: +syncSharedOutDevice(), originDevice/routingSharedOutDevice: 0x2/0x2, mAudioMode: 0
+05-06 12:43:41.684   768 28152 D AudioMTKGainController: setNormalVolume(), mSceneIndex = 0, stream 3, devices 0x2, index 9, mode 0x0, gainDevice 0x2
+05-06 12:43:41.684   768 28152 D AudioMTKGainController: setNormalVolume(): mVxWifiOn = 0, mVxWifiWB = 0
+05-06 12:43:41.684   768 28152 D AudioALSAStreamOut: open(), flags 10
+05-06 12:43:41.684   768 28152 D AudioALSAStreamManager: +createPlaybackHandler(), mAudioMode = 0, output_devices = 0x2, isMixerOut = 0, isBypassAurisys = 0, flag = 10, isIEMsSource = 0, isIEMsOn = 0
+05-06 12:43:41.684   768 28152 D AudioALSAStreamManager: needEnableVoip(), output_devices = 0x2, flags: 0xa, mAvailableOutputFlags: 0xe, enable: 0
+05-06 12:43:41.684   768 28152 D AudioALSAStreamManager: createPlaybackHandler(), stream_attribute_source->mIsVoWifi = 0(WB=0), mVoIPEnable = 0, mIs3GVT = 0
+05-06 12:43:41.685   768 28152 D AudioSpeechEnhanceInfo: IsAPDMNRTuningEnable(), 0
+05-06 12:43:41.685   768 28152 D AudioALSAPlaybackHandlerNormal: +open(), flag = 10, source output_devices = 0x2, audio_format = 1, buffer_size = 4096, sample_rate = 48000
+05-06 12:43:41.685   768 28152 D AudioALSADeviceParser: compare pcm success = 0, stringpair = Playback_1
+05-06 12:43:41.686  1019 23487 I MediaClock: getMediaTime_l - mAnchorTimeRealUs is '-1'
+05-06 12:43:41.686 12118 12118 V MediaPlayer-JNI: getCurrentPosition: 0 (msec)
+05-06 12:43:41.686   768 28152 D AudioALSADeviceConfigManager: ApplyDeviceTurnonSequenceByName() DeviceName = PLAYBACK1_TO_I2S1 descriptor->DeviceStatusCounte = 0
+05-06 12:43:41.691   768 28152 D AudioUtility: chooseTargetSampleRate() hiFiState 0 isDeviceSupportHiFi 0 sampleRate 48000 targetSampleRate 48000
+05-06 12:43:41.691   768 28152 D AudioALSAPlaybackHandlerBase: transferAudioFormatToPcmFormat(), audio_format(0x1) => pcm_format(0x0)
+05-06 12:43:41.691   768 28152 D AudioALSAPlaybackHandlerNormal: open(), flag = 10, mConfig: channels = 2, sample_rate(target) = 48000, period_size = 2048, period_count = 4, format = 0, avail_min = 1024, start_threshold = 8192
+05-06 12:43:41.699   768 28152 D AudioALSAPlaybackHandlerBase: openPcmDriverWithFlag(), pcm device = 0 flag = 0x8 mPcm = 0xeac23400
+05-06 12:43:41.699   768 28152 D AudioALSAPlaybackHandlerBase: CreateAurisysLibManager, ph type: 0, voip: 0, mAurisysScenario: 0
+05-06 12:43:41.700   768 28152 D aurisys_utility: input dev: 0x80000080, fmt = 0x1, fs: 48000, max fs: 48000, ch: 2, max ch: 2, ch maks: 0x3, hw_info_mask: 0x0; output dev: 0x2, fmt = 0x1, fs: 48000, max fs: 48000, ch: 2, max ch: 2, ch maks: 0x3, hw_info_mask: 0x8; task_scene: 2, audio_mode: 0, stream_type: 3, output_flags: 0xa, input_source: 0, input_flags: 0x0; network_info: 0, enhancement_feature_mask: 0x0
+05-06 12:43:41.700   768 28152 D AudioUtility: setupCustomInfoStr(), custom_info = "", (scene = , vol_level = -1, bt_codec = -1, gameChatMode = -1)
+05-06 12:43:41.700   768 28152 D aurisys_utility: lib, working fs: 48000, fmt: 0x3, frame = 0, b_interleave = 1, num_ul_ref_buf_array = 0, num_dl_ref_buf_array = 0
+05-06 12:43:41.700   768 28152 D aurisys_utility: dl in[type:2], ch: 2, ch_mask: 0x3, buf fs: 48000, buf content fs: 48000, fmt: 0x3; dl out[type:3], ch: 2, ch_mask: 0x3, buf fs: 48000, buf content fs: 48000, fmt: 0x3
+05-06 12:43:41.700   768 28152 D android.hardware.audio.service.mediatek: get_custom_info_value(), cusom_info = , key= SetAudioCustomScene, ret = -22, ptr = 0x0, value_str = , max_value_str_leng = 20
+05-06 12:43:41.700   768 28152 D AudioCompFltCustParam: audioHierarchicalParamEnable [1]
+05-06 12:43:41.700   768 28152 D AudioCompFltCustParam: getPlaybackPostProcessParameterFromXML Type/Name [5]/[PlaybackDRC]
+05-06 12:43:41.700   768 28152 D AudioCompFltCustParam: audioHierarchicalParamEnable [1]
+05-06 12:43:41.700   768 28152 D AudioCompFltCustParam: getPlaybackPostProcessParameterFromXML Type/Name [0]/[PlaybackACF]
+05-06 12:43:41.700   768 28152 D AudioCompFltCustParam: audioHierarchicalParamEnable [1]
+05-06 12:43:41.700   768 28152 D AudioCompFltCustParam: getPlaybackPostProcessParameterFromXML Type/Name [6]/[PlaybackDRC]
+05-06 12:43:41.700   768 28152 D AudioCompFltCustParam: audioHierarchicalParamEnable [1]
+05-06 12:43:41.700   768 28152 D AudioCompFltCustParam: getPlaybackPostProcessParameterFromXML Type/Name [8]/[PlaybackACF]
+05-06 12:43:41.700   768 28152 D aurisys_lib_handler: aurisys_arsi_parsing_param_file(), gProductInfo "platform=MT6768,device=a31,model=SM-A315F", file_path "/vendor/etc/audio_param", enhancement_mode 0, param_buf_size 2528, data_size 2528, custom_info
+05-06 12:43:41.701   768 28152 D aurisys_lib_handler: aurisys_arsi_create_handler(), lib_name mtk_bessound, 0xea8c1400, memory_size 72624, arsi_handler 0xea3ada80, retval 0x0
+05-06 12:43:41.701   768 28152 D aurisys_lib_handler: aurisys_arsi_create_handler(), arsi_query_process_unit_bytes, ul 0, dl 4096, retval 0
+05-06 12:43:41.701   768 28152 D aurisys_lib_manager: DL Lib, lib_name mtk_bessound, 0xea8c1400, sample_rate: 48000 => 48000, num_channels: 2 => 2, audio_format: 0x1 => 0x3, interleave: 1 => 1, frame: 0 => 0
+05-06 12:43:41.701   768 28152 D aurisys_lib_manager: DL out, sample_rate: 48000 => 48000, num_channels: 2 => 2, audio_format: 0x3 => 0x1, interleave: 1 => 1, frame: 0 => 0
+05-06 12:43:41.701   768 28152 D AudioALSAHardwareResourceManager: +startOutputDevice(), new_devices = 0x2, mOutputDevices = 0x0, mStartOutputDevicesCount = 0 SampleRate = 48000
+05-06 12:43:41.701   768 28152 D AudioSmartPaController: +dspOnBoardSpeakerOn(), SampleRate: 48000, MD_type: 0, isI2sInEchoRefEn: 0
+05-06 12:43:41.701   768 28152 D AudioALSAHardwareResourceManager: notifyOutputDeviceStatusChange(), device = 2, status = 0, sampleRate = 48000, mOpenSpeakerPathCount = 1
+05-06 12:43:41.701   768 28152 D AudioALSAStreamManager: speakerStatusChangeCb(), status = 0, sampleRate = 48000
+05-06 12:43:41.701   768 28152 D AudioALSAPlaybackHandlerNormal: -open()
+05-06 12:43:41.702   768 28152 D AudioALSAPlaybackHandlerNormal: setScreenState(), flag = 10, rate = 1024, mInterrupt = 0.021333, mode = 1, sample_rate(target) = 48000, buffer_size = 4096, channel = 2, format = 1, reduceInterruptSize = 1024
+05-06 12:43:41.703   805  1398 I AudioMixer: create resampler src 44100, 1, dst 48000, 1, q 8
+05-06 12:43:41.704  1019 12374 D AudioTrack: getTimestamp_l(91): device stall time corrected using current time 11530724697456
+05-06 12:43:41.704   768   894 D AudioALSAStreamOut: updateSourceMetadataV7()
+05-06 12:43:41.704   768   894 I AudioALSAStreamOut: updateSourceMetadata(), do nothing source_metadata = 0xe94d7ab0
+05-06 12:43:41.705   805  1398 I SoundAlive_SRC384 arch64: SoundAlive_SRC384() ID = 12 GID = 13
+05-06 12:43:41.705   805  1398 I SoundAlive_SRC384 arch64: SoundAlive_SRC384: Instance 12 Init(outFs 7, InFs 7, chnum 0, outBW 0, inBW 0)
+05-06 12:43:41.705   805  1398 I Samsung_SoundAlive_SRC arch64: SRC384 version Samsung SoundAlive SRC ver320 arch64  2021.08.04 (Cppref for ARM64, ver.300.c 32bit 07_10_2016 based)
+05-06 12:43:41.705   805  1398 D SoundAliveResampler: [SoundAliveResampler] Init+++
+05-06 12:43:41.705   805  1398 I SoundAlive_SRC384 arch64: SoundAlive_SRC384: Instance 12 Init(outFs 8, InFs 7, chnum 2, outBW 3, inBW 3)
+05-06 12:43:41.705   805  1398 I Samsung_SoundAlive_SRC arch64: SRC384 version Samsung SoundAlive SRC ver320 arch64  2021.08.04 (Cppref for ARM64, ver.300.c 32bit 07_10_2016 based)
+05-06 12:43:41.707   781  1007 D C2MtkComponentStore: setIonUsage: usage 5, flags 65539, minAlign 0, heapMask 1024 for decoder and encoder.
+05-06 12:43:41.708  1068  6105 D BufferPoolAccessor2.0: bufferpool2 0xb400007951a3ec28 : 66(232873 size) total buffers - 1(43631 size) used buffers - 413/994 (recycle/alloc) - 596/993 (fetch/transfer)
+05-06 12:43:41.708  1068  6105 D C2SoftVpxEnc: bytes generated 43631
+05-06 12:43:41.710 12377 12377 I CapsuleProvider_1.0.21: onCreate
+05-06 12:43:41.711 12377 12377 I RoutineActionProvider: onCreate() : application context is null, so use context of this
+05-06 12:43:41.713 12377 12377 I SoundAliveApplication: onCreate()
+05-06 12:43:41.714  1068  6105 D C2SoftVpxEnc: bytes generated 4821
+05-06 12:43:41.714 12377 12391 I SAContentProvider:  getType() : screen on is true
+05-06 12:43:41.715  1019 12374 D AudioTrack: getTimestamp_l(91): stale timestamp time corrected, currentTimeNanos: 11384326353755 < limitNs: 11530386605764 < mStartNs: 11530556605764
+05-06 12:43:41.715  1019 12374 W AudioTrack: getTimestamp_l(91): retrograde timestamp time corrected, 11530386605764 < 11530730076533
+05-06 12:43:41.715 12377 12377 I PreferencesManager: getInstance() : user unlocked is true
+05-06 12:43:41.718  1811  1811 D HidDeviceService: handleMessage(): msg.what=8
+05-06 12:43:41.718  1418  1680 W AS.AudioExecutor: Slow 204 in com.android.server.audio.AudioService.handleCustomMessage:11989
+05-06 12:43:41.720  1068  6105 D C2SoftVpxEnc: bytes generated 1949
+05-06 12:43:41.720 12377 12377 I PreferencesManager: getInstance() : preferences is moved to decrypted storage
+05-06 12:43:41.720 12377 12377 I PreferencesManager: PreferencesManager() : user unlocked is true
+05-06 12:43:41.721 12377 12377 I PreferencesManager: create() : preferences manager has created successfully
+05-06 12:43:41.724   805 14433 V APM_AudioPolicyManager: listAudioPorts() role 0 type 0 num_ports 0 ports 0xb400007b582fdf20
+05-06 12:43:41.724   805 14433 V APM_AudioPolicyManager: listAudioPorts() got 0 ports needed 9
+05-06 12:43:41.725   805 14433 V APM_AudioPolicyManager: listAudioPorts() role 0 type 0 num_ports 9 ports 0xb400007b45c3c780
+05-06 12:43:41.725   805 14433 V APM_AudioPolicyManager: listAudioPorts() got 9 ports needed 9
+05-06 12:43:41.728 12377 12377 I FeatureManager: FeatureManager() : soundalive features are eq_custom,adapt,dvfs_700000
+05-06 12:43:41.728 12377 12377 I FeatureManager: FeatureManager() : country code is TUNISIA
+05-06 12:43:41.728 12377 12377 I FeatureManager: FeatureManager() : product is a31xx, model is SM-A315F
+05-06 12:43:41.728 12377 12377 I AudioPathManager: isAudioPathChanged() : saved path is speaker (0), current path is speaker (0)
+05-06 12:43:41.730 12377 12377 I AudioPathManager: loadAudioPath() : loaded audio path is speaker (0)
+05-06 12:43:41.732  1418  3691 D SecContentProvider: query(), uri = 17 selection = isSettingsChangesAllowed
+05-06 12:43:41.733 12377 12377 I SoundAssistantManager: sound assistant is not installed, android.content.pm.PackageManager$NameNotFoundException: com.samsung.android.soundassistant
+05-06 12:43:41.734 12377 12377 I SoundAssistantManager: sound assistant is not installed, android.content.pm.PackageManager$NameNotFoundException: com.samsung.android.soundassistant
+05-06 12:43:41.735   768 28152 E AudioALSAPlaybackHandlerBase: -getHardwareBufferInfo(), pcm_get_htimestamp fail, ret = -1, pcm_get_error =  flag = 0xa
+05-06 12:43:41.744   805 14433 I AudioSASecPlus: setGlobalEffectInfo changed mContentType = 1, mGlobalSAPlus = 0, mGlobalTubeAmp = 0, mGlobalConcertHall = 0 , mGlobalAudioHDR = 0
+05-06 12:43:41.744   768   894 I AudioSASecPlus: setGlobalEffectInfo changed mContentType = 1, mGlobalSAPlus = 0, mGlobalTubeAmp = 0, mGlobalConcertHall = 0 , mGlobalAudioHDR = 0
+05-06 12:43:41.744   805 14433 I AudioSASecPlus: setGlobalEffectInfo changed mContentType = 1, mGlobalSAPlus = 0, mGlobalTubeAmp = 0, mGlobalConcertHall = 0 , mGlobalAudioHDR = 0
+05-06 12:43:41.744   805 14433 I AudioSASecPlus: setGlobalEffectInfo changed mContentType = 1, mGlobalSAPlus = 0, mGlobalTubeAmp = 0, mGlobalConcertHall = 0 , mGlobalAudioHDR = 0
+05-06 12:43:41.744 12377 12377 I CapsuleProvider_1.0.21: releasing initialize wait lock.
+05-06 12:43:41.745   768 28152 E AudioALSAPlaybackHandlerBase: -getHardwareBufferInfo(), pcm_get_htimestamp fail, ret = -1, pcm_get_error =  flag = 0xa
+05-06 12:43:41.751  7663  7663 I GOS:GosService: onCreate.
+05-06 12:43:41.753  7663  7663 I GOS:GosService: onBind.
+05-06 12:43:41.754 12377 12377 I GameManager: createServiceConnection() : binding game service is true
+05-06 12:43:41.755   768 28152 E AudioALSAPlaybackHandlerBase: -getHardwareBufferInfo(), pcm_get_htimestamp fail, ret = -1, pcm_get_error =  flag = 0xa
+05-06 12:43:41.761  7663  7687 I GOS:AidlService: getPermissionInfo(), callerUid: 10113
+05-06 12:43:41.763  1418  2948 D MotionRecognitionService: values = 100.0
+05-06 12:43:41.763  1418  2948 D MotionRecognitionService: onReceive lux: 100.0  action:
+05-06 12:43:41.763  1418  2948 D MotionRecognitionService: Inject brightness form Cam 100.0
+05-06 12:43:41.763  1418  2948 D MotionRecognitionService: Inject calibrated lux
+05-06 12:43:41.763   783   783 I SensorsHub: AutoBrightnessSensor::injectSensorData: camLux 100
+05-06 12:43:41.765  7663  7687 I GOS:EventCommand: subscribeEvents(), jsonParam: {"events":"GAME_RESUMED, GAME_PAUSED","intent_action_name":"com.sec.android.app.soundalive.RECEIVE_GAME_EVENTS"}
+05-06 12:43:41.766   810   810 I BufferQueueProducer: [com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity$_12118#0](this:0xb4000074376ec948,id:-1,api:0,p:-1,c:810) queueBuffer: fps=50.94 dur=1020.88 max=66.90 min=15.78
+05-06 12:43:41.767   768 28152 E AudioALSAPlaybackHandlerBase: -getHardwareBufferInfo(), pcm_get_htimestamp fail, ret = -1, pcm_get_error =  flag = 0xa
+05-06 12:43:41.767 12377 12377 I GameManager: onServiceConnected() : request result is {"successful":true}
+05-06 12:43:41.778   805  1398 I SoundAlive_Interface a64: [ 0 ][ 48000 ]Set_Preset() Preset : 0
+05-06 12:43:41.778   805  1398 I SoundAlive_PrePost: [ 0 ][ 48000 ]Set_Preset()  Preset : 0
+05-06 12:43:41.778   805  1398 I SoundAlive_Interface a64: [ 0 ][ 48000 ]Set_User_CH() : 0
+05-06 12:43:41.778   805  1398 I SoundAlive_PrePost: [ 0 ][ 48000 ]Set_User_CH() OnOff : 0
+05-06 12:43:41.791   805  1398 D AudioFlinger: mixer(0xb400007b58315b40) throttle end: throttle time(52)
+05-06 12:43:41.793  1019 12374 I NuPlayerRenderer: kWhatPollingAudioStarted clock running played_out : 3792 us, audio_out : 0 us, gap : 3792 us
+05-06 12:43:41.793  1019 12374 I NuPlayerRenderer: kWhatPollingAudioStarted update nowMediaUs : 0 us
+05-06 12:43:41.793  1019 12374 I MediaClock: setPlaybackRate rate : 1.000000
+05-06 12:43:41.793  1019 12374 I MediaClock: setSpeedAjust mSASpeed (0), mMinClockModificationTimeUs (80000)
+05-06 12:43:41.793  1019 12371 V MediaPlayerService: [23] notify (211, 0, 0)
+05-06 12:43:41.794  1019 12371 V MediaPlayerService: [23] notify (211, 0, 0)
+05-06 12:43:41.794 12118 12142 V MediaPlayerNative: message received msg=211, ext1=0, ext2=0
+05-06 12:43:41.794 12118 12142 V MediaPlayerNative: message received msg=211, ext1=0, ext2=0
+05-06 12:43:41.800  1418  1473 I libprocessgroup: Successfully killed process cgroup uid 10091 pid 9012 in 41ms
+05-06 12:43:41.804   781  1007 D C2MtkComponentStore: setIonUsage: usage 5, flags 65539, minAlign 0, heapMask 1024 for decoder and encoder.
+05-06 12:43:41.804  1068  6105 D C2SoftVpxEnc: bytes generated 59955
+05-06 12:43:41.805  1418  3553 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(uid/pid:10091/9012, [NetworkRequest [ REQUEST id=488, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10091 RequestorUid: 10091 RequestorPkg: com.microsoft.skydrive UnderlyingNetworks: Null] ]], android.os.BinderProxy@9619bbf)
+05-06 12:43:41.806  1418  1656 D ConnectivityService: releasing NetworkRequest [ REQUEST id=488, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10091 RequestorUid: 10091 RequestorPkg: com.microsoft.skydrive UnderlyingNetworks: Null] ] (release request)
+05-06 12:43:41.806   762   762 I Zygote  : Process 9012 exited due to signal 9 (Killed)
+05-06 12:43:41.811  1811  1811 D HidDeviceService: handleMessage(): msg.what=8
+05-06 12:43:41.853  1068  6105 D C2SoftVpxEnc: bytes generated 5109
+05-06 12:43:41.891  1068  6105 D C2SoftVpxEnc: bytes generated 2505
+05-06 12:43:41.903  1082  1177 D connsyslogger: SD_LOG_ROOT is /data/debuglogger/connsyslog/fw.
+05-06 12:43:41.903  1082  1177 D connsyslogger: systemReady:1
+05-06 12:43:41.906  1068  6105 D C2SoftVpxEnc: bytes generated 1590
+05-06 12:43:41.921  1418  2240 I SemDvfsHyPerManager: acquire hyper - AMS_APP_SWITCH/1418@28, type = -999
+05-06 12:43:41.922   785   853 I HYPER-HAL: [RequestManager.cpp]acquire(): Acquired ID : 1046209  [1418 / 28]    HINT : AMS_ACT_SWITCH    list :
+05-06 12:43:41.922   785   853 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:853
+05-06 12:43:41.922  1418  2240 W libprocessgroup: Failed to find DoSomethingOlaftask profile: Success
+05-06 12:43:41.923   793   889 I libPowerHal: [perfLockAcq] idx:0 hdl:1944 hint:-1 pid:785 duration:0 lock_user:vendor.samsung. => ret_hdl:1944
+05-06 12:43:41.923  3541  3541 I SemDvfsHyPerManager: acquire hyper - APP_START_SHORT/3541@15, type = -999
+05-06 12:43:41.923   810   932 I SurfaceFlinger: id=981 createSurf (0x0),-1 flag=24004, Task=202#0
+05-06 12:43:41.924   793   889 I libPowerHal: [PE] (less) /proc/mcdi/state set +prefix:enable 0;
+05-06 12:43:41.924   785   853 I mtkpower_client: ret_hdl:1944
+05-06 12:43:41.924   785   853 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:853
+05-06 12:43:41.924   785   853 I mtkpower_client: ret_hdl:1945
+05-06 12:43:41.924   785   853 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:853
+05-06 12:43:41.925   793   889 I libPowerHal: [perfLockAcq] idx:1 hdl:1945 hint:-1 pid:785 duration:0 lock_user:vendor.samsung. => ret_hdl:1945
+05-06 12:43:41.925   793   889 I libPowerHal: vendor.samsung.: cpu_ctrl set cpu freq: 1700000 -1 -1 -1
+05-06 12:43:41.926   785   853 I mtkpower_client: ret_hdl:1946
+05-06 12:43:41.926   793   889 I libPowerHal: [perfLockAcq] idx:2 hdl:1946 hint:-1 pid:785 duration:0 lock_user:vendor.samsung. => ret_hdl:1946
+05-06 12:43:41.926   785   853 I HYPER-HAL: [RequestManager.cpp]acquire(): Acquired ID : 6324361  [3541 / 15]    HINT : APP_START    list : [TIMEOUT / 1500]
+05-06 12:43:41.926   793   889 I libPowerHal: [PE] vendor.samsung. update cmd:1000000, param:0
+05-06 12:43:41.926   793   889 I libPowerHal: [PE] vendor.samsung. update cmd:1000000 param:0
+05-06 12:43:41.928  1019 12374 I NuPlayerRenderer: [audio] notifyEOS() End of Stream, delayUs : 465919
+05-06 12:43:41.928  1019 12374 V AudioSink: stop
+05-06 12:43:41.928  1019 12374 D AudioTrack: stop(91): called with 26679 frames delivered
+05-06 12:43:41.930   810   932 I SurfaceFlinger: id=982 createSurf (0x0),-1 flag=80004, ActivityRecord{5d96b78 u0 com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity t202}#0
+05-06 12:43:41.932   793   844 I mtkpower@impl: [setMode] type:5, enabled:1
+05-06 12:43:41.936  1418  3682 I SemDvfsHyPerManager: acquire hyper - AMS_APP_LAUNCH/1418@13, type = -999
+05-06 12:43:41.937   785   853 I HYPER-HAL: [RequestManager.cpp]acquire(): Acquired ID : 1024609  [1418 / 13]    HINT : AMS_APP_LAUNCH    list :
+05-06 12:43:41.937   785   853 I mtkpower_client: perf_lock_rel, hdl:1944, tid:853
+05-06 12:43:41.938  3541  3541 I SemDvfsHyPerManager: acquire hyper - APP_START/3541@16, type = -999
+05-06 12:43:41.938   785   853 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:853
+05-06 12:43:41.938   793   889 I libPowerHal: [perfLockRel] hdl:1944, idx:0
+05-06 12:43:41.939   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1c3c000, param:1
+05-06 12:43:41.939   779  6108 D MDP     : DpAsyncBlit: in: job (30107 112) (336, 748, 1344, 0, C2s, P0), sec0, flush 1 Buffer 14444: plane=1 bufVA={0x90,0x0,0x0} bufMVA={0x0,0x0,0x0} bufSize={0xf5700,0x0,0x0} proxy={0xb4000072a7c15240,0x0,0x0}fence=-1
+05-06 12:43:41.939   779  6108 D MDP     : DpAsyncBlit: out0: (336, 748, 336, 176, C8s, P0), misc: (X:0, Y:0, R:0, F:0, S:0, A:0, D:0), sec0, flush 0 Buffer 14444: plane=3 bufVA={0x77,0x77,0x77} bufMVA={0x0,0x0,0x0} bufSize={0x3d5c0,0x10120,0x10120} proxy={0xb4000072a7c15140,0x0,0x0}fence=-1
+05-06 12:43:41.939   779  6108 D MDP     : DpAsyncBlit: crop0: (0, 0, 336, 748, 0, 0, 0, 0)
+05-06 12:43:41.939   810   932 I SurfaceFlinger: [SF client] NEW(0xb4000074398c6480) for (1841:com.android.systemui)
+05-06 12:43:41.940   793   889 I libPowerHal: [PD] (less) /proc/mcdi/state set +prefix:enable 1;
+05-06 12:43:41.940  1418  1736 D NetdEventListenerService: DNS Requested by : 0, 10121, 7
+05-06 12:43:41.943  1418  3682 D InputTransport: Input channel constructed: 'af5c724', fd=791
+05-06 12:43:41.943  1418  3682 D InputTransport: Input channel constructed: 'af5c724', fd=921
+05-06 12:43:41.944  1418  3682 D InputTransport: Input channel constructed: 'af5c724', fd=922
+05-06 12:43:41.944  1068  6105 D C2SoftVpxEnc: bytes generated 30367
+05-06 12:43:41.944   785   853 I mtkpower_client: ret_hdl:1947
+05-06 12:43:41.944   785   853 I mtkpower_client: perf_lock_rel, hdl:1945, tid:853
+05-06 12:43:41.945   793   889 I libPowerHal: [perfLockAcq] idx:0 hdl:1947 hint:-1 pid:785 duration:0 lock_user:vendor.samsung. => ret_hdl:1947
+05-06 12:43:41.945   793   889 I libPowerHal: [PE] (less) /proc/mcdi/state set +prefix:enable 0;
+05-06 12:43:41.945   810   932 I SurfaceFlinger: id=983 createSurf (0x0),-1 flag=80004, af5c724 Splash Screen com.example.tunisiaheritagequest.test#0
+05-06 12:43:41.946   785   853 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:853
+05-06 12:43:41.946   785   853 I mtkpower_client: ret_hdl:1948
+05-06 12:43:41.946   785   853 I mtkpower_client: perf_lock_rel, hdl:1946, tid:853
+05-06 12:43:41.946  1418  3682 D InputTransport: Input channel destroyed: 'af5c724', fd=922
+05-06 12:43:41.947   793   889 I libPowerHal: [perfLockRel] hdl:1945, idx:1
+05-06 12:43:41.948   793   889 I libPowerHal: vendor.samsung.: cpu_ctrl set cpu freq: -1 -1 -1 -1
+05-06 12:43:41.948  1841  1902 I ViewRootImpl@c57050e[test]: setView = android.widget.FrameLayout@1702c5 TM=true
+05-06 12:43:41.948   793   889 I libPowerHal: [perfLockAcq] idx:3 hdl:1948 hint:-1 pid:785 duration:0 lock_user:vendor.samsung. => ret_hdl:1948
+05-06 12:43:41.949 12118 12118 D ActivityLifecycle: onPause
+05-06 12:43:41.949   793   889 I libPowerHal: vendor.samsung.: cpu_ctrl set cpu freq: 1700000 -1 -1 -1
+05-06 12:43:41.949   785   853 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:853
+05-06 12:43:41.949   793   889 I libPowerHal: [perfLockRel] hdl:1946, idx:2
+05-06 12:43:41.949   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1000000, param:-1
+05-06 12:43:41.949 12118 12118 D LifecycleMonitor: Lifecycle status change: com.example.tunisiaheritagequest.MainActivity@d350f1b in: PAUSED
+05-06 12:43:41.950  1068  6105 D C2SoftVpxEnc: bytes generated 2925
+05-06 12:43:41.950   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1000000 param:-1
+05-06 12:43:41.950 12118 12118 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.example.tunisiaheritagequest.MainActivity@d350f1b
+05-06 12:43:41.951   785   853 I mtkpower_client: ret_hdl:1949
+05-06 12:43:41.951   785   853 I HYPER-HAL: [RequestManager.cpp]acquire(): Acquired ID : 6327919  [3541 / 16]    HINT : APP_START    list :
+05-06 12:43:41.951   793   889 I libPowerHal: [perfLockAcq] idx:1 hdl:1949 hint:-1 pid:785 duration:0 lock_user:vendor.samsung. => ret_hdl:1949
+05-06 12:43:41.951   793   889 I libPowerHal: [PE] vendor.samsung. update cmd:1000000, param:0
+05-06 12:43:41.951   793   889 I libPowerHal: [PE] vendor.samsung. update cmd:1000000 param:0
+05-06 12:43:41.956   779  6108 D MDP     : DpAsyncBlit: in: job (30109 119) (336, 748, 1344, 0, C2s, P0), sec0, flush 0 Buffer 14445: plane=1 bufVA={0x90,0x0,0x0} bufMVA={0x0,0x0,0x0} bufSize={0xf5700,0x0,0x0} proxy={0xb4000072a7c15040,0x0,0x0}fence=-1
+05-06 12:43:41.956   779  6108 D MDP     : DpAsyncBlit: out0: (336, 748, 336, 176, C8s, P0), misc: (X:0, Y:0, R:0, F:0, S:0, A:0, D:0), sec0, flush 0 Buffer 14445: plane=3 bufVA={0x7e,0x7e,0x7e} bufMVA={0x0,0x0,0x0} bufSize={0x3d5c0,0x10120,0x10120} proxy={0xb4000072a7c15280,0x0,0x0}fence=-1
+05-06 12:43:41.956   779  6108 D MDP     : DpAsyncBlit: crop0: (0, 0, 336, 748, 0, 0, 0, 0)
+05-06 12:43:41.956  1418  3682 D InputDispatcher: Focused application set to (0): 5d96b78
+05-06 12:43:41.960  1418  3695 D SensorService: Calling batch handle==5 flags=0 rate=200000000 timeout== 0
+05-06 12:43:41.960   783   783 I SensorsHub: batch: handle=5 period=200000000 timeout=0
+05-06 12:43:41.961   783   783 I SensorsHub: activate: handle 5 enable 1
+05-06 12:43:41.961   783   783 I SensorsHub: type : 5, enable : 1
+05-06 12:43:41.962  1418  1627 V WindowManager: Relayout Window{af5c724 u0 Splash Screen com.example.tunisiaheritagequest.test}: viewVisibility=0 req=1080x2400 d0
+05-06 12:43:41.962   783   840 I SensorsHub: LightSensor: lux = 90, time = 12783003880312
+05-06 12:43:41.962   810  1601 E BufferQueueDebug: [Splash Screen com.example.tunisiaheritagequest.test$_1841#0](this:0xb400007437c51948,id:-1,api:0,p:-1,c:-1) id info cannot be read from 'Splash Screen com.example.tunisiaheritagequest.test$_1841#0'
+05-06 12:43:41.963   810  1601 I BufferQueueDebug: [Splash Screen com.example.tunisiaheritagequest.test$_1841#0](this:0xb400007437c51948,id:-1,api:0,p:-1,c:-1) BufferQueue core=(810:/system/bin/surfaceflinger)
+05-06 12:43:41.963  1418  2948 D MotionRecognitionService: values = 100.0
+05-06 12:43:41.963  1418  2948 D MotionRecognitionService: onReceive lux: 100.0  action:
+05-06 12:43:41.963  1418  2948 D MotionRecognitionService: Inject brightness form Cam 100.0
+05-06 12:43:41.963  1418  2948 D MotionRecognitionService: Inject calibrated lux
+05-06 12:43:41.963  1068  6105 D C2SoftVpxEnc: bytes generated 295
+05-06 12:43:41.964   783   783 I SensorsHub: AutoBrightnessSensor::injectSensorData: camLux 100
+05-06 12:43:41.964   810  1601 I SurfaceFlinger: id=984 createSurf (1080x2400),-3 flag=40004, Splash Screen com.example.tunisiaheritagequest.test$_1841#0
+05-06 12:43:41.967  1418  1627 V WindowManager: Relayout hash=af5c724, pid=1841: mAttrs={(0,0)(fillxfill) sim={adjust=pan} ty=APPLICATION_STARTING fmt=TRANSLUCENT
+05-06 12:43:41.967  1418  1627 V WindowManager:   fl=81030118
+05-06 12:43:41.967  1418  1627 V WindowManager:   pfl=36000010
+05-06 12:43:41.967  1418  1627 V WindowManager:   apr=LIGHT_STATUS_BARS LIGHT_NAVIGATION_BARS
+05-06 12:43:41.967  1418  1627 V WindowManager:   bhv=DEFAULT
+05-06 12:43:41.967  1418  1627 V WindowManager:   fitSides= naviIconColor=0}
+05-06 12:43:41.968  1841  1902 I BufferQueueConsumer: [](id:7310000003f,api:0,p:-1,c:1841) connect: controlledByApp=false
+05-06 12:43:41.969  1841  1902 I BLASTBufferQueue: [ViewRootImpl@c57050e[test]#63] constructor()
+05-06 12:43:41.969  1841  1902 I ViewRootImpl@c57050e[test]: Relayout returned: old=(0,0,1080,2400) new=(0,0,1080,2400) req=(1080,2400)0 dur=16 res=0x7 s={true -5476376640134000640} ch=true fn=-1
+05-06 12:43:41.969  1811  1811 D HidDeviceService: handleMessage(): msg.what=8
+05-06 12:43:41.970  1841  1952 I BufferQueueProducer: [ViewRootImpl@c57050e[test]#63(BLAST Consumer)63](id:7310000003f,api:1,p:1841,c:1841) connect: api=1 producerControlledByApp=true
+05-06 12:43:41.970  1841  1902 I ViewRootImpl@c57050e[test]: [DP] dp(1) 0 android.view.ViewRootImpl.reportNextDraw:11420 android.view.ViewRootImpl.performTraversals:4193 android.view.ViewRootImpl.doTraversal:2919
+05-06 12:43:41.970  1841  1902 D ViewRootImpl@c57050e[test]: Creating frameDrawingCallback nextDrawUseBlastSync=false reportNextDraw=true hasBlurUpdates=false
+05-06 12:43:41.970  1841  1902 D ViewRootImpl@c57050e[test]: Creating frameCompleteCallback
+05-06 12:43:41.970  1841  1952 D OpenGLRenderer: eglCreateWindowSurface
+05-06 12:43:41.974  1841  2553 D ViewRootImpl@c57050e[test]: Received frameDrawingCallback frameNum=1. Creating transactionCompleteCallback=false
+05-06 12:43:41.978  1418  1418 D SemWifiP2pService: GopsReceiver : received : com.samsung.intent.action.CHECK_SIOP_LEVEL
+05-06 12:43:41.978  1418  1418 I SemWifiP2pService: siop_level = 0
+05-06 12:43:41.980 13616 13668 I SystemBroadcastReceiver: [#CMH#] onReceive completed :  0
+05-06 12:43:41.980  1418  1418 D SemWifiP2pService: GopsReceiver : received : com.samsung.intent.action.CHECK_SIOP_LEVEL time : 2ms
+05-06 12:43:41.980  1068  6105 D C2SoftVpxEnc: bytes generated 260
+05-06 12:43:41.980 13616 13616 I a       : [#CMH#] onReceive action = EVENT_SIOP
+05-06 12:43:41.982   783   840 I SensorsHub: LightSensor: lux = 84, time = 12783018571784
+05-06 12:43:41.984  1418  3698 D SensorService: Calling activate off 5
+05-06 12:43:41.984   783   783 I SensorsHub: activate: handle 5 enable 0
+05-06 12:43:41.984   783   783 I SensorsHub: type : 5, enable : 0
+05-06 12:43:41.985  1418  1736 D NetdEventListenerService: DNS Requested by : 0, 1000, 7
+05-06 12:43:41.985  1418  1721 W SemWifiTransportLayerUtils: getApplicationCategory - IOException com.example.tunisiaheritagequest.test
+05-06 12:43:41.985  1418  3682 D InputDispatcher: Focus left window (0): 849ce06 com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity
+05-06 12:43:41.985  1418  1721 W System.err: java.net.UnknownHostException: Unable to resolve host "play.google.com": No address associated with hostname
+05-06 12:43:41.985  1418  1721 W System.err: 	at java.net.Inet6AddressImpl.lookupHostByName(Inet6AddressImpl.java:156)
+05-06 12:43:41.985  1418  1721 W System.err: 	at java.net.Inet6AddressImpl.lookupAllHostAddr(Inet6AddressImpl.java:103)
+05-06 12:43:41.985  1418  1721 W System.err: 	at java.net.InetAddress.getAllByName(InetAddress.java:1152)
+05-06 12:43:41.985  1418  1721 W System.err: 	at com.android.okhttp.Dns$1.lookup(Dns.java:41)
+05-06 12:43:41.985  1418  1721 W System.err: 	at com.android.okhttp.internal.http.RouteSelector.resetNextInetSocketAddress(RouteSelector.java:178)
+05-06 12:43:41.985  1418  1721 W System.err: 	at com.android.okhttp.internal.http.RouteSelector.nextProxy(RouteSelector.java:144)
+05-06 12:43:41.985  1418  1721 W System.err: 	at com.android.okhttp.internal.http.RouteSelector.next(RouteSelector.java:86)
+05-06 12:43:41.985  1418  1721 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:176)
+05-06 12:43:41.985  1418  1721 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+05-06 12:43:41.985  1418  1721 W System.err: 	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+05-06 12:43:41.985  1418  1721 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+05-06 12:43:41.985  1418  1721 W System.err: 	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+05-06 12:43:41.985  1418  1721 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+05-06 12:43:41.985  1418  1721 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+05-06 12:43:41.985  1418  1721 W System.err: 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+05-06 12:43:41.985  1418  1721 W System.err: 	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+05-06 12:43:41.986  1418  1721 W System.err: 	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+05-06 12:43:41.986  1418  1721 W System.err: 	at com.samsung.android.server.wifi.tcp.SemWifiTransportLayerUtils.getApplicationCategory(SemWifiTransportLayerUtils.java:104)
+05-06 12:43:41.986  1418  1721 W System.err: 	at com.samsung.android.server.wifi.tcp.SemWifiTransportLayerMonitor$TcpMonitorHandler.handleMessage(SemWifiTransportLayerMonitor.java:244)
+05-06 12:43:41.986  1418  1721 W System.err: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+05-06 12:43:41.986  1418  1721 W System.err: 	at android.os.Looper.loopOnce(Looper.java:226)
+05-06 12:43:41.986  1418  1721 W System.err: 	at android.os.Looper.loop(Looper.java:313)
+05-06 12:43:41.986  1418  1721 W System.err: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+05-06 12:43:41.986  1418  1721 W System.err: Caused by: android.system.GaiException: android_getaddrinfo failed: EAI_NODATA (No address associated with hostname)
+05-06 12:43:41.986 12118 12118 I ViewRootImpl@9bf76c9[MainActivity]: MSG_WINDOW_FOCUS_CHANGED 0 1
+05-06 12:43:41.986  1418  1721 W System.err: 	at libcore.io.Linux.android_getaddrinfo(Native Method)
+05-06 12:43:41.987  1418  1721 W System.err: 	at libcore.io.ForwardingOs.android_getaddrinfo(ForwardingOs.java:133)
+05-06 12:43:41.987  1418  1721 W System.err: 	at libcore.io.BlockGuardOs.android_getaddrinfo(BlockGuardOs.java:222)
+05-06 12:43:41.987  1418  1721 W System.err: 	at java.net.Inet6AddressImpl.lookupHostByName(Inet6AddressImpl.java:135)
+05-06 12:43:41.987  1418  1721 W System.err: 	... 22 more
+05-06 12:43:41.987  1418  1721 D SemWifiTransportLayerMonitor.TcpMonitorHandler: MSG_SAVE_PACKAGE_INFO
+05-06 12:43:41.987  1418  1721 D SemWifiTransportLayerFileManager: saveWifiPackageInfoToFile
+05-06 12:43:41.987  1418  1721 D SemWifiTransportLayerFileManager: writeWifiPackageInfoList
+05-06 12:43:41.991  1841  1952 D ViewRootImpl@c57050e[test]: Received frameCompleteCallback  lastAcquiredFrameNum=1 lastAttemptedDrawFrameNum=1
+05-06 12:43:41.992  1841  1902 I ViewRootImpl@c57050e[test]: [DP] pdf(0) 0 android.view.ViewRootImpl.lambda$addFrameCompleteCallbackIfNeeded$3$ViewRootImpl:4995 android.view.ViewRootImpl$$ExternalSyntheticLambda16.run:6 android.os.Handler.handleCallback:938
+05-06 12:43:41.992  1841  1902 I ViewRootImpl@c57050e[test]: [DP] rdf()
+05-06 12:43:41.992  1841  1902 D ViewRootImpl@c57050e[test]: reportDrawFinished (fn: -1)
+05-06 12:43:41.993  7349  7349 I Utils   : HomePackage : com.sec.android.app.launcher, resumePackageName : com.example.tunisiaheritagequest.test
+05-06 12:43:41.995  1841  1841 D FullscreenTaskListener: Fullscreen Task Appeared: #202, caller=com.android.wm.shell.ShellTaskOrganizer.onTaskAppeared:387 com.android.wm.shell.ShellTaskOrganizer.onTaskAppeared:376 android.window.TaskOrganizer$1.lambda$onTaskAppeared$4$TaskOrganizer$1:297
+05-06 12:43:41.996  1068  6105 D C2SoftVpxEnc: bytes generated 259
+05-06 12:43:41.996  1418  2912 I MediaSessionMonitor: Media session stopped : controllerList empty
+05-06 12:43:41.997 12118 12118 I ViewRootImpl@9bf76c9[MainActivity]: handleAppVisibility mAppVisible=true visible=false
+05-06 12:43:42.002 12118 12202 D OpenGLRenderer: setSurface called with nullptr
+05-06 12:43:42.002 12118 12202 D OpenGLRenderer: setSurface() destroyed EGLSurface
+05-06 12:43:42.002 12118 12202 D OpenGLRenderer: destroyEglSurface
+05-06 12:43:42.003 12118 12202 I BufferQueueProducer: [ViewRootImpl@9bf76c9[MainActivity]#1(BLAST Consumer)1](id:2f5600000001,api:1,p:12118,c:12118) disconnect: api 1
+05-06 12:43:42.006   779  6108 D MDP     : DpAsyncBlit: in: job (30115 112) (336, 748, 1344, 0, C2s, P0), sec0, flush 1 Buffer 14448: plane=1 bufVA={0x90,0x0,0x0} bufMVA={0x0,0x0,0x0} bufSize={0xf5700,0x0,0x0} proxy={0xb4000072a7c15200,0x0,0x0}fence=-1
+05-06 12:43:42.006   779  6108 D MDP     : DpAsyncBlit: out0: (336, 748, 336, 176, C8s, P0), misc: (X:0, Y:0, R:0, F:0, S:0, A:0, D:0), sec0, flush 0 Buffer 14448: plane=3 bufVA={0x77,0x77,0x77} bufMVA={0x0,0x0,0x0} bufSize={0x3d5c0,0x10120,0x10120} proxy={0xb4000072a7c15140,0x0,0x0}fence=-1
+05-06 12:43:42.006   779  6108 D MDP     : DpAsyncBlit: crop0: (0, 0, 336, 748, 0, 0, 0, 0)
+05-06 12:43:42.009   810   810 I SurfaceFlinger: operator()(), mtkRenderCntDebug 53, screenshot (com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity$_12118#0)
+05-06 12:43:42.013   810   810 I Layer   : id=985 Destroyed Screenshot Parent
+05-06 12:43:42.017  1068  6105 D C2SoftVpxEnc: bytes generated 1084
+05-06 12:43:42.017   810  5005 I SurfaceFlinger: id=986 createSurf (0x0),-1 flag=24000, Surface(name=b853e97 StatusBar)/@0x1603b54 - animation-leash of insets_animation#1
+05-06 12:43:42.019   810  5005 I SurfaceFlinger: id=987 createSurf (0x0),-1 flag=24000, Surface(name=e47567e NavigationBar0)/@0x3a3ca43 - animation-leash of insets_animation#1
+05-06 12:43:42.020  1841  1841 D NavigationBar: onSystemBarAttributesChanged() -  displayId:0, appearance:24 (APPEARANCE_LIGHT_STATUS_BARS APPEARANCE_LIGHT_NAVIGATION_BARS ), navbarColorManagedByIme:false
+05-06 12:43:42.022  1841  1841 D SecLightBarControlHelper: updateStatus(BLACK icon) NumLightStacks:1, NumStacks:1, IndexLightStack:0, StatusBarMode:0, StatusBarState:SHD, NeedDarkFontFromWallpaper:false, isWhiteKeyguardStatusBarBySettings:false
+05-06 12:43:42.022  1841  1902 D InsetsSourceConsumer: ensureControlAlpha: for ITYPE_NAVIGATION_BAR on Splash Screen com.example.tunisiaheritagequest.test
+05-06 12:43:42.022  1841  1902 D InsetsSourceConsumer: ensureControlAlpha: for ITYPE_STATUS_BAR on Splash Screen com.example.tunisiaheritagequest.test
+05-06 12:43:42.023  1418  3691 V WindowManager: Relayout Window{849ce06 u0 com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity}: viewVisibility=8 req=1080x2400 d0
+05-06 12:43:42.025  1418  3691 V WindowManager: Relayout hash=849ce06, pid=12118: mAttrs={(0,0)(fillxfill) sim={adjust=pan forwardNavigation} ty=BASE_APPLICATION wanim=0x1030303
+05-06 12:43:42.025  1418  3691 V WindowManager:   fl=81810100
+05-06 12:43:42.025  1418  3691 V WindowManager:   pfl=12020040
+05-06 12:43:42.025  1418  3691 V WindowManager:   apr=LIGHT_NAVIGATION_BARS
+05-06 12:43:42.025  1418  3691 V WindowManager:   bhv=DEFAULT
+05-06 12:43:42.025  1418  3691 V WindowManager:   fitSides= naviIconColor=0
+05-06 12:43:42.025  1418  3691 V WindowManager:   sfl=100000}
+05-06 12:43:42.027 12118 12118 I BLASTBufferQueue: [ViewRootImpl@9bf76c9[MainActivity]#1] destructor()
+05-06 12:43:42.027 12118 12118 I BufferQueueConsumer: [ViewRootImpl@9bf76c9[MainActivity]#1(BLAST Consumer)1](id:2f5600000001,api:0,p:-1,c:12118) disconnect
+05-06 12:43:42.029 12118 12118 I ViewRootImpl@9bf76c9[MainActivity]: Relayout returned: old=(0,0,1080,2400) new=(0,0,1080,2400) req=(1080,2400)8 dur=23 res=0x5 s={false 0} ch=true fn=94
+05-06 12:43:42.032 12314 12314 I DecorView: [INFO] isPopOver=false, config=true
+05-06 12:43:42.033 12314 12314 I DecorView: updateCaptionType >> DecorView@caad002[], isFloating=false, isApplication=true, hasWindowControllerCallback=true, hasWindowDecorCaption=false
+05-06 12:43:42.033 12314 12314 D DecorView: setCaptionType = 0, this = DecorView@caad002[]
+05-06 12:43:42.034   810   810 I Layer   : id=975 removedFromDrawingState Surface(name=b853e97 StatusBar)/@0x1603b54 - animation-leash of insets_animation#0 (117)
+05-06 12:43:42.034   810   810 I Layer   : id=976 removedFromDrawingState Surface(name=e47567e NavigationBar0)/@0x3a3ca43 - animation-leash of insets_animation#0 (117)
+05-06 12:43:42.035   810   810 I SurfaceFlinger: id=975 Removed Surface(name=b853e97 StatusBar)/@0x1603b54 - animation-leash of insets_animation#0 (117)
+05-06 12:43:42.035 12314 12314 I DecorView: getCurrentDensityDpi: from real metrics. densityDpi=420 msg=resources_loaded
+05-06 12:43:42.035   810   810 I SurfaceFlinger: id=976 Removed Surface(name=e47567e NavigationBar0)/@0x3a3ca43 - animation-leash of insets_animation#0 (117)
+05-06 12:43:42.035   810   810 I Layer   : id=975 Destroyed Surface(name=b853e97 StatusBar)/@0x1603b54 - animation-leash of insets_animation#0
+05-06 12:43:42.035   810   810 I Layer   : id=976 Destroyed Surface(name=e47567e NavigationBar0)/@0x3a3ca43 - animation-leash of insets_animation#0
+05-06 12:43:42.040  1418  3691 V WindowManager: Relayout Window{13877ec u0 NotificationShade}: viewVisibility=4 req=1080x2400 d0
+05-06 12:43:42.041   810  1601 I SurfaceFlinger: [SF client] NEW(0xb40000743a21e280) for (12314:com.example.tunisiaheritagequest.test)
+05-06 12:43:42.043  1418  3691 V WindowManager: Relayout hash=13877ec, pid=1841: mAttrs={(0,0)(fillxfill) gr=TOP CENTER_VERTICAL sim={adjust=resize} layoutInDisplayCutoutMode=always ty=2040 fmt=TRANSLUCENT
+05-06 12:43:42.043  1418  3691 V WindowManager:   fl=81840048
+05-06 12:43:42.043  1418  3691 V WindowManager:   pfl=1b000000
+05-06 12:43:42.043  1418  3691 V WindowManager:   vsysui=2000
+05-06 12:43:42.043  1418  3691 V WindowManager:   apr=LIGHT_STATUS_BARS
+05-06 12:43:42.043  1418  3691 V WindowManager:   bhv=SHOW_TRANSIENT_BARS_BY_SWIPE naviIconColor=0
+05-06 12:43:42.043  1418  3691 V WindowManager:   sfl=62000}
+05-06 12:43:42.044  1841  1841 I ViewRootImpl@c256049[NotificationShade]: Relayout returned: old=(0,0,1080,2400) new=(0,0,1080,2400) req=(1080,2400)4 dur=4 res=0x1 s={false 0} ch=false fn=-1
+05-06 12:43:42.047  1418  3691 D InputTransport: Input channel constructed: 'ff488a7', fd=922
+05-06 12:43:42.047  1418  3691 D InputTransport: Input channel constructed: 'ff488a7', fd=931
+05-06 12:43:42.047  1418  3691 D InputTransport: Input channel constructed: 'ff488a7', fd=932
+05-06 12:43:42.047  1841  1841 D KeyguardBottomAreaShortcutView: updateCameraVisibility isCameraDisabled:false visible:true
+05-06 12:43:42.048  1841  1841 D KeyguardBottomAreaShortcutView: mIndicationArea margin start : 163, end : 163, bottom : 150
+05-06 12:43:42.048   810  1601 I SurfaceFlinger: id=988 createSurf (0x0),-1 flag=80004, ff488a7 com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity#0
+05-06 12:43:42.049 12118 12118 I ViewRootImpl@9bf76c9[MainActivity]: stopped(true) old=false
+05-06 12:43:42.049   779  6108 D MDP     : DpAsyncBlit: in: job (30117 113) (336, 748, 1344, 0, C2s, P0), sec0, flush 0 Buffer 14449: plane=1 bufVA={0x7d,0x0,0x0} bufMVA={0x0,0x0,0x0} bufSize={0xf5700,0x0,0x0} proxy={0xb4000072a7c15080,0x0,0x0}fence=-1
+05-06 12:43:42.049   779  6108 D MDP     : DpAsyncBlit: out0: (336, 748, 336, 176, C8s, P0), misc: (X:0, Y:0, R:0, F:0, S:0, A:0, D:0), sec0, flush 0 Buffer 14449: plane=3 bufVA={0x72,0x72,0x72} bufMVA={0x0,0x0,0x0} bufSize={0x3d5c0,0x10120,0x10120} proxy={0xb4000072a7c15280,0x0,0x0}fence=-1
+05-06 12:43:42.049   779  6108 D MDP     : DpAsyncBlit: crop0: (0, 0, 336, 748, 0, 0, 0, 0)
+05-06 12:43:42.050  1418  3691 D InputTransport: Input channel destroyed: 'ff488a7', fd=932
+05-06 12:43:42.050 12118 12118 D ActivityLifecycle: onStop
+05-06 12:43:42.050 12118 12118 D LifecycleMonitor: Lifecycle status change: com.example.tunisiaheritagequest.MainActivity@d350f1b in: STOPPED
+05-06 12:43:42.050  1841  1841 D QS      : setQSExpansion 0.0 -116.725006
+05-06 12:43:42.050  1841  1841 D QS      : setQSExpansion 0.0 -116.725006
+05-06 12:43:42.051 12118 12118 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.example.tunisiaheritagequest.MainActivity@d350f1b
+05-06 12:43:42.053   810   810 D SurfaceFlinger: Display 0 HWC layers:
+05-06 12:43:42.053   810   810 D SurfaceFlinger:      DEVICE | 0xb400007437c57b80 | 0100 | RGBA_8888    |    0.0    0.0 1080.0 2400.0 |    0    0 1080 2400 | Splash Screen com.example.tunisiaheritagequest.test$_1841#0
+05-06 12:43:42.053   810   810 D SurfaceFlinger:      DEVICE | 0xb400007462e2fc80 | 0100 | RGBA_8888    |    0.0    0.0 1080.0   79.0 |    0    0 1080   79 | StatusBar$_1841#0
+05-06 12:43:42.053   810   810 D SurfaceFlinger:      DEVICE | 0xb40000743a0ff300 | 0100 | RGBA_8888    |    0.0    0.0   67.0  342.0 | 1013  512 1080  854 | com.samsung.android.app.cocktailbars[...]arservice.CocktailBarService$_7349#0
+05-06 12:43:42.053   810   810 D SurfaceFlinger:      DEVICE | 0xb400007464a23880 | 0100 | RGBA_8888    |    0.0    0.0 1080.0  126.0 |    0 2274 1080 2400 | NavigationBar0$_1841#0
+05-06 12:43:42.053   810   810 D SurfaceFlinger:      DEVICE | 0xb400007464a22680 | 0140 | RGBA_8888    |    0.0    0.0 1080.0  181.0 |    0    0 1080  181 | ScreenDecorOverlay$_1841#0
+05-06 12:43:42.053   810   810 D SurfaceFlinger:      DEVICE | 0xb400007464a22800 | 0140 | RGBA_8888    |    0.0    0.0 1080.0  181.0 |    0 2219 1080 2400 | ScreenDecorOverlayBottom$_1841#0
+05-06 12:43:42.053   810   810 D SurfaceFlinger:
+05-06 12:43:42.053 12314 12314 I ViewRootImpl@6f9ea4e[InstrumentationActivityInvoker$EmptyActivity]: setView = com.android.internal.policy.DecorView@caad002 TM=true
+05-06 12:43:42.053   810   810 D SurfaceFlinger: Display 9223372040904038156 HWC layers:
+05-06 12:43:42.053   810   810 D SurfaceFlinger:      CLIENT | 0xb400007437c57b80 | 0100 | RGBA_8888    |    0.0    0.0 1080.0 2400.0 |    0    0  336  747 | Splash Screen com.example.tunisiaheritagequest.test$_1841#0
+05-06 12:43:42.053   810   810 D SurfaceFlinger:      CLIENT | 0xb400007462e2fc80 | 0100 | RGBA_8888    |    0.0    0.0 1080.0   79.0 |    0    0  336   25 | StatusBar$_1841#0
+05-06 12:43:42.053   810   810 D SurfaceFlinger:      CLIENT | 0xb40000743a0ff300 | 0100 | RGBA_8888    |    0.0    0.0   67.0  342.0 |  315  159  336  266 | com.samsung.android.app.cocktailbars[...]arservice.CocktailBarService$_7349#0
+05-06 12:43:42.053   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a23880 | 0100 | RGBA_8888    |    0.0    0.0 1080.0  126.0 |    0  708  336  747 | NavigationBar0$_1841#0
+05-06 12:43:42.053   810   810 D SurfaceFlinger:
+05-06 12:43:42.054   810   810 I BufferQueueProducer: [StatusBar$_1841#0](this:0xb400007437c99948,id:-1,api:0,p:-1,c:810) queueBuffer: fps=0.72 dur=1392.00 max=1392.00 min=1392.00
+05-06 12:43:42.055  1841  1841 D IndicatorGardenInputProperty: updateRotation() prv:-1 >> new:0
+05-06 12:43:42.056  1841  1841 D DeviceState: getDeviceResolutionPixelSize - currentDensity = 420 deviceDensity = 420 initialDisplaySizeFactor = 1080 currentDisplaySizeFactor = 1080 initialDisplayDensity = 420 proportionalDensity = 420 proportionalPixel = 84
+05-06 12:43:42.056  1841  1841 D DeviceState: getDeviceResolutionPixelSize - currentDensity = 420 deviceDensity = 420 initialDisplaySizeFactor = 1080 currentDisplaySizeFactor = 1080 initialDisplayDensity = 420 proportionalDensity = 420 proportionalPixel = 0
+05-06 12:43:42.056  1841  1841 D DeviceState: getDeviceResolutionPixelSize - currentDensity = 420 deviceDensity = 420 initialDisplaySizeFactor = 1080 currentDisplaySizeFactor = 1080 initialDisplayDensity = 420 proportionalDensity = 420 proportionalPixel = 0
+05-06 12:43:42.063  1068  6105 D C2SoftVpxEnc: bytes generated 1362
+05-06 12:43:42.064  1418  3698 V WindowManager: Relayout Window{ff488a7 u0 com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity}: viewVisibility=0 req=1080x2400 d0
+05-06 12:43:42.065   810  1601 E BufferQueueDebug: [com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity$_12314#0](this:0xb400007437c03948,id:-1,api:0,p:-1,c:-1) id info cannot be read from 'com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity$_12314#0'
+05-06 12:43:42.065   810  1601 I BufferQueueDebug: [com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity$_12314#0](this:0xb400007437c03948,id:-1,api:0,p:-1,c:-1) BufferQueue core=(810:/system/bin/surfaceflinger)
+05-06 12:43:42.066   810  1601 I SurfaceFlinger: id=989 createSurf (1080x2400),-3 flag=40004, com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity$_12314#0
+05-06 12:43:42.073   810  1601 I SurfaceFlinger: id=990 createSurf (0x0),-1 flag=24000, Surface(name=b853e97 StatusBar)/@0x1603b54 - animation-leash of insets_animation#0
+05-06 12:43:42.075   810  1601 I SurfaceFlinger: id=991 createSurf (0x0),-1 flag=24000, Surface(name=e47567e NavigationBar0)/@0x3a3ca43 - animation-leash of insets_animation#0
+05-06 12:43:42.077  1418  3698 V WindowManager: Relayout hash=ff488a7, pid=12314: mAttrs={(0,0)(fillxfill) sim={adjust=pan forwardNavigation} ty=BASE_APPLICATION
+05-06 12:43:42.077  1418  3698 V WindowManager:   fl=81810100
+05-06 12:43:42.077  1418  3698 V WindowManager:   pfl=12020040
+05-06 12:43:42.077  1418  3698 V WindowManager:   apr=LIGHT_NAVIGATION_BARS
+05-06 12:43:42.077  1418  3698 V WindowManager:   bhv=DEFAULT
+05-06 12:43:42.077  1418  3698 V WindowManager:   fitSides= naviIconColor=0
+05-06 12:43:42.077  1418  3698 V WindowManager:   sfl=100000}
+05-06 12:43:42.079  1068  6105 D C2SoftVpxEnc: bytes generated 260
+05-06 12:43:42.081 12314 12314 I BufferQueueConsumer: [](id:301a00000001,api:0,p:-1,c:12314) connect: controlledByApp=false
+05-06 12:43:42.081  1841  1841 D NavigationBar: onSystemBarAttributesChanged() -  displayId:0, appearance:16 (APPEARANCE_LIGHT_NAVIGATION_BARS ), navbarColorManagedByIme:false
+05-06 12:43:42.082 12314 12314 I BLASTBufferQueue: [ViewRootImpl@6f9ea4e[InstrumentationActivityInvoker$EmptyActivity]#1] constructor()
+05-06 12:43:42.083 12314 12314 I ViewRootImpl@6f9ea4e[InstrumentationActivityInvoker$EmptyActivity]: Relayout returned: old=(0,0,1080,2400) new=(0,0,1080,2400) req=(1080,2400)0 dur=18 res=0x7 s={true -5476376639536082944} ch=true fn=-1
+05-06 12:43:42.085 12314 12337 I BufferQueueProducer: [ViewRootImpl@6f9ea4e[InstrumentationActivityInvoker$EmptyActivity]#1(BLAST Consumer)1](id:301a00000001,api:1,p:12314,c:12314) connect: api=1 producerControlledByApp=true
+05-06 12:43:42.085 12314 12337 D OpenGLRenderer: eglCreateWindowSurface
+05-06 12:43:42.088  2245  2269 I RecentModel: onTaskStackChangedBackground
+05-06 12:43:42.088   810   810 I Layer   : id=986 removedFromDrawingState Surface(name=b853e97 StatusBar)/@0x1603b54 - animation-leash of insets_animation#1 (119)
+05-06 12:43:42.089   810   810 I Layer   : id=75 removedFromDrawingState b853e97 StatusBar#0 (119)
+05-06 12:43:42.089   810   810 I Layer   : id=84 removedFromDrawingState StatusBar$_1841#0 (119)
+05-06 12:43:42.089   810   810 I Layer   : id=75 addToCurrentState b853e97 StatusBar#0 (119)
+05-06 12:43:42.089   810   810 I Layer   : id=84 addToCurrentState StatusBar$_1841#0 (119)
+05-06 12:43:42.089   810   810 I Layer   : id=987 removedFromDrawingState Surface(name=e47567e NavigationBar0)/@0x3a3ca43 - animation-leash of insets_animation#1 (119)
+05-06 12:43:42.089   810   810 I SurfaceFlinger: id=986 Removed Surface(name=b853e97 StatusBar)/@0x1603b54 - animation-leash of insets_animation#1 (119)
+05-06 12:43:42.089   810   810 I SurfaceFlinger: id=987 Removed Surface(name=e47567e NavigationBar0)/@0x3a3ca43 - animation-leash of insets_animation#1 (119)
+05-06 12:43:42.090 12314 12314 I ViewRootImpl@6f9ea4e[InstrumentationActivityInvoker$EmptyActivity]: [DP] dp(1) 1 android.view.ViewRootImpl.reportNextDraw:11420 android.view.ViewRootImpl.performTraversals:4193 android.view.ViewRootImpl.doTraversal:2919
+05-06 12:43:42.090 12314 12314 D ViewRootImpl@6f9ea4e[InstrumentationActivityInvoker$EmptyActivity]: Creating frameDrawingCallback nextDrawUseBlastSync=false reportNextDraw=true hasBlurUpdates=false
+05-06 12:43:42.090 12314 12314 D ViewRootImpl@6f9ea4e[InstrumentationActivityInvoker$EmptyActivity]: Creating frameCompleteCallback
+05-06 12:43:42.090   810   810 I Layer   : id=986 Destroyed Surface(name=b853e97 StatusBar)/@0x1603b54 - animation-leash of insets_animation#1
+05-06 12:43:42.090   810   810 I Layer   : id=987 Destroyed Surface(name=e47567e NavigationBar0)/@0x3a3ca43 - animation-leash of insets_animation#1
+05-06 12:43:42.092 12314 12355 D ViewRootImpl@6f9ea4e[InstrumentationActivityInvoker$EmptyActivity]: Received frameDrawingCallback frameNum=1. Creating transactionCompleteCallback=false
+05-06 12:43:42.092  1418  1627 D InputDispatcher: Focus request (0): ff488a7 com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity but waiting because NOT_VISIBLE
+05-06 12:43:42.092  3541  4042 I SemDvfsHyPerManager: acquire hyper - BaseTABoost/3541@19, type = 1090523139
+05-06 12:43:42.093   785   853 I HYPER-HAL: [RequestManager.cpp]releaseLocked(): Released ID : 6338599
+05-06 12:43:42.093   785   853 I HYPER-HAL: [RequestManager.cpp]acquire(): Acquired ID : 6338599  [3541 / 19]    HINT :      list : [TASchedtuneBoost / 20]
+05-06 12:43:42.095 12118 12118 D ActivityLifecycle: onDestroy
+05-06 12:43:42.096 12118 12118 D LifecycleMonitor: Lifecycle status change: com.example.tunisiaheritagequest.MainActivity@d350f1b in: DESTROYED
+05-06 12:43:42.097 12118 12118 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+05-06 12:43:42.101  1068  6105 D C2SoftVpxEnc: bytes generated 881
+05-06 12:43:42.102 12314 12337 D ViewRootImpl@6f9ea4e[InstrumentationActivityInvoker$EmptyActivity]: Received frameCompleteCallback  lastAcquiredFrameNum=1 lastAttemptedDrawFrameNum=1
+05-06 12:43:42.105 12314 12314 I ViewRootImpl@6f9ea4e[InstrumentationActivityInvoker$EmptyActivity]: [DP] pdf(0) 1 android.view.ViewRootImpl.lambda$addFrameCompleteCallbackIfNeeded$3$ViewRootImpl:4995 android.view.ViewRootImpl$$ExternalSyntheticLambda16.run:6 android.os.Handler.handleCallback:938
+05-06 12:43:42.105 12314 12314 I ViewRootImpl@6f9ea4e[InstrumentationActivityInvoker$EmptyActivity]: [DP] rdf()
+05-06 12:43:42.105 12314 12314 D ViewRootImpl@6f9ea4e[InstrumentationActivityInvoker$EmptyActivity]: reportDrawFinished (fn: -1)
+05-06 12:43:42.107 12314 12314 D InsetsSourceConsumer: ensureControlAlpha: for ITYPE_NAVIGATION_BAR on com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity
+05-06 12:43:42.109 12314 12314 D InsetsSourceConsumer: ensureControlAlpha: for ITYPE_STATUS_BAR on com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity
+05-06 12:43:42.114 12118 12202 D OpenGLRenderer: setSurface called with nullptr
+05-06 12:43:42.114 12118 12118 I ViewRootImpl@9bf76c9[MainActivity]: dispatchDetachedFromWindow
+05-06 12:43:42.117  1418  1463 I SemDvfsHyPerManager: acquire hyper - AMS_RESUME_TAIL/1418@14, type = -999
+05-06 12:43:42.117  1418  1463 I SemDvfsHyPerManager: acquire hyper - AMS_ACT_LAZY/1418@15, type = -999
+05-06 12:43:42.117  1418  2240 W libprocessgroup: Failed to find DoNothingOlaftask profile: Success
+05-06 12:43:42.117   785   853 I HYPER-HAL: [RequestManager.cpp]acquire(): Acquired ID : 1026042  [1418 / 14]    HINT : AMS_RESUME_TAIL    list :
+05-06 12:43:42.118  1418  1459 W ziparchive: Unable to open '/data/app/~~f58VMNtYTr2aVz4B4Syc8w==/com.example.tunisiaheritagequest.test-IgcC_pejaMFEAbpoPptTsw==/base.dm': No such file or directory
+05-06 12:43:42.118   785   853 I mtkpower_client: perf_lock_rel, hdl:1947, tid:853
+05-06 12:43:42.118   793   889 I libPowerHal: [perfLockRel] hdl:1947, idx:0
+05-06 12:43:42.118   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1c3c000, param:1
+05-06 12:43:42.118  1418  1459 I PkgPredictorService-SecIpmManagerServiceImpl: reportToNAP uid:10336 com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity thisTime:198
+05-06 12:43:42.119   793   889 I libPowerHal: [PD] (less) /proc/mcdi/state set +prefix:enable 1;
+05-06 12:43:42.119   785   853 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:853
+05-06 12:43:42.119   785   853 I mtkpower_client: ret_hdl:1950
+05-06 12:43:42.120   793   889 I libPowerHal: [perfLockAcq] idx:0 hdl:1950 hint:-1 pid:785 duration:0 lock_user:vendor.samsung. => ret_hdl:1950
+05-06 12:43:42.120   785   853 I mtkpower_client: perf_lock_rel, hdl:1949, tid:853
+05-06 12:43:42.120   793   889 I libPowerHal: [PE] (less) /proc/mcdi/state set +prefix:enable 0;
+05-06 12:43:42.121   793   889 I libPowerHal: [perfLockRel] hdl:1949, idx:1
+05-06 12:43:42.121   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1000000, param:-1
+05-06 12:43:42.121   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1000000 param:-1
+05-06 12:43:42.120   785   853 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:853
+05-06 12:43:42.121   785   853 I mtkpower_client: ret_hdl:1951
+05-06 12:43:42.122  1068  6105 D C2SoftVpxEnc: bytes generated 818
+05-06 12:43:42.122   785   853 I mtkpower_client: perf_lock_rel, hdl:1950, tid:853
+05-06 12:43:42.122   793   889 I libPowerHal: [perfLockAcq] idx:1 hdl:1951 hint:-1 pid:785 duration:0 lock_user:vendor.samsung. => ret_hdl:1951
+05-06 12:43:42.124   793   889 I libPowerHal: [PE] vendor.samsung. update cmd:1000000, param:0
+05-06 12:43:42.124   793   889 I libPowerHal: [PE] vendor.samsung. update cmd:1000000 param:0
+05-06 12:43:42.125  1418  3698 D InputDispatcher: Focused application set to (0): 7e0addd
+05-06 12:43:42.125   785   853 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:853
+05-06 12:43:42.126   793   889 I libPowerHal: [perfLockRel] hdl:1950, idx:0
+05-06 12:43:42.126   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1c3c000, param:1
+05-06 12:43:42.126   793   889 I libPowerHal: [PD] (less) /proc/mcdi/state set +prefix:enable 1;
+05-06 12:43:42.127   785   853 I mtkpower_client: ret_hdl:1952
+05-06 12:43:42.128   785   853 I mtkpower_client: perf_lock_rel, hdl:1948, tid:853
+05-06 12:43:42.128   793   889 I libPowerHal: [perfLockAcq] idx:0 hdl:1952 hint:-1 pid:785 duration:0 lock_user:vendor.samsung. => ret_hdl:1952
+05-06 12:43:42.128   793   889 I libPowerHal: [PE] (less) /proc/mcdi/state set +prefix:enable 0;
+05-06 12:43:42.129   793   889 I libPowerHal: [perfLockRel] hdl:1948, idx:3
+05-06 12:43:42.129   810  1601 I SurfaceFlinger: id=992 createSurf (0x0),-1 flag=24000, Surface(name=b853e97 StatusBar)/@0x1603b54 - animation-leash of insets_animation#1
+05-06 12:43:42.130   785   853 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:853
+05-06 12:43:42.131   810  1601 I SurfaceFlinger: id=993 createSurf (0x0),-1 flag=24000, Surface(name=e47567e NavigationBar0)/@0x3a3ca43 - animation-leash of insets_animation#1
+05-06 12:43:42.132   793   889 I libPowerHal: vendor.samsung.: cpu_ctrl set cpu freq: -1 -1 -1 -1
+05-06 12:43:42.135   785   853 I mtkpower_client: ret_hdl:1953
+05-06 12:43:42.135   785   853 I mtkpower_client: perf_lock_rel, hdl:1951, tid:853
+05-06 12:43:42.135   793   889 I libPowerHal: [perfLockAcq] idx:2 hdl:1953 hint:-1 pid:785 duration:0 lock_user:vendor.samsung. => ret_hdl:1953
+05-06 12:43:42.136   552 11846 I keystore2: keystore2::watchdog: Watchdog thread idle -> terminating. Have a great day.
+05-06 12:43:42.137   793   889 I libPowerHal: vendor.samsung.: cpu_ctrl set cpu freq: 1700000 -1 -1 -1
+05-06 12:43:42.137  1418  1627 D InputDispatcher: Focus entered window (0): ff488a7 com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity
+05-06 12:43:42.137   785   853 I mtkpower_client: perf_lock_acq, hdl:0, dur:0, num:2, tid:853
+05-06 12:43:42.138   793   889 I libPowerHal: [perfLockRel] hdl:1951, idx:1
+05-06 12:43:42.138   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1000000, param:-1
+05-06 12:43:42.139   793   889 I libPowerHal: [PD] vendor.samsung. update cmd:1000000 param:-1
+05-06 12:43:42.139   785   853 I mtkpower_client: ret_hdl:1954
+05-06 12:43:42.140   785   853 I HYPER-HAL: [RequestManager.cpp]releaseLocked(): Released ID : 1046209
+05-06 12:43:42.140   793   889 I libPowerHal: [perfLockAcq] idx:3 hdl:1954 hint:-1 pid:785 duration:0 lock_user:vendor.samsung. => ret_hdl:1954
+05-06 12:43:42.140   793   889 I libPowerHal: [PE] vendor.samsung. update cmd:1000000, param:0
+05-06 12:43:42.140   793   889 I libPowerHal: [PE] vendor.samsung. update cmd:1000000 param:0
+05-06 12:43:42.140  1068  6105 D C2SoftVpxEnc: bytes generated 760
+05-06 12:43:42.141  1841  1841 D NavigationBar: onSystemBarAttributesChanged() -  displayId:0, appearance:24 (APPEARANCE_LIGHT_STATUS_BARS APPEARANCE_LIGHT_NAVIGATION_BARS ), navbarColorManagedByIme:false
+05-06 12:43:42.145  1418  1459 I ActivityTaskManager: Displayed com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity: +198ms
+05-06 12:43:42.145  2896  2896 E pageboostd: Received HALT command code 2
+05-06 12:43:42.152   779  6108 D MDP     : DpAsyncBlit: in: job (30127 111) (336, 748, 1344, 0, C2s, P0), sec0, flush 1 Buffer 14454: plane=1 bufVA={0x76,0x0,0x0} bufMVA={0x0,0x0,0x0} bufSize={0xf5700,0x0,0x0} proxy={0xb4000072a7c15200,0x0,0x0}fence=-1
+05-06 12:43:42.152   779  6108 D MDP     : DpAsyncBlit: out0: (336, 748, 336, 176, C8s, P0), misc: (X:0, Y:0, R:0, F:0, S:0, A:0, D:0), sec0, flush 0 Buffer 14454: plane=3 bufVA={0x71,0x71,0x71} bufMVA={0x0,0x0,0x0} bufSize={0x3d5c0,0x10120,0x10120} proxy={0xb4000072a7c15180,0x0,0x0}fence=-1
+05-06 12:43:42.152   779  6108 D MDP     : DpAsyncBlit: crop0: (0, 0, 336, 748, 0, 0, 0, 0)
+05-06 12:43:42.156   810   810 D SurfaceFlinger: Display 0 HWC layers:
+05-06 12:43:42.156   810   810 D SurfaceFlinger:      DEVICE | 0xb4000074372e8600 | 0102 | RGBA_8888    |    0.0    0.0 1080.0 2400.0 |    0    0 1080 2400 | com.example.tunisiaheritagequest.tes[...]tivityInvoker$EmptyActivity$_12314#0
+05-06 12:43:42.156   810   810 D SurfaceFlinger:      DEVICE | 0xb400007437c57b80 | 0100 | RGBA_8888    |    0.0    0.0 1080.0 2400.0 |    0    0 1080 2400 | Splash Screen com.example.tunisiaheritagequest.test$_1841#0
+05-06 12:43:42.156   810   810 D SurfaceFlinger:      DEVICE | 0xb400007464a23a00 | 0100 | RGBA_8888    |    0.0    0.0 1080.0   79.0 |    0    0 1080   79 | StatusBar$_1841#0
+05-06 12:43:42.156   810   810 D SurfaceFlinger:      DEVICE | 0xb40000743a0ff300 | 0100 | RGBA_8888    |    0.0    0.0   67.0  342.0 | 1013  512 1080  854 | com.samsung.android.app.cocktailbars[...]arservice.CocktailBarService$_7349#0
+05-06 12:43:42.156   810   810 D SurfaceFlinger:      DEVICE | 0xb400007464a23880 | 0100 | RGBA_8888    |    0.0    0.0 1080.0  126.0 |    0 2274 1080 2400 | NavigationBar0$_1841#0
+05-06 12:43:42.156   810   810 D SurfaceFlinger:      DEVICE | 0xb400007464a22680 | 0140 | RGBA_8888    |    0.0    0.0 1080.0  181.0 |    0    0 1080  181 | ScreenDecorOverlay$_1841#0
+05-06 12:43:42.156   810   810 D SurfaceFlinger:      DEVICE | 0xb400007464a22800 | 0140 | RGBA_8888    |    0.0
+05-06 12:43:42.156   810   810 D SurfaceFlinger:     0.0 1080.0  181.0 |    0 2219 1080 2400 | ScreenDecorOverlayBottom$_1841#0
+05-06 12:43:42.156   810   810 D SurfaceFlinger:
+05-06 12:43:42.156   810   810 D SurfaceFlinger: Display 9223372040904038156 HWC layers:
+05-06 12:43:42.156   810   810 D SurfaceFlinger:      CLIENT | 0xb4000074372e8600 | 0102 | RGBA_8888    |    0.0    0.0 1080.0 2400.0 |    0    0  336  747 | com.example.tunisiaheritagequest.tes[...]tivityInvoker$EmptyActivity$_12314#0
+05-06 12:43:42.156   810   810 D SurfaceFlinger:      CLIENT | 0xb400007437c57b80 | 0100 | RGBA_8888    |    0.0    0.0 1080.0 2400.0 |    0    0  336  747 | Splash Screen com.example.tunisiaheritagequest.test$_1841#0
+05-06 12:43:42.156   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a23a00 | 0100 | RGBA_8888    |    0.0    0.0 1080.0   79.0 |    0    0  336   25 | StatusBar$_1841#0
+05-06 12:43:42.156   810   810 D SurfaceFlinger:      CLIENT | 0xb40000743a0ff300 | 0100 | RGBA_8888    |    0.0    0.0   67.0  342.0 |  315  159  336  266 | com.samsung.android.app.cocktailbars[...]arservice.CocktailBarService$_7349#0
+05-06 12:43:42.156   810   810 D SurfaceFlinger:      CLIENT | 0xb400007464a23880 | 0100 | RGBA_8888    |    0.0    0.0 1080.0  126.0 |    0  708  336  747 | NavigationBar0$_1841#0
+05-06 12:43:42.156   810   810 D SurfaceFlinger:
+05-06 12:43:42.157   810   810 I SurfaceFlinger: operator()(), mtkRenderCntDebug 54, screenshot (com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity$_12314#0)
+05-06 12:43:42.158   810   810 I SurfaceFlinger: operator()(), mtkRenderCntDebug 54, screenshot (Splash Screen com.example.tunisiaheritagequest.test$_1841#0)
+05-06 12:43:42.160   810   810 I Layer   : id=994 Destroyed Screenshot Parent
+05-06 12:43:42.164  1418  2948 D MotionRecognitionService: values = 100.0
+05-06 12:43:42.164  1418  2948 D MotionRecognitionService: onReceive lux: 100.0  action:
+05-06 12:43:42.164  1418  2948 D MotionRecognitionService: Inject brightness form Cam 100.0
+05-06 12:43:42.164  1418  2948 D MotionRecognitionService: Inject calibrated lux
+05-06 12:43:42.166  1068  6105 D BufferPoolAccessor2.0: bufferpool2 0xb400007951a3ec28 : 66(320902 size) total buffers - 1(740 size) used buffers - 414/1012 (recycle/alloc) - 613/1011 (fetch/transfer)
+05-06 12:43:42.167  1068  6105 D C2SoftVpxEnc: bytes generated 740
+05-06 12:43:42.168   783   783 I SensorsHub: AutoBrightnessSensor::injectSensorData: camLux 100
+05-06 12:43:42.170  1418  3695 D InputTransport: Input channel destroyed: '849ce06', fd=907
+05-06 12:43:42.170  1841  1902 D InsetsSourceConsumer: ensureControlAlpha: for ITYPE_NAVIGATION_BAR on Splash Screen com.example.tunisiaheritagequest.test
+05-06 12:43:42.170  1418  3695 W InputManager-JNI: Input channel object '849ce06 com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity (client)' was disposed without first being removed with the input manager!
+05-06 12:43:42.170  1418  3695 D InputTransport: Input channel destroyed: '849ce06', fd=924
+05-06 12:43:42.170  1841  1902 D InsetsSourceConsumer: ensureControlAlpha: for ITYPE_STATUS_BAR on Splash Screen com.example.tunisiaheritagequest.test
+05-06 12:43:42.171   810   932 I SurfaceFlinger: id=995 createSurf (0x0),-1 flag=24004, Surface(name=c5b91ac InputMethod)/@0x1e44e0a - animation-leash of insets_animation#1
+05-06 12:43:42.174   779  6108 D MDP     : DpAsyncBlit: in: job (30129 115) (336, 748, 1344, 0, C2s, P0), sec0, flush 0 Buffer 14455: plane=1 bufVA={0xa6,0x0,0x0} bufMVA={0x0,0x0,0x0} bufSize={0xf5700,0x0,0x0} proxy={0xb4000072a7c15080,0x0,0x0}fence=-1
+05-06 12:43:42.174   779  6108 D MDP     : DpAsyncBlit: out0: (336, 748, 336, 176, C8s, P0), misc: (X:0, Y:0, R:0, F:0, S:0, A:0, D:0), sec0, flush 0 Buffer 14455: plane=3 bufVA={0x74,0x74,0x74} bufMVA={0x0,0x0,0x0} bufSize={0x3d5c0,0x10120,0x10120} proxy={0xb4000072a7c152c0,0x0,0x0}fence=-1
+05-06 12:43:42.174   779  6108 D MDP     : DpAsyncBlit: crop0: (0, 0, 336, 748, 0, 0, 0, 0)
+05-06 12:43:42.179   810   810 I Layer   : id=990 removedFromDrawingState Surface(name=b853e97 StatusBar)/@0x1603b54 - animation-leash of insets_animation#0 (120)
+05-06 12:43:42.179   810   810 I Layer   : id=991 removedFromDrawingState Surface(name=e47567e NavigationBar0)/@0x3a3ca43 - animation-leash of insets_animation#0 (120)
+05-06 12:43:42.179   810   810 I Layer   : id=68 removedFromDrawingState e47567e NavigationBar0#0 (120)
+05-06 12:43:42.179   810   810 I Layer   : id=79 removedFromDrawingState NavigationBar0$_1841#0 (120)
+05-06 12:43:42.179   810   810 I Layer   : id=68 addToCurrentState e47567e NavigationBar0#0 (120)
+05-06 12:43:42.179   810   810 I Layer   : id=79 addToCurrentState NavigationBar0$_1841#0 (120)
+05-06 12:43:42.179   810   810 I Layer   : id=974 removedFromDrawingState com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity$_12118#0 (120)
+05-06 12:43:42.180   810   810 I Layer   : id=973 removedFromDrawingState 849ce06 com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity#0 (120)
+05-06 12:43:42.180   810   810 I Layer   : id=978 removedFromDrawingState Surface(name=c5b91ac InputMethod)/@0x1e44e0a - animation-leash of insets_animation#0 (120)
+05-06 12:43:42.180   810   810 I SurfaceFlinger: id=974 Removed com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity$_12118#0 (120)
+05-06 12:43:42.181   810   810 I BufferQueueDebug: [com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity$_12118#0](this:0xb4000074376ec948,id:-1,api:0,p:-1,c:810) onDestructor()
+05-06 12:43:42.181   810   810 I Layer   : id=974 Destroyed com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity$_12118#0
+05-06 12:43:42.181 12118 12118 D InputTransport: Input channel destroyed: '849ce06', fd=108
+05-06 12:43:42.182   810  5005 I SurfaceFlinger: id=973 Removed 849ce06 com.example.tunisiaheritagequest/com.example.tunisiaheritagequest.MainActivity#0 (119)
+05-06 12:43:42.183   810  1601 I SurfaceFlinger: id=978 Removed Surface(name=c5b91ac InputMethod)/@0x1e44e0a - animation-leash of insets_animation#0 (119)
+05-06 12:43:42.183   810   932 I SurfaceFlinger: id=996 createSurf (0x0),-1 flag=24000, Surface(name=ff488a7 com.example.tunisiaheritagequest.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity)/@0x3ba8833 - animation-leash of starting_reveal#0
+05-06 12:43:42.187  1068  6105 D C2SoftVpxEnc: bytes generated 705
+05-06 12:43:42.190   810   932 I SurfaceFlinger: id=997 createSurf (0x0),-1 flag=24004, Task=201#1
+05-06 12:43:42.191 12118 12194 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@9d6a34]
+05-06 12:43:42.196   810   810 I BufferQueueProducer: [VDS-studio.screen.sharing:0 SCRATCH](this:0xb40000743a10de40,id:-1,api:1,p:810,c:810) queueBuffer: fps=46.62 dur=1008.07 max=68.33 min=14.23
+05-06 12:43:42.198   779   916 I hwcomposer: [HWCDisplay] [Display_2 (type:2)] fps:46.612301,dur:1008.32,max:68.39,min:14.38
+05-06 12:43:42.198 12118 12194 I TestRunner: finished: userCanSubmitAnswerAndMoveToNextQuestion(com.example.tunisiaheritagequest.NavigationTest)

@@ -1,0 +1,26 @@
+R_DEF: Internal format may change without notice
+local
+drawable antonine_baths_carthage
+drawable app_logo
+drawable bulla_regia_house
+drawable carthage_roman_villas
+drawable dougga_capitol
+drawable dougga_theatre
+drawable el_jem_amphitheatre
+drawable great_mosque_kairouan
+drawable kairouan_basins
+drawable kasbah_mosque_tunis
+drawable mahdia_skifa_kahla
+drawable makthar_arch
+drawable medina_tunis
+drawable ribat_monastir
+drawable ribat_sousse
+drawable sbeitla_capitol
+drawable sidi_mahrez_mosque
+drawable thuburbo_majus
+drawable zaghouan_aqueduct
+drawable zaouia_sidi_sahbi
+drawable zitouna_mosque
+raw correct_fun_chime
+raw wrong_fun_boop
+style Theme.AdamElHajri

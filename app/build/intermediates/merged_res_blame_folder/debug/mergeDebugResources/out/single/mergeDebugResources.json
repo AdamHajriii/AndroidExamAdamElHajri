@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_bulla_regia_house.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/bulla_regia_house.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_ribat_sousse.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/ribat_sousse.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_kasbah_mosque_tunis.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/kasbah_mosque_tunis.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_great_mosque_kairouan.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/great_mosque_kairouan.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_ribat_monastir.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/ribat_monastir.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_kairouan_basins.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/kairouan_basins.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_medina_tunis.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/medina_tunis.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_mahdia_skifa_kahla.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/mahdia_skifa_kahla.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_carthage_roman_villas.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/carthage_roman_villas.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/raw_wrong_fun_boop.wav.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/raw/wrong_fun_boop.wav"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_el_jem_amphitheatre.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/el_jem_amphitheatre.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/raw_correct_fun_chime.wav.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/raw/correct_fun_chime.wav"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_thuburbo_majus.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/thuburbo_majus.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_zaghouan_aqueduct.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/zaghouan_aqueduct.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_zaouia_sidi_sahbi.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/zaouia_sidi_sahbi.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_app_logo.png.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/app_logo.png"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_dougga_theatre.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/dougga_theatre.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_dougga_capitol.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/dougga_capitol.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_zitouna_mosque.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/zitouna_mosque.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_makthar_arch.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/makthar_arch.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_antonine_baths_carthage.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/antonine_baths_carthage.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_sbeitla_capitol.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/sbeitla_capitol.jpg"
+    },
+    {
+        "merged": "com.example.tunisiaheritagequest.app-debug-53:/drawable_sidi_mahrez_mosque.jpg.flat",
+        "source": "com.example.tunisiaheritagequest.app-main-55:/drawable/sidi_mahrez_mosque.jpg"
+    }
+]
